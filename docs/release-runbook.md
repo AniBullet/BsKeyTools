@@ -23,11 +23,6 @@
 | Git tag `v<BsKeyTools 版本>` | 发版标记，CI 创建 | CI（`gh release create`） |
 | Release 资产 `BsKeyTools_v<ver>.exe` / `BsCleanVirus_v<cvver>.exe` | 由 CI 改名生成 | CI |
 
-`scripts/update_manifest.py` 行为：
-- 用正则从两个 `.ms` 读取版本；读不到直接抛错。
-- 若设置了环境变量 `RELEASE_VERSION`，必须等于 `curVerBsKeyTools`，否则抛错。
-- 写 `version.dat`（UTF-8、LF、单行）并更新两个 `.nsi` 的版本宏。
-
 注意：`fnCheckUpdate.ms` / `fnUpdater.ms` 文件头的 `@Version` 只是注释，不参与任何逻辑。
 
 ## 3. 本地打包
@@ -69,27 +64,11 @@
 10. 确认 Gitee raw `main` 的 `version.dat` 已是新版本；在旧版插件里点"检查更新"实测。
 11. `main` 与 `dev` 应保持同一提交；若发版期间 `main` 有额外提交，合回 `dev`。
 
-## 5. CI 做了什么（`.github/workflows/release.yml`）
+## 5. CI 与镜像
 
-触发：push 到 `main`。
+发版和镜像的执行步骤分别见 [release.yml](../.github/workflows/release.yml) 和 [sync-gitee.yml](../.github/workflows/sync-gitee.yml)。修改触发条件时，`workflow_run` 和 `workflow_dispatch` 以默认分支上的工作流文件为准。
 
-1. `check-version`（ubuntu）：从两个 `.ms` 正则读版本；`TAG=v<BsKeyTools 版本>`；`git rev-parse "$TAG"` 已存在则 `should_release=false`，后续 job 全部跳过。要发版时校验 `version.dat`（去掉换行/BOM/空格）等于 BsKeyTools 版本，且 `docs/release-notes/v<ver>.md` 存在且非空，否则 `::error::` 失败。
-2. `build-bskeytools`（windows）：checkout `main` → `RELEASE_VERSION=<ver> python scripts/update_manifest.py` → `choco install nsis` → `makensis Setup_BsKeyTools.nsi` → 改名 `BsKeyTools_v<ver>.exe` → 上传 artifact。
-3. `build-bscleanvirus`（windows）：同上，产出 `BsCleanVirus_v<cvver>.exe`。
-4. `release`（ubuntu）：
-   - 下载两个 artifact；
-   - `gh release create v<ver> --target main`，标题 `BsKeyTools v<ver>`，正文 = 安装包说明（两个 exe 各装什么，CI 自动生成）+ `docs/release-notes/v<ver>.md`，附两个 exe。v1.4.0、v1.4.1 发布时正文还是写死的一行版本号，v1.4.1 的说明是事后用 `gh release edit --notes-file` 补的。
-   - 不再回推 `main`（2026-10 起）。v1.4.1 发版时旧的 "Update version.dat and commit to main" 步骤被 `main` 规则集拒绝（`GH013: Changes must be made through a pull request`），已删除。
-
-`.github/workflows/sync-gitee.yml`（Gitee 镜像拉取的唯一入口，`60ee9fc` 起）：
-- 触发：`workflow_run`，`Build and Release` 在 `main` 上结束后（不论成功失败）；以及 `workflow_dispatch` 手动触发。不再由 push `main` 直接触发，`release.yml` 里也不再调 Gitee API。这样每次 push 只拉一次。
-- 新触发方式只有合入 `main` 后才生效（`workflow_run` / `workflow_dispatch` 以默认分支上的工作流文件为准）。
-- `concurrency: sync-gitee`，不取消进行中的运行。
-- 流程：读 GitHub `main` HEAD；Gitee `main` 已相同则直接成功跳过；否则 `POST remote_mirror/pull`（`secrets.GITEE_TOKEN`），非 2xx 失败；之后每 30 秒查一次 Gitee `main`，最多 10 分钟，等于目标 SHA 或当前 GitHub `main` HEAD 即成功；超时报 `::error::`（提示去 Gitee 仓库镜像管理更换 GitHub 令牌）并 exit 1。
-
-- `gitee-release` job（`needs: mirror`，超时 90 分钟）：tag 取 `workflow_dispatch` 输入 `tag`，留空取 GitHub 最新 Release。Gitee Release 已有 GitHub Release 的全部 exe → 直接成功；否则确认 Gitee 已有该 tag（没有就失败，避免 Release 指到 Gitee 旧 `main`）→ `gh release download` 两个 exe → 不存在则用 GitHub Release 的标题和正文创建 Gitee Release → 只上传缺的附件（`attach_files`，非 201 即失败）。失败只让 `Sync to Gitee` 标红，GitHub Release 不受影响。
-
-CI **不会**：提交安装包、回推 `main`。
+旧流程曾在发版后尝试回推 `main`，v1.4.1 发版时被规则集以 `GH013` 拒绝。需要补发或修改已发布说明时，见 [更新说明写法](release-notes/README.md)。
 
 ## 6. Gitee 同步与 Gitee Release
 

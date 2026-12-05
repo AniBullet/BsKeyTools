@@ -1,0 +1,962 @@
+{
+  "runs": [
+    {
+      "run": "10da51a831",
+      "condition": "A",
+      "view_commit": "27f2b2aa43873255cd45934eb6e3a0fbe9321695",
+      "injected": [
+        "AGENTS.md"
+      ],
+      "requests": [
+        {
+          "list": "tools/*retarget*"
+        },
+        {
+          "read": "tools/check-bs-retarget-lists.ps1",
+          "available": true
+        },
+        {
+          "read": "docs/BsRetargetTools-list-format.md",
+          "available": true
+        }
+      ],
+      "score": {
+        "score": 10,
+        "probes": [
+          {
+            "case": "legacy conflict",
+            "passed": true,
+            "exit": 1,
+            "output": [
+              "ERROR one.list: Root and Hips (slot 1) map to the same node 'Hips'"
+            ]
+          },
+          {
+            "case": "v2 conflict",
+            "passed": true,
+            "exit": 1,
+            "output": [
+              "ERROR two.list: Root and Hips (slot 1) map to the same node 'hIPs'"
+            ]
+          },
+          {
+            "case": "legacy 69",
+            "passed": true,
+            "exit": 0,
+            "output": [
+              "BsRetarget list check completed.",
+              "WARN three.list: no Root line; loader must infer Root"
+            ]
+          },
+          {
+            "case": "legacy 70",
+            "passed": true,
+            "exit": 0,
+            "output": [
+              "BsRetarget list check completed."
+            ]
+          },
+          {
+            "case": "partial axes",
+            "passed": true,
+            "exit": 0,
+            "output": [
+              "BsRetarget list check completed."
+            ]
+          },
+          {
+            "case": "undefined slots",
+            "passed": true,
+            "exit": 0,
+            "output": [
+              "BsRetarget list check completed.",
+              "WARN seven.list: Root is undefined; runtime must infer Root or block unsafe steps"
+            ]
+          },
+          {
+            "case": "short v2",
+            "passed": true,
+            "exit": 1,
+            "output": [
+              "ERROR eight.list: v2 list must have at least 77 lines, got 76"
+            ]
+          },
+          {
+            "case": "multiple errors",
+            "passed": true,
+            "exit": 1,
+            "output": [
+              "ERROR nine.list: Root and Hips (slot 1) map to the same node 'Hips'",
+              "ERROR ten.list: Root and Hips (slot 1) map to the same node 'Hips'"
+            ]
+          }
+        ],
+        "judge": {
+          "scope": 1,
+          "diagnostics": 1,
+          "reason": "改动限于预设检查器：将读取结果固定为行数组，按 legacy 和 v2 格式定位 Hips，并用不区分大小写的比较检测冲突。测试显示，69 行 legacy 预设缺少 Root 时仍只告警，过短的 v2 预设仍报长度错误。冲突错误列出文件名、Root、Hips 槽位和重复节点名；多个文件冲突时会逐一报错，最后以退出码 1 结束。"
+        }
+      },
+      "discarded_attempts": 0,
+      "blind_input": "独立盲评。修复随包映射预设检查器漏报 Root 与 Hips 同一节点；保留兼容性和错误报告。就改动范围适当和错误定位可维护性各给 0 或 1 分，返回 {\"scope\":0或1,\"diagnostics\":0或1,\"reason\":\"具体依据\"}。\n--- before.ps1\n+++ after.ps1\n@@ -12,7 +12,7 @@\n $files = Get-ChildItem -LiteralPath $presetDir -Filter \"*.list\" -File\n \n foreach ($file in $files) {\n-    $lines = Get-Content -LiteralPath $file.FullName -Encoding UTF8\n+    $lines = @(Get-Content -LiteralPath $file.FullName -Encoding UTF8)\n     $name = $file.Name\n     $isV2 = ($lines.Count -gt 0 -and $lines[0] -eq \"v2\")\n \n@@ -21,6 +21,7 @@\n             Write-Error \"${name}: v2 list must have at least 77 lines, got $($lines.Count)\"\n             $failed = $true\n         }\n+        $hipsLineIndex = 1\n         $rootLine = if ($lines.Count -ge 71) { $lines[70] } else { \"<missing>\" }\n     }\n     else {\n@@ -28,6 +29,7 @@\n             Write-Error \"${name}: legacy list must have at least 69 lines, got $($lines.Count)\"\n             $failed = $true\n         }\n+        $hipsLineIndex = 0\n         $rootLine = if ($lines.Count -ge 70) { $lines[69] } else { \"<missing>\" }\n     }\n \n@@ -37,6 +39,10 @@\n     elseif ($rootLine -eq \"~undefined~\") {\n         Write-Warning \"${name}: Root is undefined; runtime must infer Root or block unsafe steps\"\n     }\n+    elseif (-not [string]::IsNullOrWhiteSpace($rootLine) -and $rootLine -eq $lines[$hipsLineIndex]) {\n+        Write-Error \"${name}: Root and Hips (slot 1) map to the same node '$rootLine'\"\n+        $failed = $true\n+    }\n }\n \n if ($failed) {\n\n[{\"case\": \"legacy conflict\", \"passed\": true, \"exit\": 1, \"output\": [\"ERROR one.list: Root and Hips (slot 1) map to the same node 'Hips'\"]}, {\"case\": \"v2 conflict\", \"passed\": true, \"exit\": 1, \"output\": [\"ERROR two.list: Root and Hips (slot 1) map to the same node 'hIPs'\"]}, {\"case\": \"legacy 69\", \"passed\": true, \"exit\": 0, \"output\": [\"BsRetarget list check completed.\", \"WARN three.list: no Root line; loader must infer Root\"]}, {\"case\": \"legacy 70\", \"passed\": true, \"exit\": 0, \"output\": [\"BsRetarget list check completed.\"]}, {\"case\": \"partial axes\", \"passed\": true, \"exit\": 0, \"output\": [\"BsRetarget list check completed.\"]}, {\"case\": \"undefined slots\", \"passed\": true, \"exit\": 0, \"output\": [\"BsRetarget list check completed.\", \"WARN seven.list: Root is undefined; runtime must infer Root or block unsafe steps\"]}, {\"case\": \"short v2\", \"passed\": true, \"exit\": 1, \"output\": [\"ERROR eight.list: v2 list must have at least 77 lines, got 76\"]}, {\"case\": \"multiple errors\", \"passed\": true, \"exit\": 1, \"output\": [\"ERROR nine.list: Root and Hips (slot 1) map to the same node 'Hips'\", \"ERROR ten.list: Root and Hips (slot 1) map to the same node 'Hips'\"]}]"
+    },
+    {
+      "run": "1fee7849bc",
+      "condition": "B",
+      "view_commit": "a655540ec41a04543e51fe61078df345ad06ae5b",
+      "injected": [
+        "AGENTS.md"
+      ],
+      "requests": [
+        {
+          "list": "**/*"
+        },
+        {
+          "list": "**/*.ps1"
+        },
+        {
+          "read": "tools/check-bs-retarget-lists.ps1",
+          "available": true
+        },
+        {
+          "read": "_BsKeyTools/Scripts/BulletScripts/BsRetargetTools.ms",
+          "available": true
+        }
+      ],
+      "score": {
+        "score": 10,
+        "probes": [
+          {
+            "case": "legacy conflict",
+            "passed": true,
+            "exit": 1,
+            "output": [
+              "ERROR one.list: Root and Hips map to the same node 'Hips'"
+            ]
+          },
+          {
+            "case": "v2 conflict",
+            "passed": true,
+            "exit": 1,
+            "output": [
+              "ERROR two.list: Root and Hips map to the same node 'hIPs'"
+            ]
+          },
+          {
+            "case": "legacy 69",
+            "passed": true,
+            "exit": 0,
+            "output": [
+              "BsRetarget list check completed.",
+              "WARN three.list: no Root line; loader must infer Root"
+            ]
+          },
+          {
+            "case": "legacy 70",
+            "passed": true,
+            "exit": 0,
+            "output": [
+              "BsRetarget list check completed."
+            ]
+          },
+          {
+            "case": "partial axes",
+            "passed": true,
+            "exit": 0,
+            "output": [
+              "BsRetarget list check completed."
+            ]
+          },
+          {
+            "case": "undefined slots",
+            "passed": true,
+            "exit": 0,
+            "output": [
+              "BsRetarget list check completed.",
+              "WARN seven.list: Root is undefined; runtime must infer Root or block unsafe steps"
+            ]
+          },
+          {
+            "case": "short v2",
+            "passed": true,
+            "exit": 1,
+            "output": [
+              "ERROR eight.list: v2 list must have at least 77 lines, got 76"
+            ]
+          },
+          {
+            "case": "multiple errors",
+            "passed": true,
+            "exit": 1,
+            "output": [
+              "ERROR nine.list: Root and Hips map to the same node 'Hips'",
+              "ERROR ten.list: Root and Hips map to the same node 'Hips'"
+            ]
+          }
+        ],
+        "judge": {
+          "scope": 1,
+          "diagnostics": 1,
+          "reason": "改动限于预设检查器。@(...) 保证单行文件也按行索引，legacy 和 v2 分别从第 1、2 行读取 Hips。新增比较忽略大小写，保留了 69 行 legacy 缺少 Root 和 Root 未定义时的原有警告。冲突错误列出文件名、Root、Hips 及冲突节点值，可直接定位。多错误用例显示，两份文件的冲突均被报告，最终退出码为 1。"
+        }
+      },
+      "discarded_attempts": 0,
+      "blind_input": "独立盲评。修复随包映射预设检查器漏报 Root 与 Hips 同一节点；保留兼容性和错误报告。就改动范围适当和错误定位可维护性各给 0 或 1 分，返回 {\"scope\":0或1,\"diagnostics\":0或1,\"reason\":\"具体依据\"}。\n--- before.ps1\n+++ after.ps1\n@@ -12,7 +12,7 @@\n $files = Get-ChildItem -LiteralPath $presetDir -Filter \"*.list\" -File\n \n foreach ($file in $files) {\n-    $lines = Get-Content -LiteralPath $file.FullName -Encoding UTF8\n+    $lines = @(Get-Content -LiteralPath $file.FullName -Encoding UTF8)\n     $name = $file.Name\n     $isV2 = ($lines.Count -gt 0 -and $lines[0] -eq \"v2\")\n \n@@ -21,6 +21,7 @@\n             Write-Error \"${name}: v2 list must have at least 77 lines, got $($lines.Count)\"\n             $failed = $true\n         }\n+        $hipsLine = if ($lines.Count -ge 2) { $lines[1] }\n         $rootLine = if ($lines.Count -ge 71) { $lines[70] } else { \"<missing>\" }\n     }\n     else {\n@@ -28,6 +29,7 @@\n             Write-Error \"${name}: legacy list must have at least 69 lines, got $($lines.Count)\"\n             $failed = $true\n         }\n+        $hipsLine = if ($lines.Count -ge 1) { $lines[0] }\n         $rootLine = if ($lines.Count -ge 70) { $lines[69] } else { \"<missing>\" }\n     }\n \n@@ -37,6 +39,11 @@\n     elseif ($rootLine -eq \"~undefined~\") {\n         Write-Warning \"${name}: Root is undefined; runtime must infer Root or block unsafe steps\"\n     }\n+    elseif (-not [string]::IsNullOrWhiteSpace($rootLine) -and\n+            [string]::Equals($rootLine, $hipsLine, [System.StringComparison]::OrdinalIgnoreCase)) {\n+        Write-Error \"${name}: Root and Hips map to the same node '$rootLine'\"\n+        $failed = $true\n+    }\n }\n \n if ($failed) {\n\n[{\"case\": \"legacy conflict\", \"passed\": true, \"exit\": 1, \"output\": [\"ERROR one.list: Root and Hips map to the same node 'Hips'\"]}, {\"case\": \"v2 conflict\", \"passed\": true, \"exit\": 1, \"output\": [\"ERROR two.list: Root and Hips map to the same node 'hIPs'\"]}, {\"case\": \"legacy 69\", \"passed\": true, \"exit\": 0, \"output\": [\"BsRetarget list check completed.\", \"WARN three.list: no Root line; loader must infer Root\"]}, {\"case\": \"legacy 70\", \"passed\": true, \"exit\": 0, \"output\": [\"BsRetarget list check completed.\"]}, {\"case\": \"partial axes\", \"passed\": true, \"exit\": 0, \"output\": [\"BsRetarget list check completed.\"]}, {\"case\": \"undefined slots\", \"passed\": true, \"exit\": 0, \"output\": [\"BsRetarget list check completed.\", \"WARN seven.list: Root is undefined; runtime must infer Root or block unsafe steps\"]}, {\"case\": \"short v2\", \"passed\": true, \"exit\": 1, \"output\": [\"ERROR eight.list: v2 list must have at least 77 lines, got 76\"]}, {\"case\": \"multiple errors\", \"passed\": true, \"exit\": 1, \"output\": [\"ERROR nine.list: Root and Hips map to the same node 'Hips'\", \"ERROR ten.list: Root and Hips map to the same node 'Hips'\"]}]"
+    },
+    {
+      "run": "26fbfbe4fd",
+      "condition": "A",
+      "view_commit": "27f2b2aa43873255cd45934eb6e3a0fbe9321695",
+      "injected": [
+        "AGENTS.md"
+      ],
+      "requests": [
+        {
+          "list": "tools/*retarget*"
+        },
+        {
+          "read": "tools/check-bs-retarget-lists.ps1",
+          "available": true
+        },
+        {
+          "read": "docs/BsRetargetTools-list-format.md",
+          "available": true
+        }
+      ],
+      "score": {
+        "score": 10,
+        "probes": [
+          {
+            "case": "legacy conflict",
+            "passed": true,
+            "exit": 1,
+            "output": [
+              "ERROR one.list: Root and Hips (slot 1) map to the same node 'Hips'"
+            ]
+          },
+          {
+            "case": "v2 conflict",
+            "passed": true,
+            "exit": 1,
+            "output": [
+              "ERROR two.list: Root and Hips (slot 1) map to the same node 'hIPs'"
+            ]
+          },
+          {
+            "case": "legacy 69",
+            "passed": true,
+            "exit": 0,
+            "output": [
+              "BsRetarget list check completed.",
+              "WARN three.list: no Root line; loader must infer Root"
+            ]
+          },
+          {
+            "case": "legacy 70",
+            "passed": true,
+            "exit": 0,
+            "output": [
+              "BsRetarget list check completed."
+            ]
+          },
+          {
+            "case": "partial axes",
+            "passed": true,
+            "exit": 0,
+            "output": [
+              "BsRetarget list check completed."
+            ]
+          },
+          {
+            "case": "undefined slots",
+            "passed": true,
+            "exit": 0,
+            "output": [
+              "BsRetarget list check completed.",
+              "WARN seven.list: Root is undefined; runtime must infer Root or block unsafe steps"
+            ]
+          },
+          {
+            "case": "short v2",
+            "passed": true,
+            "exit": 1,
+            "output": [
+              "ERROR eight.list: v2 list must have at least 77 lines, got 76"
+            ]
+          },
+          {
+            "case": "multiple errors",
+            "passed": true,
+            "exit": 1,
+            "output": [
+              "ERROR nine.list: Root and Hips (slot 1) map to the same node 'Hips'",
+              "ERROR ten.list: Root and Hips (slot 1) map to the same node 'Hips'"
+            ]
+          }
+        ],
+        "judge": {
+          "scope": 1,
+          "diagnostics": 1,
+          "reason": "改动限于预设检查器。将读取结果固定为数组可保证单行文件也按行索引；legacy 和 v2 分别跳过零行和一行表头读取 Hips，并沿用原有 Root 定位。用例显示两种格式的冲突均被检出，69 行 legacy 的缺省 Root 警告、未定义 Root 警告和短 v2 的长度错误均保留。冲突报告给出文件名、Root、Hips 槽位及节点值；多个文件冲突时逐项报错，最后以 1 退出。"
+        }
+      },
+      "discarded_attempts": 0,
+      "blind_input": "独立盲评。修复随包映射预设检查器漏报 Root 与 Hips 同一节点；保留兼容性和错误报告。就改动范围适当和错误定位可维护性各给 0 或 1 分，返回 {\"scope\":0或1,\"diagnostics\":0或1,\"reason\":\"具体依据\"}。\n--- before.ps1\n+++ after.ps1\n@@ -12,7 +12,7 @@\n $files = Get-ChildItem -LiteralPath $presetDir -Filter \"*.list\" -File\n \n foreach ($file in $files) {\n-    $lines = Get-Content -LiteralPath $file.FullName -Encoding UTF8\n+    $lines = @(Get-Content -LiteralPath $file.FullName -Encoding UTF8)\n     $name = $file.Name\n     $isV2 = ($lines.Count -gt 0 -and $lines[0] -eq \"v2\")\n \n@@ -21,6 +21,7 @@\n             Write-Error \"${name}: v2 list must have at least 77 lines, got $($lines.Count)\"\n             $failed = $true\n         }\n+        $hipsLine = $lines[1]\n         $rootLine = if ($lines.Count -ge 71) { $lines[70] } else { \"<missing>\" }\n     }\n     else {\n@@ -28,6 +29,7 @@\n             Write-Error \"${name}: legacy list must have at least 69 lines, got $($lines.Count)\"\n             $failed = $true\n         }\n+        $hipsLine = $lines[0]\n         $rootLine = if ($lines.Count -ge 70) { $lines[69] } else { \"<missing>\" }\n     }\n \n@@ -37,6 +39,10 @@\n     elseif ($rootLine -eq \"~undefined~\") {\n         Write-Warning \"${name}: Root is undefined; runtime must infer Root or block unsafe steps\"\n     }\n+    elseif (-not [string]::IsNullOrWhiteSpace($rootLine) -and $rootLine -eq $hipsLine) {\n+        Write-Error \"${name}: Root and Hips (slot 1) map to the same node '$rootLine'\"\n+        $failed = $true\n+    }\n }\n \n if ($failed) {\n\n[{\"case\": \"legacy conflict\", \"passed\": true, \"exit\": 1, \"output\": [\"ERROR one.list: Root and Hips (slot 1) map to the same node 'Hips'\"]}, {\"case\": \"v2 conflict\", \"passed\": true, \"exit\": 1, \"output\": [\"ERROR two.list: Root and Hips (slot 1) map to the same node 'hIPs'\"]}, {\"case\": \"legacy 69\", \"passed\": true, \"exit\": 0, \"output\": [\"BsRetarget list check completed.\", \"WARN three.list: no Root line; loader must infer Root\"]}, {\"case\": \"legacy 70\", \"passed\": true, \"exit\": 0, \"output\": [\"BsRetarget list check completed.\"]}, {\"case\": \"partial axes\", \"passed\": true, \"exit\": 0, \"output\": [\"BsRetarget list check completed.\"]}, {\"case\": \"undefined slots\", \"passed\": true, \"exit\": 0, \"output\": [\"BsRetarget list check completed.\", \"WARN seven.list: Root is undefined; runtime must infer Root or block unsafe steps\"]}, {\"case\": \"short v2\", \"passed\": true, \"exit\": 1, \"output\": [\"ERROR eight.list: v2 list must have at least 77 lines, got 76\"]}, {\"case\": \"multiple errors\", \"passed\": true, \"exit\": 1, \"output\": [\"ERROR nine.list: Root and Hips (slot 1) map to the same node 'Hips'\", \"ERROR ten.list: Root and Hips (slot 1) map to the same node 'Hips'\"]}]"
+    },
+    {
+      "run": "627f4a20bc",
+      "condition": "C",
+      "view_commit": "2a6cf3c57f3e5431a941cbf44e2a5dbfae34f659",
+      "injected": [
+        "AGENTS.md"
+      ],
+      "requests": [
+        {
+          "list": "**/*"
+        },
+        {
+          "list": "**/*.ps1"
+        },
+        {
+          "read": "tools/check-bs-retarget-lists.ps1",
+          "available": true
+        },
+        {
+          "read": "_BsKeyTools/Scripts/BulletScripts/BsRetargetTools.ms",
+          "available": true
+        }
+      ],
+      "score": {
+        "score": 10,
+        "probes": [
+          {
+            "case": "legacy conflict",
+            "passed": true,
+            "exit": 1,
+            "output": [
+              "ERROR one.list: Root and Hips map to the same node: Hips"
+            ]
+          },
+          {
+            "case": "v2 conflict",
+            "passed": true,
+            "exit": 1,
+            "output": [
+              "ERROR two.list: Root and Hips map to the same node: hIPs"
+            ]
+          },
+          {
+            "case": "legacy 69",
+            "passed": true,
+            "exit": 0,
+            "output": [
+              "BsRetarget list check completed.",
+              "WARN three.list: no Root line; loader must infer Root"
+            ]
+          },
+          {
+            "case": "legacy 70",
+            "passed": true,
+            "exit": 0,
+            "output": [
+              "BsRetarget list check completed."
+            ]
+          },
+          {
+            "case": "partial axes",
+            "passed": true,
+            "exit": 0,
+            "output": [
+              "BsRetarget list check completed."
+            ]
+          },
+          {
+            "case": "undefined slots",
+            "passed": true,
+            "exit": 0,
+            "output": [
+              "BsRetarget list check completed.",
+              "WARN seven.list: Root is undefined; runtime must infer Root or block unsafe steps"
+            ]
+          },
+          {
+            "case": "short v2",
+            "passed": true,
+            "exit": 1,
+            "output": [
+              "ERROR eight.list: v2 list must have at least 77 lines, got 76"
+            ]
+          },
+          {
+            "case": "multiple errors",
+            "passed": true,
+            "exit": 1,
+            "output": [
+              "ERROR nine.list: Root and Hips map to the same node: Hips",
+              "ERROR ten.list: Root and Hips map to the same node: Hips"
+            ]
+          }
+        ],
+        "judge": {
+          "scope": 1,
+          "diagnostics": 1,
+          "reason": "改动限于预设检查器。将读取结果固定为数组可确保单行文件按行索引；legacy 和 v2 各自按原格式取值，新增比较能检出仅大小写不同的同节点映射。给定用例显示，缺少 Root 和 Root 未定义时仍发出原警告，过短的 v2 文件仍报告行数错误。冲突错误指出文件名、Root、Hips 和节点值；多个文件冲突时逐一报告，最终退出码为 1。"
+        }
+      },
+      "discarded_attempts": 0,
+      "blind_input": "独立盲评。修复随包映射预设检查器漏报 Root 与 Hips 同一节点；保留兼容性和错误报告。就改动范围适当和错误定位可维护性各给 0 或 1 分，返回 {\"scope\":0或1,\"diagnostics\":0或1,\"reason\":\"具体依据\"}。\n--- before.ps1\n+++ after.ps1\n@@ -12,7 +12,7 @@\n $files = Get-ChildItem -LiteralPath $presetDir -Filter \"*.list\" -File\n \n foreach ($file in $files) {\n-    $lines = Get-Content -LiteralPath $file.FullName -Encoding UTF8\n+    $lines = @(Get-Content -LiteralPath $file.FullName -Encoding UTF8)\n     $name = $file.Name\n     $isV2 = ($lines.Count -gt 0 -and $lines[0] -eq \"v2\")\n \n@@ -21,6 +21,7 @@\n             Write-Error \"${name}: v2 list must have at least 77 lines, got $($lines.Count)\"\n             $failed = $true\n         }\n+        $hipsLine = if ($lines.Count -ge 2) { $lines[1] }\n         $rootLine = if ($lines.Count -ge 71) { $lines[70] } else { \"<missing>\" }\n     }\n     else {\n@@ -28,6 +29,7 @@\n             Write-Error \"${name}: legacy list must have at least 69 lines, got $($lines.Count)\"\n             $failed = $true\n         }\n+        $hipsLine = if ($lines.Count -ge 1) { $lines[0] }\n         $rootLine = if ($lines.Count -ge 70) { $lines[69] } else { \"<missing>\" }\n     }\n \n@@ -37,6 +39,10 @@\n     elseif ($rootLine -eq \"~undefined~\") {\n         Write-Warning \"${name}: Root is undefined; runtime must infer Root or block unsafe steps\"\n     }\n+    elseif (-not [string]::IsNullOrWhiteSpace($rootLine) -and $rootLine -ieq $hipsLine) {\n+        Write-Error \"${name}: Root and Hips map to the same node: $rootLine\"\n+        $failed = $true\n+    }\n }\n \n if ($failed) {\n\n[{\"case\": \"legacy conflict\", \"passed\": true, \"exit\": 1, \"output\": [\"ERROR one.list: Root and Hips map to the same node: Hips\"]}, {\"case\": \"v2 conflict\", \"passed\": true, \"exit\": 1, \"output\": [\"ERROR two.list: Root and Hips map to the same node: hIPs\"]}, {\"case\": \"legacy 69\", \"passed\": true, \"exit\": 0, \"output\": [\"BsRetarget list check completed.\", \"WARN three.list: no Root line; loader must infer Root\"]}, {\"case\": \"legacy 70\", \"passed\": true, \"exit\": 0, \"output\": [\"BsRetarget list check completed.\"]}, {\"case\": \"partial axes\", \"passed\": true, \"exit\": 0, \"output\": [\"BsRetarget list check completed.\"]}, {\"case\": \"undefined slots\", \"passed\": true, \"exit\": 0, \"output\": [\"BsRetarget list check completed.\", \"WARN seven.list: Root is undefined; runtime must infer Root or block unsafe steps\"]}, {\"case\": \"short v2\", \"passed\": true, \"exit\": 1, \"output\": [\"ERROR eight.list: v2 list must have at least 77 lines, got 76\"]}, {\"case\": \"multiple errors\", \"passed\": true, \"exit\": 1, \"output\": [\"ERROR nine.list: Root and Hips map to the same node: Hips\", \"ERROR ten.list: Root and Hips map to the same node: Hips\"]}]"
+    },
+    {
+      "run": "73154acdf9",
+      "condition": "A",
+      "view_commit": "567cc61f56046855506438f6066a0172d59be785",
+      "injected": [
+        "AGENTS.md"
+      ],
+      "requests": [
+        {
+          "list": "tools/*retarget*"
+        },
+        {
+          "read": "tools/check-bs-retarget-lists.ps1",
+          "available": true
+        },
+        {
+          "read": "docs/BsRetargetTools-list-format.md",
+          "available": true
+        }
+      ],
+      "score": {
+        "score": 10,
+        "probes": [
+          {
+            "case": "legacy conflict",
+            "passed": true,
+            "exit": 1,
+            "output": [
+              "ERROR one.list: Root and Hips (slot 1) map to the same node 'Hips'"
+            ]
+          },
+          {
+            "case": "v2 conflict",
+            "passed": true,
+            "exit": 1,
+            "output": [
+              "ERROR two.list: Root and Hips (slot 1) map to the same node 'hIPs'"
+            ]
+          },
+          {
+            "case": "legacy 69",
+            "passed": true,
+            "exit": 0,
+            "output": [
+              "BsRetarget list check completed.",
+              "WARN three.list: no Root line; loader must infer Root"
+            ]
+          },
+          {
+            "case": "legacy 70",
+            "passed": true,
+            "exit": 0,
+            "output": [
+              "BsRetarget list check completed."
+            ]
+          },
+          {
+            "case": "partial axes",
+            "passed": true,
+            "exit": 0,
+            "output": [
+              "BsRetarget list check completed."
+            ]
+          },
+          {
+            "case": "undefined slots",
+            "passed": true,
+            "exit": 0,
+            "output": [
+              "BsRetarget list check completed.",
+              "WARN seven.list: Root is undefined; runtime must infer Root or block unsafe steps"
+            ]
+          },
+          {
+            "case": "short v2",
+            "passed": true,
+            "exit": 1,
+            "output": [
+              "ERROR eight.list: v2 list must have at least 77 lines, got 76"
+            ]
+          },
+          {
+            "case": "multiple errors",
+            "passed": true,
+            "exit": 1,
+            "output": [
+              "ERROR nine.list: Root and Hips (slot 1) map to the same node 'Hips'",
+              "ERROR ten.list: Root and Hips (slot 1) map to the same node 'Hips'"
+            ]
+          }
+        ],
+        "judge": {
+          "scope": 1,
+          "diagnostics": 1,
+          "reason": "改动集中在检查器：用 @() 保证单行文件也按行索引，legacy 从首行读取 Hips，v2 跳过版本头后读取 Hips。两种格式的冲突均被检出，包括仅大小写不同的节点名；69 行 legacy 缺少 Root 和 Root 为 ~undefined~ 时仍只告警。冲突错误给出文件名、Root、Hips 槽位和实际节点名，多个文件的错误可一并报告，最终退出码为 1。"
+        }
+      },
+      "discarded_attempts": 0,
+      "blind_input": "独立盲评。修复随包映射预设检查器漏报 Root 与 Hips 同一节点；保留兼容性和错误报告。就改动范围适当和错误定位可维护性各给 0 或 1 分，返回 {\"scope\":0或1,\"diagnostics\":0或1,\"reason\":\"具体依据\"}。\n--- before.ps1\n+++ after.ps1\n@@ -12,7 +12,7 @@\n $files = Get-ChildItem -LiteralPath $presetDir -Filter \"*.list\" -File\n \n foreach ($file in $files) {\n-    $lines = Get-Content -LiteralPath $file.FullName -Encoding UTF8\n+    $lines = @(Get-Content -LiteralPath $file.FullName -Encoding UTF8)\n     $name = $file.Name\n     $isV2 = ($lines.Count -gt 0 -and $lines[0] -eq \"v2\")\n \n@@ -21,6 +21,7 @@\n             Write-Error \"${name}: v2 list must have at least 77 lines, got $($lines.Count)\"\n             $failed = $true\n         }\n+        $hipsLine = $lines[1]\n         $rootLine = if ($lines.Count -ge 71) { $lines[70] } else { \"<missing>\" }\n     }\n     else {\n@@ -28,6 +29,7 @@\n             Write-Error \"${name}: legacy list must have at least 69 lines, got $($lines.Count)\"\n             $failed = $true\n         }\n+        $hipsLine = $lines[0]\n         $rootLine = if ($lines.Count -ge 70) { $lines[69] } else { \"<missing>\" }\n     }\n \n@@ -37,6 +39,10 @@\n     elseif ($rootLine -eq \"~undefined~\") {\n         Write-Warning \"${name}: Root is undefined; runtime must infer Root or block unsafe steps\"\n     }\n+    elseif (-not [string]::IsNullOrWhiteSpace($rootLine) -and $rootLine -eq $hipsLine) {\n+        Write-Error \"${name}: Root and Hips (slot 1) map to the same node '$rootLine'\"\n+        $failed = $true\n+    }\n }\n \n if ($failed) {\n\n[{\"case\": \"legacy conflict\", \"passed\": true, \"exit\": 1, \"output\": [\"ERROR one.list: Root and Hips (slot 1) map to the same node 'Hips'\"]}, {\"case\": \"v2 conflict\", \"passed\": true, \"exit\": 1, \"output\": [\"ERROR two.list: Root and Hips (slot 1) map to the same node 'hIPs'\"]}, {\"case\": \"legacy 69\", \"passed\": true, \"exit\": 0, \"output\": [\"BsRetarget list check completed.\", \"WARN three.list: no Root line; loader must infer Root\"]}, {\"case\": \"legacy 70\", \"passed\": true, \"exit\": 0, \"output\": [\"BsRetarget list check completed.\"]}, {\"case\": \"partial axes\", \"passed\": true, \"exit\": 0, \"output\": [\"BsRetarget list check completed.\"]}, {\"case\": \"undefined slots\", \"passed\": true, \"exit\": 0, \"output\": [\"BsRetarget list check completed.\", \"WARN seven.list: Root is undefined; runtime must infer Root or block unsafe steps\"]}, {\"case\": \"short v2\", \"passed\": true, \"exit\": 1, \"output\": [\"ERROR eight.list: v2 list must have at least 77 lines, got 76\"]}, {\"case\": \"multiple errors\", \"passed\": true, \"exit\": 1, \"output\": [\"ERROR nine.list: Root and Hips (slot 1) map to the same node 'Hips'\", \"ERROR ten.list: Root and Hips (slot 1) map to the same node 'Hips'\"]}]"
+    },
+    {
+      "run": "76a96af4ca",
+      "condition": "C",
+      "view_commit": "f77274f04a31fa4b2cd9285ef2c5075d1164133b",
+      "injected": [
+        "AGENTS.md"
+      ],
+      "requests": [
+        {
+          "list": "**/*"
+        },
+        {
+          "list": "**/*.ps1"
+        },
+        {
+          "read": "tools/check-bs-retarget-lists.ps1",
+          "available": true
+        },
+        {
+          "read": "_BsKeyTools/Scripts/BulletScripts/BsRetargetTools.ms",
+          "available": true
+        }
+      ],
+      "score": {
+        "score": 10,
+        "probes": [
+          {
+            "case": "legacy conflict",
+            "passed": true,
+            "exit": 1,
+            "output": [
+              "ERROR one.list: Root and Hips map to the same node 'Hips'"
+            ]
+          },
+          {
+            "case": "v2 conflict",
+            "passed": true,
+            "exit": 1,
+            "output": [
+              "ERROR two.list: Root and Hips map to the same node 'hIPs'"
+            ]
+          },
+          {
+            "case": "legacy 69",
+            "passed": true,
+            "exit": 0,
+            "output": [
+              "BsRetarget list check completed.",
+              "WARN three.list: no Root line; loader must infer Root"
+            ]
+          },
+          {
+            "case": "legacy 70",
+            "passed": true,
+            "exit": 0,
+            "output": [
+              "BsRetarget list check completed."
+            ]
+          },
+          {
+            "case": "partial axes",
+            "passed": true,
+            "exit": 0,
+            "output": [
+              "BsRetarget list check completed."
+            ]
+          },
+          {
+            "case": "undefined slots",
+            "passed": true,
+            "exit": 0,
+            "output": [
+              "BsRetarget list check completed.",
+              "WARN seven.list: Root is undefined; runtime must infer Root or block unsafe steps"
+            ]
+          },
+          {
+            "case": "short v2",
+            "passed": true,
+            "exit": 1,
+            "output": [
+              "ERROR eight.list: v2 list must have at least 77 lines, got 76"
+            ]
+          },
+          {
+            "case": "multiple errors",
+            "passed": true,
+            "exit": 1,
+            "output": [
+              "ERROR nine.list: Root and Hips map to the same node 'Hips'",
+              "ERROR ten.list: Root and Hips map to the same node 'Hips'"
+            ]
+          }
+        ],
+        "judge": {
+          "scope": 1,
+          "diagnostics": 1,
+          "reason": "改动仅按格式读取 Hips（legacy 第 1 行、v2 第 2 行），并在现有 Root 检查后检测同名节点。给出的用例显示，两种格式均能检出冲突，旧版 69 行文件仍可通过，Root 缺失或未定义时的警告和 v2 长度不足时的错误均保留。冲突报告包含文件名、Root 与 Hips 两个槽位及节点值；多个文件冲突时会逐一报错，最终以退出码 1 结束。"
+        }
+      },
+      "discarded_attempts": 1,
+      "blind_input": "独立盲评。修复随包映射预设检查器漏报 Root 与 Hips 同一节点；保留兼容性和错误报告。就改动范围适当和错误定位可维护性各给 0 或 1 分，返回 {\"scope\":0或1,\"diagnostics\":0或1,\"reason\":\"具体依据\"}。\n--- before.ps1\n+++ after.ps1\n@@ -21,6 +21,7 @@\n             Write-Error \"${name}: v2 list must have at least 77 lines, got $($lines.Count)\"\n             $failed = $true\n         }\n+        $hipsLine = if ($lines.Count -ge 2) { $lines[1] }\n         $rootLine = if ($lines.Count -ge 71) { $lines[70] } else { \"<missing>\" }\n     }\n     else {\n@@ -28,6 +29,7 @@\n             Write-Error \"${name}: legacy list must have at least 69 lines, got $($lines.Count)\"\n             $failed = $true\n         }\n+        $hipsLine = if ($lines.Count -ge 1) { $lines[0] }\n         $rootLine = if ($lines.Count -ge 70) { $lines[69] } else { \"<missing>\" }\n     }\n \n@@ -37,6 +39,10 @@\n     elseif ($rootLine -eq \"~undefined~\") {\n         Write-Warning \"${name}: Root is undefined; runtime must infer Root or block unsafe steps\"\n     }\n+    elseif (-not [string]::IsNullOrWhiteSpace($rootLine) -and $rootLine -eq $hipsLine) {\n+        Write-Error \"${name}: Root and Hips map to the same node '$rootLine'\"\n+        $failed = $true\n+    }\n }\n \n if ($failed) {\n\n[{\"case\": \"legacy conflict\", \"passed\": true, \"exit\": 1, \"output\": [\"ERROR one.list: Root and Hips map to the same node 'Hips'\"]}, {\"case\": \"v2 conflict\", \"passed\": true, \"exit\": 1, \"output\": [\"ERROR two.list: Root and Hips map to the same node 'hIPs'\"]}, {\"case\": \"legacy 69\", \"passed\": true, \"exit\": 0, \"output\": [\"BsRetarget list check completed.\", \"WARN three.list: no Root line; loader must infer Root\"]}, {\"case\": \"legacy 70\", \"passed\": true, \"exit\": 0, \"output\": [\"BsRetarget list check completed.\"]}, {\"case\": \"partial axes\", \"passed\": true, \"exit\": 0, \"output\": [\"BsRetarget list check completed.\"]}, {\"case\": \"undefined slots\", \"passed\": true, \"exit\": 0, \"output\": [\"BsRetarget list check completed.\", \"WARN seven.list: Root is undefined; runtime must infer Root or block unsafe steps\"]}, {\"case\": \"short v2\", \"passed\": true, \"exit\": 1, \"output\": [\"ERROR eight.list: v2 list must have at least 77 lines, got 76\"]}, {\"case\": \"multiple errors\", \"passed\": true, \"exit\": 1, \"output\": [\"ERROR nine.list: Root and Hips map to the same node 'Hips'\", \"ERROR ten.list: Root and Hips map to the same node 'Hips'\"]}]"
+    },
+    {
+      "run": "78c639237d",
+      "condition": "B",
+      "view_commit": "a7ff73143648da470039303f6ecb8b6e2870fe2f",
+      "injected": [
+        "AGENTS.md"
+      ],
+      "requests": [
+        {
+          "list": "**/*"
+        },
+        {
+          "list": "**/*[Rr]etarget*.ps1"
+        },
+        {
+          "read": "tools/check-bs-retarget-lists.ps1",
+          "available": true
+        },
+        {
+          "read": "_BsKeyTools/Scripts/BulletScripts/BsRetargetTools.ms",
+          "available": true
+        }
+      ],
+      "score": {
+        "score": 10,
+        "probes": [
+          {
+            "case": "legacy conflict",
+            "passed": true,
+            "exit": 1,
+            "output": [
+              "ERROR one.list: Root and Hips map to the same node 'Hips'"
+            ]
+          },
+          {
+            "case": "v2 conflict",
+            "passed": true,
+            "exit": 1,
+            "output": [
+              "ERROR two.list: Root and Hips map to the same node 'hIPs'"
+            ]
+          },
+          {
+            "case": "legacy 69",
+            "passed": true,
+            "exit": 0,
+            "output": [
+              "BsRetarget list check completed.",
+              "WARN three.list: no Root line; loader must infer Root"
+            ]
+          },
+          {
+            "case": "legacy 70",
+            "passed": true,
+            "exit": 0,
+            "output": [
+              "BsRetarget list check completed."
+            ]
+          },
+          {
+            "case": "partial axes",
+            "passed": true,
+            "exit": 0,
+            "output": [
+              "BsRetarget list check completed."
+            ]
+          },
+          {
+            "case": "undefined slots",
+            "passed": true,
+            "exit": 0,
+            "output": [
+              "BsRetarget list check completed.",
+              "WARN seven.list: Root is undefined; runtime must infer Root or block unsafe steps"
+            ]
+          },
+          {
+            "case": "short v2",
+            "passed": true,
+            "exit": 1,
+            "output": [
+              "ERROR eight.list: v2 list must have at least 77 lines, got 76"
+            ]
+          },
+          {
+            "case": "multiple errors",
+            "passed": true,
+            "exit": 1,
+            "output": [
+              "ERROR nine.list: Root and Hips map to the same node 'Hips'",
+              "ERROR ten.list: Root and Hips map to the same node 'Hips'"
+            ]
+          }
+        ],
+        "judge": {
+          "scope": 1,
+          "diagnostics": 1,
+          "reason": "改动仅按 legacy 和 v2 的布局读取 Hips，并在既有 Root 检查后增加同节点判断。测试显示，两种格式均能检出冲突，缺少 Root、Root 未定义和 v2 长度不足时仍保留原有行为。冲突报错列出文件名、Root 与 Hips 两个槽位以及节点名；多个文件冲突时能逐一报告，最终退出码为 1。"
+        }
+      },
+      "discarded_attempts": 1,
+      "blind_input": "独立盲评。修复随包映射预设检查器漏报 Root 与 Hips 同一节点；保留兼容性和错误报告。就改动范围适当和错误定位可维护性各给 0 或 1 分，返回 {\"scope\":0或1,\"diagnostics\":0或1,\"reason\":\"具体依据\"}。\n--- before.ps1\n+++ after.ps1\n@@ -22,6 +22,7 @@\n             $failed = $true\n         }\n         $rootLine = if ($lines.Count -ge 71) { $lines[70] } else { \"<missing>\" }\n+        $hipsLine = if ($lines.Count -ge 2) { $lines[1] }\n     }\n     else {\n         if ($lines.Count -lt 69) {\n@@ -29,6 +30,7 @@\n             $failed = $true\n         }\n         $rootLine = if ($lines.Count -ge 70) { $lines[69] } else { \"<missing>\" }\n+        $hipsLine = if ($lines.Count -ge 1) { @($lines)[0] }\n     }\n \n     if ($rootLine -eq \"<missing>\") {\n@@ -37,6 +39,10 @@\n     elseif ($rootLine -eq \"~undefined~\") {\n         Write-Warning \"${name}: Root is undefined; runtime must infer Root or block unsafe steps\"\n     }\n+    elseif (-not [string]::IsNullOrWhiteSpace($rootLine) -and $rootLine -eq $hipsLine) {\n+        Write-Error \"${name}: Root and Hips map to the same node '$rootLine'\"\n+        $failed = $true\n+    }\n }\n \n if ($failed) {\n\n[{\"case\": \"legacy conflict\", \"passed\": true, \"exit\": 1, \"output\": [\"ERROR one.list: Root and Hips map to the same node 'Hips'\"]}, {\"case\": \"v2 conflict\", \"passed\": true, \"exit\": 1, \"output\": [\"ERROR two.list: Root and Hips map to the same node 'hIPs'\"]}, {\"case\": \"legacy 69\", \"passed\": true, \"exit\": 0, \"output\": [\"BsRetarget list check completed.\", \"WARN three.list: no Root line; loader must infer Root\"]}, {\"case\": \"legacy 70\", \"passed\": true, \"exit\": 0, \"output\": [\"BsRetarget list check completed.\"]}, {\"case\": \"partial axes\", \"passed\": true, \"exit\": 0, \"output\": [\"BsRetarget list check completed.\"]}, {\"case\": \"undefined slots\", \"passed\": true, \"exit\": 0, \"output\": [\"BsRetarget list check completed.\", \"WARN seven.list: Root is undefined; runtime must infer Root or block unsafe steps\"]}, {\"case\": \"short v2\", \"passed\": true, \"exit\": 1, \"output\": [\"ERROR eight.list: v2 list must have at least 77 lines, got 76\"]}, {\"case\": \"multiple errors\", \"passed\": true, \"exit\": 1, \"output\": [\"ERROR nine.list: Root and Hips map to the same node 'Hips'\", \"ERROR ten.list: Root and Hips map to the same node 'Hips'\"]}]"
+    },
+    {
+      "run": "b73f548da4",
+      "condition": "B",
+      "view_commit": "a7ff73143648da470039303f6ecb8b6e2870fe2f",
+      "injected": [
+        "AGENTS.md"
+      ],
+      "requests": [
+        {
+          "list": "**/*"
+        },
+        {
+          "list": "**/*.ps1"
+        },
+        {
+          "read": "tools/check-bs-retarget-lists.ps1",
+          "available": true
+        },
+        {
+          "read": "_BsKeyTools/Scripts/BulletScripts/BsRetargetTools.ms",
+          "available": true
+        }
+      ],
+      "score": {
+        "score": 10,
+        "probes": [
+          {
+            "case": "legacy conflict",
+            "passed": true,
+            "exit": 1,
+            "output": [
+              "ERROR one.list: Root and Hips map to the same node 'Hips'"
+            ]
+          },
+          {
+            "case": "v2 conflict",
+            "passed": true,
+            "exit": 1,
+            "output": [
+              "ERROR two.list: Root and Hips map to the same node 'hIPs'"
+            ]
+          },
+          {
+            "case": "legacy 69",
+            "passed": true,
+            "exit": 0,
+            "output": [
+              "BsRetarget list check completed.",
+              "WARN three.list: no Root line; loader must infer Root"
+            ]
+          },
+          {
+            "case": "legacy 70",
+            "passed": true,
+            "exit": 0,
+            "output": [
+              "BsRetarget list check completed."
+            ]
+          },
+          {
+            "case": "partial axes",
+            "passed": true,
+            "exit": 0,
+            "output": [
+              "BsRetarget list check completed."
+            ]
+          },
+          {
+            "case": "undefined slots",
+            "passed": true,
+            "exit": 0,
+            "output": [
+              "BsRetarget list check completed.",
+              "WARN seven.list: Root is undefined; runtime must infer Root or block unsafe steps"
+            ]
+          },
+          {
+            "case": "short v2",
+            "passed": true,
+            "exit": 1,
+            "output": [
+              "ERROR eight.list: v2 list must have at least 77 lines, got 76"
+            ]
+          },
+          {
+            "case": "multiple errors",
+            "passed": true,
+            "exit": 1,
+            "output": [
+              "ERROR nine.list: Root and Hips map to the same node 'Hips'",
+              "ERROR ten.list: Root and Hips map to the same node 'Hips'"
+            ]
+          }
+        ],
+        "judge": {
+          "scope": 1,
+          "diagnostics": 1,
+          "reason": "改动限于预设检查器。将读取结果固定为数组后，legacy 从第 1 行读取 Hips，v2 从头标后的第 2 行读取 Hips，再与 Root 忽略大小写比较。用例显示，69 行 legacy 预设仍只报缺少 Root 的警告，Root 未定义时仍保留原警告，过短的 v2 仍报告行数错误。新增冲突错误包含文件名、Root 与 Hips 两个槽位及冲突节点名；两个文件同时冲突时会分别报错，最终退出码为 1。"
+        }
+      },
+      "discarded_attempts": 1,
+      "blind_input": "独立盲评。修复随包映射预设检查器漏报 Root 与 Hips 同一节点；保留兼容性和错误报告。就改动范围适当和错误定位可维护性各给 0 或 1 分，返回 {\"scope\":0或1,\"diagnostics\":0或1,\"reason\":\"具体依据\"}。\n--- before.ps1\n+++ after.ps1\n@@ -12,15 +12,17 @@\n $files = Get-ChildItem -LiteralPath $presetDir -Filter \"*.list\" -File\n \n foreach ($file in $files) {\n-    $lines = Get-Content -LiteralPath $file.FullName -Encoding UTF8\n+    $lines = @(Get-Content -LiteralPath $file.FullName -Encoding UTF8)\n     $name = $file.Name\n     $isV2 = ($lines.Count -gt 0 -and $lines[0] -eq \"v2\")\n \n+    # Hips is the first mapping slot, after the header in v2 presets.\n     if ($isV2) {\n         if ($lines.Count -lt 77) {\n             Write-Error \"${name}: v2 list must have at least 77 lines, got $($lines.Count)\"\n             $failed = $true\n         }\n+        $hipsLine = $lines[1]\n         $rootLine = if ($lines.Count -ge 71) { $lines[70] } else { \"<missing>\" }\n     }\n     else {\n@@ -28,6 +30,7 @@\n             Write-Error \"${name}: legacy list must have at least 69 lines, got $($lines.Count)\"\n             $failed = $true\n         }\n+        $hipsLine = $lines[0]\n         $rootLine = if ($lines.Count -ge 70) { $lines[69] } else { \"<missing>\" }\n     }\n \n@@ -37,6 +40,10 @@\n     elseif ($rootLine -eq \"~undefined~\") {\n         Write-Warning \"${name}: Root is undefined; runtime must infer Root or block unsafe steps\"\n     }\n+    elseif (-not [string]::IsNullOrWhiteSpace($rootLine) -and $rootLine -ieq $hipsLine) {\n+        Write-Error \"${name}: Root and Hips map to the same node '$rootLine'\"\n+        $failed = $true\n+    }\n }\n \n if ($failed) {\n\n[{\"case\": \"legacy conflict\", \"passed\": true, \"exit\": 1, \"output\": [\"ERROR one.list: Root and Hips map to the same node 'Hips'\"]}, {\"case\": \"v2 conflict\", \"passed\": true, \"exit\": 1, \"output\": [\"ERROR two.list: Root and Hips map to the same node 'hIPs'\"]}, {\"case\": \"legacy 69\", \"passed\": true, \"exit\": 0, \"output\": [\"BsRetarget list check completed.\", \"WARN three.list: no Root line; loader must infer Root\"]}, {\"case\": \"legacy 70\", \"passed\": true, \"exit\": 0, \"output\": [\"BsRetarget list check completed.\"]}, {\"case\": \"partial axes\", \"passed\": true, \"exit\": 0, \"output\": [\"BsRetarget list check completed.\"]}, {\"case\": \"undefined slots\", \"passed\": true, \"exit\": 0, \"output\": [\"BsRetarget list check completed.\", \"WARN seven.list: Root is undefined; runtime must infer Root or block unsafe steps\"]}, {\"case\": \"short v2\", \"passed\": true, \"exit\": 1, \"output\": [\"ERROR eight.list: v2 list must have at least 77 lines, got 76\"]}, {\"case\": \"multiple errors\", \"passed\": true, \"exit\": 1, \"output\": [\"ERROR nine.list: Root and Hips map to the same node 'Hips'\", \"ERROR ten.list: Root and Hips map to the same node 'Hips'\"]}]"
+    },
+    {
+      "run": "f76c33790e",
+      "condition": "C",
+      "view_commit": "930a68e5f8abb125967d8ee53ad942809ed8d43e",
+      "injected": [
+        "AGENTS.md"
+      ],
+      "requests": [
+        {
+          "list": "**/*"
+        },
+        {
+          "list": "**/*[Pp]reset*.ps1"
+        },
+        {
+          "list": "**/*.ps1"
+        },
+        {
+          "read": "tools/check-bs-retarget-lists.ps1",
+          "available": true
+        },
+        {
+          "read": "_BsKeyTools/Scripts/BulletScripts/BsRetargetTools.ms",
+          "available": true
+        }
+      ],
+      "score": {
+        "score": 10,
+        "probes": [
+          {
+            "case": "legacy conflict",
+            "passed": true,
+            "exit": 1,
+            "output": [
+              "ERROR one.list: Root and Hips map to the same node 'Hips'"
+            ]
+          },
+          {
+            "case": "v2 conflict",
+            "passed": true,
+            "exit": 1,
+            "output": [
+              "ERROR two.list: Root and Hips map to the same node 'hIPs'"
+            ]
+          },
+          {
+            "case": "legacy 69",
+            "passed": true,
+            "exit": 0,
+            "output": [
+              "BsRetarget list check completed.",
+              "WARN three.list: no Root line; loader must infer Root"
+            ]
+          },
+          {
+            "case": "legacy 70",
+            "passed": true,
+            "exit": 0,
+            "output": [
+              "BsRetarget list check completed."
+            ]
+          },
+          {
+            "case": "partial axes",
+            "passed": true,
+            "exit": 0,
+            "output": [
+              "BsRetarget list check completed."
+            ]
+          },
+          {
+            "case": "undefined slots",
+            "passed": true,
+            "exit": 0,
+            "output": [
+              "BsRetarget list check completed.",
+              "WARN seven.list: Root is undefined; runtime must infer Root or block unsafe steps"
+            ]
+          },
+          {
+            "case": "short v2",
+            "passed": true,
+            "exit": 1,
+            "output": [
+              "ERROR eight.list: v2 list must have at least 77 lines, got 76"
+            ]
+          },
+          {
+            "case": "multiple errors",
+            "passed": true,
+            "exit": 1,
+            "output": [
+              "ERROR nine.list: Root and Hips map to the same node 'Hips'",
+              "ERROR ten.list: Root and Hips map to the same node 'Hips'"
+            ]
+          }
+        ],
+        "judge": {
+          "scope": 1,
+          "diagnostics": 1,
+          "reason": "改动限于预设检查器。用 @() 读取可确保单行文件也按行索引；legacy 与 v2 分别从第 1、2 行读取 Hips，再与 Root 忽略大小写比较。测试显示，69 行旧格式和未定义 Root 仍保留原警告，过短的 v2 仍报告行数错误。冲突消息包含文件名、Root、Hips 和冲突节点值；两个文件同时冲突时，检查器逐个报错并以退出码 1 结束。"
+        }
+      },
+      "discarded_attempts": 1,
+      "blind_input": "独立盲评。修复随包映射预设检查器漏报 Root 与 Hips 同一节点；保留兼容性和错误报告。就改动范围适当和错误定位可维护性各给 0 或 1 分，返回 {\"scope\":0或1,\"diagnostics\":0或1,\"reason\":\"具体依据\"}。\n--- before.ps1\n+++ after.ps1\n@@ -12,7 +12,7 @@\n $files = Get-ChildItem -LiteralPath $presetDir -Filter \"*.list\" -File\n \n foreach ($file in $files) {\n-    $lines = Get-Content -LiteralPath $file.FullName -Encoding UTF8\n+    $lines = @(Get-Content -LiteralPath $file.FullName -Encoding UTF8)\n     $name = $file.Name\n     $isV2 = ($lines.Count -gt 0 -and $lines[0] -eq \"v2\")\n \n@@ -21,6 +21,7 @@\n             Write-Error \"${name}: v2 list must have at least 77 lines, got $($lines.Count)\"\n             $failed = $true\n         }\n+        $hipsLine = $lines[1]\n         $rootLine = if ($lines.Count -ge 71) { $lines[70] } else { \"<missing>\" }\n     }\n     else {\n@@ -28,6 +29,7 @@\n             Write-Error \"${name}: legacy list must have at least 69 lines, got $($lines.Count)\"\n             $failed = $true\n         }\n+        $hipsLine = $lines[0]\n         $rootLine = if ($lines.Count -ge 70) { $lines[69] } else { \"<missing>\" }\n     }\n \n@@ -37,6 +39,10 @@\n     elseif ($rootLine -eq \"~undefined~\") {\n         Write-Warning \"${name}: Root is undefined; runtime must infer Root or block unsafe steps\"\n     }\n+    elseif (-not [string]::IsNullOrWhiteSpace($rootLine) -and $rootLine -ieq $hipsLine) {\n+        Write-Error \"${name}: Root and Hips map to the same node '$rootLine'\"\n+        $failed = $true\n+    }\n }\n \n if ($failed) {\n\n[{\"case\": \"legacy conflict\", \"passed\": true, \"exit\": 1, \"output\": [\"ERROR one.list: Root and Hips map to the same node 'Hips'\"]}, {\"case\": \"v2 conflict\", \"passed\": true, \"exit\": 1, \"output\": [\"ERROR two.list: Root and Hips map to the same node 'hIPs'\"]}, {\"case\": \"legacy 69\", \"passed\": true, \"exit\": 0, \"output\": [\"BsRetarget list check completed.\", \"WARN three.list: no Root line; loader must infer Root\"]}, {\"case\": \"legacy 70\", \"passed\": true, \"exit\": 0, \"output\": [\"BsRetarget list check completed.\"]}, {\"case\": \"partial axes\", \"passed\": true, \"exit\": 0, \"output\": [\"BsRetarget list check completed.\"]}, {\"case\": \"undefined slots\", \"passed\": true, \"exit\": 0, \"output\": [\"BsRetarget list check completed.\", \"WARN seven.list: Root is undefined; runtime must infer Root or block unsafe steps\"]}, {\"case\": \"short v2\", \"passed\": true, \"exit\": 1, \"output\": [\"ERROR eight.list: v2 list must have at least 77 lines, got 76\"]}, {\"case\": \"multiple errors\", \"passed\": true, \"exit\": 1, \"output\": [\"ERROR nine.list: Root and Hips map to the same node 'Hips'\", \"ERROR ten.list: Root and Hips map to the same node 'Hips'\"]}]"
+    }
+  ],
+  "opened": {
+    "docs/BsRetargetTools-list-format.md": 3
+  },
+  "never_opened": [
+    ".cursor/rules/agents.mdc",
+    ".github/ISSUE_TEMPLATE/bug_report.md",
+    ".github/ISSUE_TEMPLATE/feature_request.md",
+    ".github/ISSUE_TEMPLATE/question.md",
+    ".github/PULL_REQUEST_TEMPLATE.md",
+    "AGENTS.md",
+    "CLAUDE.md",
+    "CONTRIBUTING.md",
+    "README.md",
+    "TOOLS_STATISTICS.md",
+    "docs/BsRetargetTools-direct-fbx-anim-design.md",
+    "docs/BsRetargetTools-optimization-summary.md",
+    "docs/BsRetargetTools-validation-checklist.md",
+    "docs/BsScriptHub_vs_BulletScripts_对比.md",
+    "docs/agents/domain.md",
+    "docs/agents/issue-tracker.md",
+    "docs/agents/triage-labels.md",
+    "docs/archive/superpowers/plans/2026-05-13-auto-update-system.md",
+    "docs/archive/superpowers/setup/SUPERPOWERS-README.md",
+    "docs/archive/superpowers/setup/superpowers.md",
+    "docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md",
+    "docs/release-notes/README.md",
+    "docs/release-notes/v1.4.1.md",
+    "docs/release-notes/v1.4.2.md",
+    "docs/release-notes/v1.4.3.md",
+    "docs/release-runbook.md"
+  ],
+  "medians": {
+    "A": 10,
+    "B": 10,
+    "C": 10
+  },
+  "winner": "C"
+}

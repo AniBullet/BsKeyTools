@@ -1,0 +1,21 @@
+name: Repository checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: powershell
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python tools/check_source_encoding.py
+      - run: ./tools/check-agent-rules.ps1 -ContentOnly
+      - run: ./tools/check-bs-retarget-script.ps1
+      - run: python tools/check_retarget_order.py
+      - run: ./tools/check-bs-retarget-lists.ps1
+      - run: python -m unittest discover -s tests

@@ -1,3 +1,4 @@
+param([switch]$ContentOnly)
 $ErrorActionPreference = "Stop"
 
 $repoRoot = Split-Path -Parent $PSScriptRoot
@@ -37,31 +38,21 @@ if ($canonicalText.Contains("`r")) {
     exit 1
 }
 
-$requiredMarkers = @(
-    "Repository Agent Rules",
-    "alwaysApply: true",
-    "MaxScript",
-    "tools/check-bs-retarget-script.ps1",
-    "docs/BsRetargetTools-validation-checklist.md"
-)
-
-foreach ($marker in $requiredMarkers) {
-    if (-not $canonicalText.Contains($marker)) {
-        Write-Error "Required marker missing from AGENTS.md: $marker"
-        exit 1
-    }
+if ($canonicalText -notmatch '\A---\n(?:[^\n]*\n)*?alwaysApply: true\n(?:[^\n]*\n)*?---\n') {
+    Write-Error "Cursor mirror requires alwaysApply: true in its frontmatter."
+    exit 1
 }
 
 $fsutil = Get-Command fsutil.exe -ErrorAction SilentlyContinue
 $hardlinkNames = $null
-if ($fsutil) {
+if ($fsutil -and -not $ContentOnly) {
     $hardlinkOutput = & $fsutil.Source hardlink list $canonical 2>&1
     if ($LASTEXITCODE -eq 0) {
         $hardlinkNames = @($hardlinkOutput | ForEach-Object { ([string]$_).Trim().Replace('/', '\').ToLowerInvariant() })
     } else {
         Write-Warning "fsutil hardlink list failed; hardlink check skipped: $hardlinkOutput"
     }
-} else {
+} elseif (-not $ContentOnly) {
     Write-Warning "fsutil.exe not found; hardlink check skipped."
 }
 

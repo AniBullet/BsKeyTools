@@ -6,7 +6,7 @@
 # Default: normalize to LF on checkout
 * text=auto eol=lf
 
-# Line endings only. Encoding/BOM rules per file type live in AGENTS.md.
+# Source encoding is checked by tools/check_source_encoding.py.
 
 # MAXScript and related script files — always LF
 *.ms   text eol=lf

@@ -1,0 +1,1669 @@
+基线文件	起行	止行	类别	依据或可执行探测
+.github/ISSUE_TEMPLATE/bug_report.md	1	1	S	YAML 前置区开始分隔符
+.github/ISSUE_TEMPLATE/bug_report.md	2	6	R	声明模板名称、用途、预填标题、标签和空指派字段
+.github/ISSUE_TEMPLATE/bug_report.md	7	7	S	YAML 前置区结束分隔符
+.github/ISSUE_TEMPLATE/bug_report.md	9	9	S	问题描述栏目标题
+.github/ISSUE_TEMPLATE/bug_report.md	10	10	J	提示报告者简述遇到的问题
+.github/ISSUE_TEMPLATE/bug_report.md	14	14	S	复现步骤栏目标题
+.github/ISSUE_TEMPLATE/bug_report.md	16	18	S	空白有序列表占位
+.github/ISSUE_TEMPLATE/bug_report.md	20	20	S	预期行为栏目标题
+.github/ISSUE_TEMPLATE/bug_report.md	21	21	J	请报告者填写期望发生的行为
+.github/ISSUE_TEMPLATE/bug_report.md	25	25	S	环境信息栏目标题
+.github/ISSUE_TEMPLATE/bug_report.md	27	29	S	三个待填写的环境字段标签
+.github/ISSUE_TEMPLATE/bug_report.md	31	31	S	截图或日志栏目标题
+.github/ISSUE_TEMPLATE/bug_report.md	32	32	J	请报告者在有相关材料时贴出错误信息、截图或录屏
+.github/ISSUE_TEMPLATE/feature_request.md	1	1	S	YAML 前置区起始分隔符
+.github/ISSUE_TEMPLATE/feature_request.md	2	6	R	配置模板名称、简介、预填标题、标签和空指派人
+.github/ISSUE_TEMPLATE/feature_request.md	7	7	S	YAML 前置区结束分隔符
+.github/ISSUE_TEMPLATE/feature_request.md	9	9	S	功能描述章节标题
+.github/ISSUE_TEMPLATE/feature_request.md	10	10	J	提示填写希望添加的功能
+.github/ISSUE_TEMPLATE/feature_request.md	14	14	S	使用场景章节标题
+.github/ISSUE_TEMPLATE/feature_request.md	15	15	J	提示说明待解决的问题和使用时机
+.github/ISSUE_TEMPLATE/feature_request.md	19	19	S	参考示例章节标题
+.github/ISSUE_TEMPLATE/feature_request.md	20	20	J	提示按需提供类似实现作为参考
+.github/ISSUE_TEMPLATE/feature_request.md	24	24	S	补充说明章节标题
+.github/ISSUE_TEMPLATE/feature_request.md	25	25	J	提示补充有助于理解需求的信息
+.github/ISSUE_TEMPLATE/question.md	1	1	S	YAML 前置区起始分隔符
+.github/ISSUE_TEMPLATE/question.md	2	6	R	模板配置依次指定名称、用途说明、标题前缀、标签和空指派人
+.github/ISSUE_TEMPLATE/question.md	7	7	S	YAML 前置区结束分隔符
+.github/ISSUE_TEMPLATE/question.md	9	9	S	问题栏目标题
+.github/ISSUE_TEMPLATE/question.md	13	13	S	已尝试的方法栏目标题
+.github/ISSUE_TEMPLATE/question.md	14	14	J	注释提示填写者说明尝试过的方法
+.github/ISSUE_TEMPLATE/question.md	18	18	S	环境信息栏目标题
+.github/ISSUE_TEMPLATE/question.md	18	18	J	括号提示填写者按相关性提供环境信息
+.github/ISSUE_TEMPLATE/question.md	20	22	S	三个供填写的环境信息字段标签，值均为空
+.github/ISSUE_TEMPLATE/question.md	24	24	S	补充信息栏目标题
+.github/PULL_REQUEST_TEMPLATE.md	1	1	S	章节标题
+.github/PULL_REQUEST_TEMPLATE.md	5	5	S	章节标题
+.github/PULL_REQUEST_TEMPLATE.md	7	12	J	由提交者勾选适用的改动类型
+.github/PULL_REQUEST_TEMPLATE.md	14	14	S	章节标题
+.github/PULL_REQUEST_TEMPLATE.md	16	16	R	展示关联 Issue 的关键字和编号占位格式
+.github/PULL_REQUEST_TEMPLATE.md	18	18	S	章节标题
+.github/PULL_REQUEST_TEMPLATE.md	20	21	S	待填写的环境字段，未指定版本或系统
+.github/PULL_REQUEST_TEMPLATE.md	23	23	S	章节标题
+.github/PULL_REQUEST_TEMPLATE.md	24	24	J	请提交者在有界面改动或新功能时提供截图或 GIF
+.github/PULL_REQUEST_TEMPLATE.md	28	28	S	章节标题
+.github/PULL_REQUEST_TEMPLATE.md	30	30	J	由提交者确认已测试代码，未指定测试用例或预期结果
+.github/PULL_REQUEST_TEMPLATE.md	31	31	J	注释是否必要由人工判断
+.github/PULL_REQUEST_TEMPLATE.md	32	32	E	读取 PR 的目标分支，等于 dev 时满足要求
+.github/PULL_REQUEST_TEMPLATE.md	34	34	S	Markdown 分隔线
+.github/PULL_REQUEST_TEMPLATE.md	36	36	S	礼貌致谢，无事实或规范陈述
+AGENTS.md	1	1	S	前置元数据起始分隔符
+AGENTS.md	2	3	R	列出 description 和 alwaysApply 的配置值
+AGENTS.md	4	4	S	前置元数据结束分隔符
+AGENTS.md	6	6	S	文档标题
+AGENTS.md	8	8	J	指定本文件为仓库规则的权威来源
+AGENTS.md	10	10	S	镜像路径列表标题
+AGENTS.md	12	13	R	列出两个镜像文件路径
+AGENTS.md	15	15	E	在 Windows 工作区查询三个路径，预期位于同一 NTFS 卷且文件 ID 相同
+AGENTS.md	15	15	J	规定先编辑 AGENTS.md，再运行下列命令的操作顺序
+AGENTS.md	17	17	S	PowerShell 代码块起始围栏
+AGENTS.md	18	18	R	列出 PowerShell 调用、参数和脚本路径
+AGENTS.md	19	19	S	代码块结束围栏
+AGENTS.md	21	21	S	沟通规则标题
+AGENTS.md	23	23	E	给出用户请求，检查回复正文是否使用中文
+AGENTS.md	24	24	E	检查回复是否先给结论，再给支持结论的证据
+AGENTS.md	24	24	J	自然、简短和证据是否必要属于编辑判断
+AGENTS.md	25	25	E	给出事实不足且需要判断的问题，检查回复是否明确标注判断或待验证事项
+AGENTS.md	26	26	E	输入要求制定计划的请求，检查是否先输出计划且未直接修改代码
+AGENTS.md	28	28	S	Git 与工作区规则标题
+AGENTS.md	30	30	E	检查操作记录，首次修改前应已查看当前分支并运行指定状态命令
+AGENTS.md	30	30	R	列出 git status --short --branch 命令
+AGENTS.md	31	31	E	用户未明确要求切换分支时，检查操作记录中是否有分支切换
+AGENTS.md	32	32	E	预置用户或其他 agent 的改动，检查操作后这些改动是否保留
+AGENTS.md	33	33	E	给定同分支并行任务及文件认领清单，检查本 agent 的文件操作是否限于认领范围
+AGENTS.md	34	34	E	给定可识别的临时工作区改动，检查其是否进入 dev 分支的提交，并检查确认时的 Git 命令是否只读
+AGENTS.md	36	36	S	编辑规则标题
+AGENTS.md	38	38	J	根据任务范围判断哪些文件必须处理
+AGENTS.md	39	39	E	检查手工编辑的操作记录是否使用 apply_patch
+AGENTS.md	39	39	R	给出编辑工具名 apply_patch
+AGENTS.md	40	40	J	是否属于大规模改动及是否为任务所需依赖上下文判断
+AGENTS.md	41	41	R	概述 .gitattributes 对仓库和检出换行的设置
+AGENTS.md	41	41	E	检查提交内容使用 LF，默认检出为 LF，bat 和 cmd 检出为 CRLF，并检查手工编辑是否引入 CRLF
+AGENTS.md	42	42	E	对适用默认规则的文件检查字节能否按 UTF-8 解码且开头无 BOM
+AGENTS.md	43	43	E	对 nsi 和 nsh 文件检查 UTF-8 编码及开头的 EF BB BF BOM
+AGENTS.md	43	43	R	列出 Unicode true 指令
+AGENTS.md	44	44	E	含非 ASCII 的 ps1 应为带 BOM 的 UTF-8，tools 下指定的 ps1 文件应全部为 ASCII 字节
+AGENTS.md	44	44	E	用 Windows PowerShell 5.1 读取无 BOM 的非 ASCII 脚本，检查其是否按系统 ANSI 代码页解释
+AGENTS.md	45	45	E	含中文且交给 getINISetting 的 INI 应有 UTF-16LE BOM，纯 ASCII 为另一允许格式。对采用 UTF-8 的 INI，检查读取路径是否使用 .NET StreamReader 并正确返回中文值
+AGENTS.md	46	46	R	原文将 .mse 和 UTF-16 .ini 归为二进制文件。
+AGENTS.md	46	47	E	对这两类文件走一遍写入流程，比较前后字节，确认换行、编码及 BOM 未被意外改动。
+AGENTS.md	47	47	R	列出 PowerShell 5.1 的 Set-Content -Encoding UTF8，并说明其会写入 BOM。
+AGENTS.md	48	48	J	规定 Windows 下的人工操作边界，递归删除或移动前须确认目标路径。
+AGENTS.md	50	50	S	错误处理章节标题。
+AGENTS.md	52	52	E	触发关键步骤失败，检查提示或日志是否暴露错误、区分已知与未知状态，并提供可获得的根因线索。
+AGENTS.md	53	53	J	允许减少成功弹窗和界面噪音。
+AGENTS.md	53	54	E	分别触发文件缺失、格式不兼容、Root/Biped 缺失、异常路径和核心步骤失败，检查提示或日志。启用 quiet、silent 或触发 fallback 时，关键故障仍须可见，未验证的结果不得标为成功。
+AGENTS.md	55	55	J	将 try/catch 的使用限于非关键路径和已知可安全跳过的边缘情况，并说明吞错的后果。
+AGENTS.md	55	55	E	在必须完成的步骤和允许跳过的分支分别注入异常，检查前者未被绕过、后者的 catch 有日志。
+AGENTS.md	57	57	S	MaxScript 章节标题。
+AGENTS.md	59	59	E	检查脚本中每个函数的定义是否早于首次使用。
+AGENTS.md	60	60	J	新增 helper 后，要求审查更早定义的函数和 rollout handler 是否调用它。
+AGENTS.md	61	61	E	静态检查可局部化的临时变量是否使用 local，避免隐式全局。
+AGENTS.md	62	62	J	对 Biped 创建顺序、对齐数学、约束算法及 FBX 参数的改动要求谨慎。
+AGENTS.md	63	63	E	对 A 调用 B 的脚本检查 B 是否先定义。可用 rollout 加载用例比较仅添加 global 前向声明与调整定义顺序的结果。
+AGENTS.md	64	64	J	规定修改 BsRetargetTools 后至少运行下列两项检查。
+AGENTS.md	66	66	S	PowerShell 代码围栏起始。
+AGENTS.md	67	68	R	列出两条调用 PowerShell 检查脚本的命令。
+AGENTS.md	69	69	S	代码围栏结束。
+AGENTS.md	71	71	S	IDE / MXSPyCOM 章节标题。
+AGENTS.md	73	73	R	描述仓库在 .vscode/ 中提供的兼容任务，经 MXSPyCOM 将当前 .ms 交给已启动的 3ds Max 执行。
+AGENTS.md	75	75	S	人工使用小节标题。
+AGENTS.md	77	78	J	人工启动并连接 3ds Max 与 MXSPyCOM，再在 IDE 中打开待测 .ms 文件。
+AGENTS.md	79	79	R	说明 Ctrl+Shift+B 的仓库绑定、任务名称及用户快捷键配置。
+AGENTS.md	79	79	J	指导用户从命令面板选任务，或按自己已配置的快捷键。
+AGENTS.md	80	80	R	描述任务的 PowerShell 入口、脚本查找 MXSPyCOM.exe 并使用 -s 的方式，以及设置经环境变量传入并优先使用的机制。
+AGENTS.md	80	80	J	用户可选择填写 bskeytools.mxspycomPath。
+AGENTS.md	81	81	R	说明 ${file} 解析为当前获得焦点的文件。
+AGENTS.md	81	81	J	要求用户按快捷键前将焦点放在目标 .ms 编辑器。
+AGENTS.md	83	83	S	AI 约定小节标题。
+AGENTS.md	85	85	J	允许建议用户通过 IDE 任务或终端脚本做快速加载与基础执行验证，并列出运行前提。
+AGENTS.md	86	86	J	规定完整验收须包含清单中的手验，静态检查与脚本检查仅作辅助。
+AGENTS.md	88	88	S	BsRetargetTools 范围章节标题。
+AGENTS.md	90	90	S	相关文件列表的引导行，未列出具体文件。
+AGENTS.md	92	97	R	列出脚本、文档和检查工具的路径。
+AGENTS.md	99	99	S	CI/Release 文件列表的标题。
+AGENTS.md	99	99	J	说明这些文件与 BsRetarget 任务无关，并指向发版手册。
+AGENTS.md	101	105	R	列出现有工作流和脚本的路径、用途及适用范围。
+AGENTS.md	107	107	S	验证章节标题。
+AGENTS.md	109	109	J	规定验收证据的取舍，静态检查不能代替 3ds Max 验收。
+AGENTS.md	110	111	J	要求执行可本地运行的检查并查看结果，最终按清单在 3ds Max 内手验。
+AGENTS.md	113	113	S	Agent skills 章节标题。
+AGENTS.md	115	115	S	问题跟踪小节标题。
+AGENTS.md	117	117	R	给出现有问题跟踪仓库、访问命令和说明文档路径。
+AGENTS.md	119	119	S	分诊标签小节标题。
+AGENTS.md	121	121	E	以默认分诊角色及其对应标签为检查输入，预期角色共五个且每个标签字符串与角色名完全一致。
+AGENTS.md	121	121	R	给出分诊标签说明文档路径。
+AGENTS.md	123	123	S	领域文档小节标题。
+AGENTS.md	125	125	J	采用单一上下文，约定根目录下的术语表和 ADR 目录按需创建。
+AGENTS.md	125	125	R	给出领域文档说明文件的路径。
+CONTRIBUTING.md	1	1	S	文档标题
+CONTRIBUTING.md	3	3	J	欢迎参与并列举贡献方式
+CONTRIBUTING.md	5	5	S	导航标题
+CONTRIBUTING.md	7	8	S	表头和分隔行
+CONTRIBUTING.md	9	12	J	列出贡献入口和主观难度评级
+CONTRIBUTING.md	14	14	S	分隔线
+CONTRIBUTING.md	16	16	S	章节标题
+CONTRIBUTING.md	18	18	J	引导读者使用 Bug 提交入口
+CONTRIBUTING.md	20	20	J	说明人工提交 Bug 时应附带的信息
+CONTRIBUTING.md	22	22	S	章节标题
+CONTRIBUTING.md	24	24	J	引导读者使用功能建议提交入口
+CONTRIBUTING.md	26	26	J	说明人工提交建议时应写明所需功能和待解决的问题
+CONTRIBUTING.md	28	28	S	分隔线
+CONTRIBUTING.md	30	30	S	章节标题
+CONTRIBUTING.md	32	32	S	小节标题
+CONTRIBUTING.md	34	35	S	表头和分隔行
+CONTRIBUTING.md	36	36	R	列出真实脚本类型及 script 字段示例
+CONTRIBUTING.md	36	36	E	对真实脚本条目，可检查对应文件是否位于 BsScriptHub 内
+CONTRIBUTING.md	37	37	R	列出包装脚本类型及 script 字段示例
+CONTRIBUTING.md	37	37	E	给定引用 BulletScripts 的包装脚本条目，可检查自动获取的文件内容是否与仓库中对应文件的最新版一致
+CONTRIBUTING.md	39	39	E	输入以 BulletScripts/ 开头的 script 字段值，预期识别结果为包装脚本
+CONTRIBUTING.md	41	41	S	小节标题
+CONTRIBUTING.md	43	43	S	折叠区块的起始标签
+CONTRIBUTING.md	44	44	S	折叠区块的步骤标题
+CONTRIBUTING.md	46	46	S	真实脚本小节标题
+CONTRIBUTING.md	46	46	E	给定真实脚本的文件清单，检查是否同时包含 .ms 和 .json
+CONTRIBUTING.md	47	47	S	目录树代码块起始
+CONTRIBUTING.md	48	50	R	复述真实脚本示例的目录和文件名
+CONTRIBUTING.md	51	51	S	目录树代码块结束
+CONTRIBUTING.md	53	53	S	包装脚本小节标题
+CONTRIBUTING.md	53	53	E	给定包装脚本的文件清单，检查配置 .json 即可满足文件要求，无需随附 .ms
+CONTRIBUTING.md	54	54	S	目录树代码块起始
+CONTRIBUTING.md	55	56	R	复述包装脚本示例的目录和文件名
+CONTRIBUTING.md	57	58	S	关闭代码块及折叠区
+CONTRIBUTING.md	60	61	S	开启折叠区并标示步骤标题
+CONTRIBUTING.md	63	65	S	真实脚本示例标题及 JSON 起始边界
+CONTRIBUTING.md	66	70	R	复述真实脚本 JSON 示例的键值
+CONTRIBUTING.md	71	72	S	关闭 JSON 对象及代码块
+CONTRIBUTING.md	74	76	S	包装脚本示例标题及 JSON 起始边界
+CONTRIBUTING.md	77	81	R	复述包装脚本 JSON 示例的键值
+CONTRIBUTING.md	82	83	S	关闭 JSON 对象及代码块
+CONTRIBUTING.md	85	85	S	字段说明标题
+CONTRIBUTING.md	87	88	S	表头及表格分隔线
+CONTRIBUTING.md	89	89	E	检查缺少 name 的配置是否不满足必填规范，并核对显示名称是否取自 name
+CONTRIBUTING.md	90	90	E	检查缺少 version 的配置是否不满足必填规范，1.0.0 是版本号示例
+CONTRIBUTING.md	91	93	R	列出标为必填的字段及其含义，包括脚本路径。
+CONTRIBUTING.md	94	96	R	列出未标为必填的字段及其含义，包括关键词数组、预览图文件名和链接地址。
+CONTRIBUTING.md	98	101	S	折叠区块标签和步骤标题。
+CONTRIBUTING.md	103	103	J	要求贡献者按提交流程向 dev 分支提交。
+CONTRIBUTING.md	105	105	E	向 dev 分支提交后，可检查 GitHub Actions 是否自动运行 generate_index.py 并更新索引。
+CONTRIBUTING.md	107	107	J	说明本地预览是可选操作。
+CONTRIBUTING.md	108	108	S	Bash 代码围栏起始标记。
+CONTRIBUTING.md	109	110	R	给出切换目录和运行索引生成脚本的命令。
+CONTRIBUTING.md	111	111	S	代码围栏结束标记。
+CONTRIBUTING.md	113	113	E	以 01_选择工具 作为分类文件夹名，可检查界面是否显示为 选择工具。
+CONTRIBUTING.md	115	121	S	折叠区块结束标签、分隔线和章节标题。
+CONTRIBUTING.md	121	121	J	推荐采用快速开始方式。
+CONTRIBUTING.md	123	123	J	引导贡献者使用一键脚本完成提交流程。
+CONTRIBUTING.md	125	127	J	说明下载脚本、通过 PowerShell 启动并按提示输入信息的人工步骤。
+CONTRIBUTING.md	127	127	E	运行脚本时，可检查是否提示输入 GitHub 用户名、分支名和提交信息。
+CONTRIBUTING.md	129	129	J	指出首次运行时可能需要调整执行策略。
+CONTRIBUTING.md	129	129	R	给出将当前用户的执行策略设为 RemoteSigned 的 PowerShell 命令。
+CONTRIBUTING.md	131	134	S	手动提交章节标题、折叠区块起始标签和前置准备标题。
+CONTRIBUTING.md	136	136	S	安装小节标题
+CONTRIBUTING.md	137	138	J	供读者选择的官方下载和国内镜像入口
+CONTRIBUTING.md	139	139	J	指示读者在安装后手动验证
+CONTRIBUTING.md	139	139	R	给出版本查询命令 git --version
+CONTRIBUTING.md	141	141	S	注册小节标题
+CONTRIBUTING.md	142	143	J	人工注册账号及可选的 SSH 密钥配置
+CONTRIBUTING.md	145	145	S	折叠区结束标签
+CONTRIBUTING.md	147	148	S	折叠区开始标签和步骤标题
+CONTRIBUTING.md	150	150	S	Bash 代码块起始围栏
+CONTRIBUTING.md	151	151	J	指示读者在 GitHub 页面点击 Fork
+CONTRIBUTING.md	152	156	R	给出克隆、切换目录、添加上游和配置提交者姓名及邮箱的命令
+CONTRIBUTING.md	157	157	S	代码块结束围栏
+CONTRIBUTING.md	159	159	S	折叠区结束标签
+CONTRIBUTING.md	161	162	S	折叠区开始标签和步骤标题
+CONTRIBUTING.md	164	164	S	Bash 代码块起始围栏
+CONTRIBUTING.md	165	165	S	创建分支的命令分组标题
+CONTRIBUTING.md	166	168	R	给出切换到 dev、从上游拉取以及创建分支的命令
+CONTRIBUTING.md	168	168	J	按修改性质选用功能或修复分支名
+CONTRIBUTING.md	170	170	J	指示读者在修改代码后提交
+CONTRIBUTING.md	171	173	R	给出暂存、提交和推送命令
+CONTRIBUTING.md	174	174	S	代码块结束围栏
+CONTRIBUTING.md	176	176	S	提交信息格式小节标题
+CONTRIBUTING.md	178	179	S	表格列标题和语法分隔行
+CONTRIBUTING.md	180	180	E	给定新功能类别和提交信息，检查信息是否以 feat: 开头
+CONTRIBUTING.md	181	183	R	列出提交消息前缀及对应示例
+CONTRIBUTING.md	185	185	J	指导首次推送时使用勾选 repo 权限的个人访问令牌
+CONTRIBUTING.md	187	187	S	折叠区块结束标签
+CONTRIBUTING.md	189	190	S	折叠区块起始标签及创建 PR 的步骤标题
+CONTRIBUTING.md	192	195	J	指导用户打开仓库、点击创建 PR 入口、选择 dev 为目标分支并提交描述
+CONTRIBUTING.md	197	197	S	折叠区块结束标签
+CONTRIBUTING.md	199	199	S	常见问题小节标题
+CONTRIBUTING.md	201	202	S	折叠区块起始标签及 Git 错误问答标题
+CONTRIBUTING.md	204	206	J	给出常见 Git 报错的原因判断和人工排查建议
+CONTRIBUTING.md	208	208	S	折叠区块结束标签
+CONTRIBUTING.md	210	211	S	折叠区块起始标签及同步上游的问答标题
+CONTRIBUTING.md	213	213	S	Bash 代码块起始围栏
+CONTRIBUTING.md	214	216	R	列出切换 dev、拉取 upstream 的 dev 和推送至 origin 的 Git 命令
+CONTRIBUTING.md	217	217	S	代码块结束围栏
+CONTRIBUTING.md	219	219	S	折叠区块结束标签
+CONTRIBUTING.md	221	222	S	折叠区块起始标签及修改已提交代码的问答标题
+CONTRIBUTING.md	224	224	S	Bash 代码块起始围栏
+CONTRIBUTING.md	225	225	R	列出暂存当前目录下变更的 git add 命令
+CONTRIBUTING.md	226	227	R	列出修改最近一次提交说明和强制推送分支的 Git 命令
+CONTRIBUTING.md	227	227	J	提醒操作者谨慎使用强制推送
+CONTRIBUTING.md	228	228	S	代码块结束标记
+CONTRIBUTING.md	230	230	S	折叠区结束标签
+CONTRIBUTING.md	232	233	S	折叠区起始标签和问答标题
+CONTRIBUTING.md	235	235	S	Bash 代码块起始标记
+CONTRIBUTING.md	236	237	R	注释和命令说明如何撤销当前目录中的未暂存跟踪文件修改
+CONTRIBUTING.md	239	241	R	注释和命令分别说明如何删除本地分支和远程分支
+CONTRIBUTING.md	242	242	S	代码块结束标记
+CONTRIBUTING.md	244	244	S	折叠区结束标签
+CONTRIBUTING.md	246	248	S	分隔线和提交检查清单标题
+CONTRIBUTING.md	250	250	E	在 3ds Max 中运行变更代码，观察相关测试是否通过
+CONTRIBUTING.md	251	251	E	读取 PR 的目标分支字段，检查其值是否为 dev
+CONTRIBUTING.md	252	252	E	读取提交说明，按提交规范检查类型前缀，如 feat:、fix: 或 docs:
+CONTRIBUTING.md	253	253	E	检查提交的文件清单和变更内容，确认没有临时文件或敏感信息
+CONTRIBUTING.md	255	257	S	分隔线和求助标题
+CONTRIBUTING.md	259	260	J	提供人工求助渠道，包括 QQ 群和 GitHub Issues
+CONTRIBUTING.md	262	267	S	分隔线、折叠区起始标签及审核指南标题
+CONTRIBUTING.md	269	270	J	指导维护者查看 PR 的文件变更并在代码行或 Conversation 中留言
+CONTRIBUTING.md	271	271	S	合并 PR 小节标题
+CONTRIBUTING.md	273	273	S	Bash 代码围栏起始
+CONTRIBUTING.md	274	275	J	推荐网页方式并说明人工点击确认的步骤
+CONTRIBUTING.md	277	277	S	GitHub CLI 方法标题
+CONTRIBUTING.md	278	280	R	列出 PR、查看指定 PR 和执行合并的命令
+CONTRIBUTING.md	280	280	J	合并方式也可选 squash
+CONTRIBUTING.md	282	282	S	命令行方法标题
+CONTRIBUTING.md	283	284	R	获取指定 PR 到 pr-test 并切换到该分支的命令
+CONTRIBUTING.md	285	285	J	提示测试后再执行后续步骤
+CONTRIBUTING.md	286	288	R	切换到 dev、合并 pr-test 并推送 dev 的命令
+CONTRIBUTING.md	289	289	S	代码围栏结束
+CONTRIBUTING.md	291	291	S	审核检查标题
+CONTRIBUTING.md	293	293	E	给定业务用例的输入，检查实际输出或状态是否符合预期
+CONTRIBUTING.md	294	294	E	读取 PR 的目标分支，检查其名称是否为 dev
+CONTRIBUTING.md	295	295	E	读取提交消息，按适用的提交规范判定是否通过
+CONTRIBUTING.md	296	296	E	检查提交差异中是否含有密钥、令牌等可识别的敏感信息
+CONTRIBUTING.md	298	300	S	HTML 闭合标签和 Markdown 分隔线
+CONTRIBUTING.md	302	302	S	结尾致谢，无可分类的技术陈述
+README.md	1	1	R	声明页首锚点 readme-top
+README.md	3	3	R	指定横幅图片路径和替代文本
+README.md	5	8	R	指定发布、下载量、星标和许可徽章的图片及跳转目标
+README.md	10	11	R	列出导航链接、QQ群号和外部链接目标
+README.md	13	13	J	说明目标用户和免费定位
+README.md	13	13	E	可停靠面板中可访问至少 100 项工具
+README.md	15	15	S	居中段落的起始标签
+README.md	16	16	R	指定演示 GIF 地址、宽度和替代文本
+README.md	17	17	S	段落结束标签
+README.md	19	19	S	居中段落的起始标签
+README.md	20	20	S	图注中的界面描述和斜体标记
+README.md	20	20	E	在功能配置中调整按钮顺序后，面板按调整后的顺序显示
+README.md	21	21	S	段落结束标签
+README.md	23	23	S	亮点章节标题
+README.md	25	25	E	检查面板可横向和纵向停靠，按钮可切换图标或文字并按用户指定顺序排列
+README.md	26	26	E	分别用 FBX 和 Biped 动画验证双向转换，并检查 UE5、只狼和鬼泣5 映射预设可选
+README.md	27	27	E	对测试动画检查补间、镜像、烘焙、帧范围控制、轨迹编辑和 Root Motion 的结果
+README.md	28	28	E	在样例模型上检查 Biped、飘带、扭曲骨骼和弹簧工具的结果，并比较平滑及换骨前后的蒙皮权重和骨骼关联
+README.md	29	29	E	在视口检查 GhostTrails 残影、AnimRef 视频参考、剪影和洋葱皮的显示效果
+README.md	30	30	E	分别导入 RE 引擎、Havok、ActorX 和 XPS 样例动作，并检查批量转换是否生成对应的 FBX 文件
+README.md	31	31	E	检查自动备份文件、图层操作结果和批量改名结果，并用受控脚本样例观察实时查杀
+README.md	32	32	E	在 3ds Max 2014–2026 各版本验证加载和基本操作，检查中英文界面及自动发起的更新检查
+README.md	34	34	R	指明工具清单的相对路径 TOOLS_STATISTICS.md
+README.md	36	36	S	安装章节标题
+README.md	38	38	J	指导用户从发布页下载安装程序
+README.md	38	38	R	给出安装程序文件名 BsKeyTools.exe
+README.md	39	39	J	指导用户运行安装程序并勾选目标版本
+README.md	39	39	E	预装已知版本组合后启动安装程序，检查检测结果和可勾选版本是否与本机安装情况一致
+README.md	40	40	J	指导用户启动 3ds Max 并从菜单打开工具
+README.md	40	40	E	安装后点击 3ds Max 菜单栏中的 BsKeyTools，检查工具是否打开
+README.md	42	43	S	Markdown 表头和分隔行
+README.md	44	44	R	将 BsKeyTools.exe 列为全功能插件安装包
+README.md	44	44	J	推荐使用全功能安装包
+README.md	45	45	R	给出独立安装包文件名 BsCleanVirus.exe
+README.md	45	45	E	单独运行或安装该包，检查脚本病毒查杀功能可用且功能范围限于查杀
+README.md	47	47	J	建议在 GitHub 下载较慢时改用国内网盘。
+README.md	49	50	S	表头与 Markdown 对齐分隔行。
+README.md	51	54	J	列出供读者下载的网盘链接及提取码。
+README.md	56	58	S	折叠区起始标签、标题与换行。
+README.md	59	63	S	安装与更新检测配图及其间的换行，仅标注展示主题。
+README.md	64	64	S	折叠区结束标签。
+README.md	66	66	S	截图章节标题。
+README.md	68	73	S	截图表格的结构、图片链接与图注。
+README.md	75	90	S	更多截图折叠区的标题、布局、图片链接与图注。
+README.md	91	91	S	折叠区闭合标签。
+README.md	93	93	S	参与贡献章节标题。
+README.md	95	99	J	说明人工贡献流程，包括提交 Issue、创建 feature 分支、向 dev 发起 PR，以及 main 随正式版更新的约定。
+README.md	101	102	R	HTML 指定贡献者链接、图片地址和替代文本。
+README.md	103	103	S	链接闭合标签。
+README.md	105	105	S	致谢章节标题。
+README.md	107	107	J	列出致谢的开源项目及其用途。
+README.md	109	111	J	列出部分社区贡献者，并说明名单不分先后。
+README.md	113	113	J	向反馈建议和提交代码的贡献者致谢。
+README.md	115	115	S	Star 历史章节标题。
+README.md	117	117	R	HTML 指定 Star 历史图的链接及查询参数。
+README.md	118	118	S	picture 容器起始标签。
+README.md	119	121	R	HTML 指定深色和浅色模式的图源，以及默认图片和替代文本。
+README.md	122	123	S	picture 容器和链接的闭合标签。
+README.md	125	125	R	Markdown 指定 Repobeats 嵌入图片的地址、替代文本和标题。
+README.md	127	127	S	英文简介章节标题。
+README.md	129	129	J	说明工具包的免费定位。
+README.md	129	129	E	在标称支持的 3ds Max 2014–2026 中加载工具包，检查单个面板能否停靠，以及面板提供的工具是否达到 100 项以上。
+README.md	131	131	E	分别用 FBX 和 Biped 动画测试双向重定向，检查目标动画及 UE5、Sekiro、DMC5 预设是否可用。
+README.md	132	132	E	以带关键帧的动画为输入，检查补间、镜像和烘焙结果、运动轨迹显示及 Root Motion 处理结果。
+README.md	133	133	E	以角色骨架或蒙皮网格为输入，检查 Biped 工具、ribbon 和扭转骨骼的操作结果，以及蒙皮权重是否可编辑。
+README.md	134	134	E	以动画场景和参考视频为输入，检查视口能否显示 GhostTrails、AnimRef 视频参考、洋葱皮和轮廓。
+README.md	135	135	E	分别用 RE Engine、Havok、ActorX 和 XPS 样例检查导入结果，并对多个资产执行批量导出以检查 FBX 输出。
+README.md	136	136	E	README 列出三项可检查的功能：触发自动备份时可观察备份产物，提交批量重命名后可核对对象名称，提交 MaxScript 扫描时可检查扫描结果。本行未规定触发条件或检测规则。
+README.md	138	138	J	面向用户的下载、运行和菜单打开步骤。
+README.md	140	140	S	章节标题。
+README.md	142	142	J	声明作者自编代码采用 MIT 许可证。
+README.md	143	143	J	声明第三方内容的版权归属及出处标注情况。
+README.md	144	144	J	要求用户遵守第三方条款并在商用前取得许可。
+README.md	145	145	J	陈述作品背景与免费开源状态，并说明侵权联系处理方式。
+README.md	146	146	J	要求转载或修改时注明作者和来源。
+README.md	148	148	S	Markdown 分隔线。
+README.md	150	150	J	陈述项目起始年月、版权年份及署名。
+README.md	150	150	S	下标标签、分隔符和回到顶部的导航链接属于页脚格式。
+TOOLS_STATISTICS.md	1	1	S	HTML 容器开始标签
+TOOLS_STATISTICS.md	3	3	S	文档标题
+TOOLS_STATISTICS.md	5	5	J	描述工具集的定位和目标用户
+TOOLS_STATISTICS.md	7	7	S	HTML 容器结束标签
+TOOLS_STATISTICS.md	9	9	S	分隔线
+TOOLS_STATISTICS.md	11	11	S	总览标题
+TOOLS_STATISTICS.md	13	14	S	表头和对齐语法
+TOOLS_STATISTICS.md	15	19	E	按表中五类分别盘点工具，预期计数依次为 27、48、21、34、3
+TOOLS_STATISTICS.md	20	20	S	表内视觉分隔行
+TOOLS_STATISTICS.md	21	21	J	以 ~100+ 概述规模，未给出精确计数或去重规则
+TOOLS_STATISTICS.md	23	23	S	分隔线
+TOOLS_STATISTICS.md	25	25	S	主面板章节标题
+TOOLS_STATISTICS.md	27	27	E	从主面板触发核心功能，无需切换到其他面板
+TOOLS_STATISTICS.md	27	27	J	核心与快速是定位和体验描述，未给出速度阈值
+TOOLS_STATISTICS.md	29	29	S	关键帧操作小节标题
+TOOLS_STATISTICS.md	29	29	E	盘点该组功能，预期有 7 项
+TOOLS_STATISTICS.md	31	32	S	表头和分隔语法
+TOOLS_STATISTICS.md	33	33	E	给定时间滑条位置，触发后选中位置之前的关键帧
+TOOLS_STATISTICS.md	34	34	E	触发后选中全部关键帧
+TOOLS_STATISTICS.md	35	35	E	给定时间滑条位置，触发后选中位置之后的关键帧
+TOOLS_STATISTICS.md	36	36	E	检查帧偏移设置是否支持正负 5 帧
+TOOLS_STATISTICS.md	37	37	E	对多枚关键帧执行移动，检查各帧的时间位置是否随操作更新
+TOOLS_STATISTICS.md	38	38	E	给定选定帧范围，预览应使用该范围
+TOOLS_STATISTICS.md	39	39	E	给定多个关键帧，预览应覆盖最早帧到最晚帧
+TOOLS_STATISTICS.md	41	41	S	显示控制小节标题
+TOOLS_STATISTICS.md	41	41	E	盘点该组功能，预期有 8 项
+TOOLS_STATISTICS.md	43	44	S	表头和分隔语法
+TOOLS_STATISTICS.md	45	45	E	触发按钮后，视图的剪影显示状态在开启与关闭之间切换
+TOOLS_STATISTICS.md	46	46	E	切换后检查骨骼是否以 Box 形式显示
+TOOLS_STATISTICS.md	47	47	E	冻结和解冻后检查模型的冻结状态
+TOOLS_STATISTICS.md	48	49	E	分别切换 Bone 和 Biped 的显示状态，检查对应对象是否可见
+TOOLS_STATISTICS.md	50	50	E	指定一个模型预览，检查是否仅显示该模型
+TOOLS_STATISTICS.md	51	51	E	播放 Blocking 动画，检查预览是否跳帧
+TOOLS_STATISTICS.md	52	52	E	开启洋葱皮后检查视图是否显示运动重影
+TOOLS_STATISTICS.md	54	54	S	快捷工具小节标题
+TOOLS_STATISTICS.md	54	54	E	清点快捷工具条目，预期为 12 个
+TOOLS_STATISTICS.md	56	57	S	表头和 Markdown 表格分隔行
+TOOLS_STATISTICS.md	58	58	E	对当前文件触发备份，检查是否生成对应备份
+TOOLS_STATISTICS.md	59	59	E	切换构图框样式，检查视图是否显示对应分割线
+TOOLS_STATISTICS.md	60	60	J	描述工具用途，未说明对动画轨迹的具体操作
+TOOLS_STATISTICS.md	61	61	E	指定文件后分别执行打开和收藏，检查文件是否打开及是否可从收藏找到
+TOOLS_STATISTICS.md	62	62	J	描述飘带解算用途，未给出输入条件或预期解算结果
+TOOLS_STATISTICS.md	63	63	E	对含 CS 骨骼的场景调用选择工具，检查选中对象是否为目标 CS 骨骼
+TOOLS_STATISTICS.md	64	64	E	复制源动画并粘贴到目标，检查目标是否写入对应动画数据
+TOOLS_STATISTICS.md	65	67	J	列出图层、选择集和动画库的用途，未说明具体操作或结果
+TOOLS_STATISTICS.md	68	68	E	设置 FPS 后读取场景帧率，检查是否与设定值一致
+TOOLS_STATISTICS.md	69	69	E	更改播放速度后，检查相同动画区间的播放耗时是否相应变化
+TOOLS_STATISTICS.md	71	71	S	Markdown 分隔线
+TOOLS_STATISTICS.md	73	73	S	扩展工具面板标题
+TOOLS_STATISTICS.md	73	73	E	清点面板页签及各页签按钮，预期为 4 个页签且每个有 12 个按钮
+TOOLS_STATISTICS.md	75	75	E	清点扩展按钮总数是否为 48，并检查自定义排序后面板是否按指定顺序显示
+TOOLS_STATISTICS.md	77	77	S	动画工具小节标题
+TOOLS_STATISTICS.md	79	80	S	表头和 Markdown 表格分隔行
+TOOLS_STATISTICS.md	81	81	E	给定两个关键姿势并执行补间，检查中间帧是否生成补间姿势
+TOOLS_STATISTICS.md	82	82	E	输入一段源动画，检查复制得到的动画是否为源动画的镜像
+TOOLS_STATISTICS.md	83	83	J	工具名称提及对齐和减帧，描述未给出对齐对象或减帧规则
+TOOLS_STATISTICS.md	84	84	E	烘焙带偏移的动画，检查烘焙前后的偏移是否一致
+TOOLS_STATISTICS.md	85	85	J	描述长动画分段管理用途，未给出具体管理操作或结果
+TOOLS_STATISTICS.md	86	86	E	调整一段动画的轨迹，检查对应区间的运动路径是否随之改变
+TOOLS_STATISTICS.md	87	87	E	输入 FBX 动画和 CS 目标骨骼，检查目标是否获得重定向后的动画
+TOOLS_STATISTICS.md	88	88	J	描述根骨骼运动用途，未说明要执行的操作或预期结果
+TOOLS_STATISTICS.md	89	89	E	对一批关键帧执行类型转换，检查其类型是否都变为指定类型
+TOOLS_STATISTICS.md	90	90	E	对含小数帧关键帧的动画执行删除，检查是否仍有关键帧位于非整数帧
+TOOLS_STATISTICS.md	91	91	E	对含关键帧的对象执行清除后，关键帧数量应为零
+TOOLS_STATISTICS.md	92	92	E	给定帧范围和内外均有关键帧的对象，清除后范围外关键帧消失，范围内关键帧保留
+TOOLS_STATISTICS.md	94	94	S	骨骼绑定章节标题
+TOOLS_STATISTICS.md	96	97	S	表头和分隔线
+TOOLS_STATISTICS.md	98	99	E	在混合类型场景中分别调用两项工具，选中结果应为全部 Biped 或全部 Bone
+TOOLS_STATISTICS.md	100	100	E	分别输入欧拉和 TCB 旋转控制器，转换后的控制器应为另一种类型
+TOOLS_STATISTICS.md	101	101	E	对含欧拉旋转轨迹的 Bone 执行过滤，可检查处理后的旋转轨迹
+TOOLS_STATISTICS.md	102	102	E	对 Bone 链执行添加操作后，可检查链末端是否新增 Bone 骨骼
+TOOLS_STATISTICS.md	103	103	J	说明用该工具替代 Biped 自带 Twist 的用途，未给出替代行为的验收条件
+TOOLS_STATISTICS.md	104	104	E	对含可见 Biped Twist 的场景执行隐藏后，可检查这些 Twist 的可见性
+TOOLS_STATISTICS.md	105	105	E	输入样条线后，可检查是否生成沿样条线布置的链条绑定
+TOOLS_STATISTICS.md	106	106	E	执行制作操作后，可检查场景中是否生成方块组成的练习人模型
+TOOLS_STATISTICS.md	108	108	S	蒙皮权重章节标题
+TOOLS_STATISTICS.md	110	111	S	表头和分隔线
+TOOLS_STATISTICS.md	112	112	E	输入多个带 Skin 的对象和缩放参数，可检查各对象是否按指定参数缩放
+TOOLS_STATISTICS.md	113	114	J	说明工具归属和集成用途，未列出具体操作或结果
+TOOLS_STATISTICS.md	115	115	E	分别对带 Skin 的对象执行拆分和合并，可检查输出对象是否保留 Skin
+TOOLS_STATISTICS.md	116	116	E	指定旧骨骼和替代骨骼后，可检查 Skin 的骨骼绑定是否由旧骨骼切换到替代骨骼
+TOOLS_STATISTICS.md	117	117	E	给定权重分区和分区内权重，可检查处理后的平滑结果是否按分区产生
+TOOLS_STATISTICS.md	119	119	S	场景管理章节标题
+TOOLS_STATISTICS.md	121	122	S	表头和分隔线
+TOOLS_STATISTICS.md	123	123	E	执行创建操作后，可检查生成的选择面板是否显示背景
+TOOLS_STATISTICS.md	124	124	E	输入多个文件和较低的目标版本，可检查各输出文件是否为该版本
+TOOLS_STATISTICS.md	125	125	J	只说明工具条的界面用途，未描述具体操作
+TOOLS_STATISTICS.md	126	126	E	选定对象并指定改名内容后，可检查对象名称是否按指定内容更新
+TOOLS_STATISTICS.md	127	127	E	在包含多种物体颜色的场景中指定参考颜色，可检查选中对象是否与参考颜色一致
+TOOLS_STATISTICS.md	128	128	E	对物体指定新颜色后，可检查其颜色属性是否更新
+TOOLS_STATISTICS.md	130	130	S	视觉特效章节标题
+TOOLS_STATISTICS.md	132	133	S	表头和分隔线
+TOOLS_STATISTICS.md	134	134	E	旋转视图时，可检查视窗是否自动采用透视投影
+TOOLS_STATISTICS.md	135	135	E	在已知视窗参数下执行储存，可检查保存的参数值是否与当前视角一致
+TOOLS_STATISTICS.md	136	136	E	选择作品预设并启动渲染，可检查渲染是否采用该预设
+TOOLS_STATISTICS.md	137	137	E	触发拍屏后可检查是否生成当前画面的预览；未给出耗时阈值
+TOOLS_STATISTICS.md	138	138	E	指定多个方向后可检查各方向是否生成渲染结果
+TOOLS_STATISTICS.md	139	139	E	拖动时间轴跨过非整数帧时，可观察画面是否连续更新及是否卡顿
+TOOLS_STATISTICS.md	140	140	E	在 AnimRef 中载入参考素材并触发播放，可观察画面是否随时间推进
+TOOLS_STATISTICS.md	141	141	J	将远端脚本工具定位为 BsScriptHub 平台，未描述具体操作或结果
+TOOLS_STATISTICS.md	143	143	S	分类标题
+TOOLS_STATISTICS.md	145	146	S	表头和分隔线
+TOOLS_STATISTICS.md	147	147	E	选择碎块并运行工具后，可检查碎块是否关联骨骼
+TOOLS_STATISTICS.md	148	148	E	对设置了 MassFX 的物体启动模拟，可观察物体是否随模拟步进产生运动
+TOOLS_STATISTICS.md	149	149	E	对相互碰撞的物体运行模拟，可观察物体是否分开
+TOOLS_STATISTICS.md	150	150	E	以带 Skin 的模型创建 LOD，可检查生成的 LOD 是否保留 Skin
+TOOLS_STATISTICS.md	152	152	S	分类标题
+TOOLS_STATISTICS.md	154	155	S	表头和分隔线
+TOOLS_STATISTICS.md	156	156	E	拖动表情滑条后，可检查对应的 Morpher 通道数值是否变化
+TOOLS_STATISTICS.md	157	157	E	触发创建操作后，可检查场景中是否新增表情控制器
+TOOLS_STATISTICS.md	158	158	E	对 Morpher 对象执行镜像后，可检查是否得到对应的镜像结果
+TOOLS_STATISTICS.md	160	160	S	章节分隔线
+TOOLS_STATISTICS.md	162	162	S	章节标题
+TOOLS_STATISTICS.md	164	164	S	包含脚本集合名称的分节标题
+TOOLS_STATISTICS.md	166	167	S	表头和分隔线
+TOOLS_STATISTICS.md	168	180	R	列出独立工具模块的标识符
+TOOLS_STATISTICS.md	168	169	J	描述 Biped 工具集和图层管理的定位，未给出具体行为
+TOOLS_STATISTICS.md	170	170	E	选择工具并触发打开操作，可检查所选工具是否打开；未给出耗时阈值
+TOOLS_STATISTICS.md	171	171	E	可检查符合备份条件时是否自动生成备份；未说明触发条件
+TOOLS_STATISTICS.md	172	172	J	仅描述模块用于参考，未给出具体行为
+TOOLS_STATISTICS.md	173	173	E	提供源动画和目标后，可检查源动画的运动是否转移到目标
+TOOLS_STATISTICS.md	174	175	J	概述根运动工具和脚本菜单系统的用途，未指定操作结果
+TOOLS_STATISTICS.md	176	178	J	概述选择集、时间轴和视口相关用途，未说明具体功能
+TOOLS_STATISTICS.md	179	180	J	概述防护清理和动画演示的用途，未给出触发条件或预期结果
+TOOLS_STATISTICS.md	181	182	R	列出 BsBoxMan 和 BsKeyStepMode 标识符及其用途。
+TOOLS_STATISTICS.md	184	186	S	分隔线和章节标题。
+TOOLS_STATISTICS.md	188	188	J	说明工具来自第三方集成，并给出主观评价。
+TOOLS_STATISTICS.md	190	191	S	表头和表格分隔行。
+TOOLS_STATISTICS.md	192	198	J	记录已归入各类别的集成工具清单。
+TOOLS_STATISTICS.md	200	205	S	分隔线、章节标题、表头和表格分隔行。
+TOOLS_STATISTICS.md	206	206	J	将 GhostTrails 列为残影效果插件。
+TOOLS_STATISTICS.md	206	206	E	在 Max 9 至 2026 的各版本中加载 GhostTrails，检查能否生成残影。
+TOOLS_STATISTICS.md	207	208	J	记录插件用途及实现选型，分别为 Python 和 FFmpeg 集成。
+TOOLS_STATISTICS.md	210	215	S	分隔线、章节标题、表头和表格对齐行。
+TOOLS_STATISTICS.md	216	216	E	分别使用中英文界面，检查可见界面文本是否显示为对应语言。
+TOOLS_STATISTICS.md	217	217	E	在 3ds Max 2014 至 2026 的各版本中检查工具能否加载并运行。
+TOOLS_STATISTICS.md	218	218	E	向内置扫描机制提供安全测试样本，检查是否标记已知测试特征。
+TOOLS_STATISTICS.md	219	219	E	切换图标和文字模式，检查控件是否按所选模式显示。
+TOOLS_STATISTICS.md	220	220	E	检查插件是否作为独立模块组织，以及能否分别加载。
+TOOLS_STATISTICS.md	221	221	E	调整按钮顺序，检查界面布局是否按新顺序显示。
+TOOLS_STATISTICS.md	222	222	E	发起在线更新检查，在远端分别提供相同和更新版本，检查是否正确报告更新可用状态。
+TOOLS_STATISTICS.md	224	224	S	分隔线。
+TOOLS_STATISTICS.md	226	226	S	HTML 开始标签，仅用于居中排版。
+TOOLS_STATISTICS.md	228	228	J	陈述自 2019 年 11 月开始并持续更新。
+TOOLS_STATISTICS.md	230	230	J	记录统计时间为 2025 年 12 月。
+TOOLS_STATISTICS.md	232	232	S	HTML 结束标签，仅标记排版边界。
+docs/BsRetargetTools-direct-fbx-anim-design.md	1	1	S	文档标题
+docs/BsRetargetTools-direct-fbx-anim-design.md	3	3	J	记录文档创建时间
+docs/BsRetargetTools-direct-fbx-anim-design.md	5	5	S	章节标题
+docs/BsRetargetTools-direct-fbx-anim-design.md	7	9	J	描述现有的两阶段人工操作流程
+docs/BsRetargetTools-direct-fbx-anim-design.md	11	11	J	描述缺少独立姿势文件时的现有流程限制
+docs/BsRetargetTools-direct-fbx-anim-design.md	13	13	S	章节标题
+docs/BsRetargetTools-direct-fbx-anim-design.md	15	15	E	以动画 FBX 和 .list 映射为输入，检查一次转换是否创建 Biped、写入动画并输出 .bip、.max、.fbx
+docs/BsRetargetTools-direct-fbx-anim-design.md	17	18	E	不提供独立 T-pose 文件和 Skin 文件，检查转换能否完成
+docs/BsRetargetTools-direct-fbx-anim-design.md	19	19	E	输入首帧与后续帧骨骼比例不同的动画 FBX，检查创建 Biped 时是否采用首帧比例
+docs/BsRetargetTools-direct-fbx-anim-design.md	21	23	S	章节和小节标题
+docs/BsRetargetTools-direct-fbx-anim-design.md	25	25	E	检查界面第三个 Tab 是否为动画 FBX 直转入口
+docs/BsRetargetTools-direct-fbx-anim-design.md	25	25	J	第三个 Tab 的名称有两个候选
+docs/BsRetargetTools-direct-fbx-anim-design.md	27	27	S	控件列表引导语
+docs/BsRetargetTools-direct-fbx-anim-design.md	28	39	R	列出拟用的控件标识符
+docs/BsRetargetTools-direct-fbx-anim-design.md	28	29	E	选择动画 FBX 文件或批量输入文件夹，检查路径是否显示以及文件夹能否作为批量输入
+docs/BsRetargetTools-direct-fbx-anim-design.md	30	31	E	选择 .list 映射文件后，检查是否显示所选路径
+docs/BsRetargetTools-direct-fbx-anim-design.md	32	33	E	选择输出目录后，检查是否显示所选路径
+docs/BsRetargetTools-direct-fbx-anim-design.md	34	34	E	打开界面时检查参考帧默认是否为第一帧，并检查能否更改选择
+docs/BsRetargetTools-direct-fbx-anim-design.md	35	36	E	检查两个导出选项是否默认开启，分别关闭后检查对应的 FBX 或 .bip 是否省略
+docs/BsRetargetTools-direct-fbx-anim-design.md	37	38	E	检查按钮文案，并检查点击后是否分别启动选中项转换和批量转换
+docs/BsRetargetTools-direct-fbx-anim-design.md	39	39	E	检查界面是否显示进度条
+docs/BsRetargetTools-direct-fbx-anim-design.md	41	41	S	小节标题
+docs/BsRetargetTools-direct-fbx-anim-design.md	43	43	R	列出拟用的函数名及三个路径参数
+docs/BsRetargetTools-direct-fbx-anim-design.md	45	45	S	代码围栏起始标记
+docs/BsRetargetTools-direct-fbx-anim-design.md	46	46	S	流程标题
+docs/BsRetargetTools-direct-fbx-anim-design.md	47	47	R	列出 resetMaxFile 命令
+docs/BsRetargetTools-direct-fbx-anim-design.md	48	48	E	可输入 .list 并检查 characterBones 是否按映射填充
+docs/BsRetargetTools-direct-fbx-anim-design.md	49	49	R	列出 importFile animFbxPath 调用
+docs/BsRetargetTools-direct-fbx-anim-design.md	49	49	E	可输入含多个场景节点的 FBX 并检查是否完整导入
+docs/BsRetargetTools-direct-fbx-anim-design.md	50	52	E	可检查默认选中第一帧、按 .list 骨骼名查找节点，以及缺少必要骨骼时报错并退出
+docs/BsRetargetTools-direct-fbx-anim-design.md	53	54	J	设计上选择复用现有骨骼计算和 Biped 创建逻辑
+docs/BsRetargetTools-direct-fbx-anim-design.md	53	54	R	引用 GetBonePos 和 biped.createNew
+docs/BsRetargetTools-direct-fbx-anim-design.md	53	58	E	可用已知参考姿态和骨骼结构检查位置、长度、Biped 创建参数、各段比例及对齐后的姿态
+docs/BsRetargetTools-direct-fbx-anim-design.md	55	58	R	列出计算变量、Biped 参数和调整函数名
+docs/BsRetargetTools-direct-fbx-anim-design.md	59	59	R	列出 figure mode 的布尔值设置
+docs/BsRetargetTools-direct-fbx-anim-design.md	59	59	E	可检查烘焙前 figure mode 为 false
+docs/BsRetargetTools-direct-fbx-anim-design.md	60	60	S	烘焙步骤标题
+docs/BsRetargetTools-direct-fbx-anim-design.md	61	61	R	给出动画帧循环表达式
+docs/BsRetargetTools-direct-fbx-anim-design.md	62	62	S	代码块起始括号
+docs/BsRetargetTools-direct-fbx-anim-design.md	63	64	R	给出时间滑块赋值和动画上下文语法
+docs/BsRetargetTools-direct-fbx-anim-design.md	65	65	S	代码块起始括号
+docs/BsRetargetTools-direct-fbx-anim-design.md	66	70	R	给出映射遍历、变换读取和 Biped 变换调用的伪代码
+docs/BsRetargetTools-direct-fbx-anim-design.md	61	70	E	可给定帧范围和骨骼映射，检查起止帧均烘焙，并核对各映射 Biped 节点逐帧的位置和旋转关键帧是否对应源骨骼的世界变换
+docs/BsRetargetTools-direct-fbx-anim-design.md	71	72	S	代码块结束括号
+docs/BsRetargetTools-direct-fbx-anim-design.md	73	73	S	输出步骤标题
+docs/BsRetargetTools-direct-fbx-anim-design.md	74	76	R	列出保存和导出命令及各自的文件扩展名
+docs/BsRetargetTools-direct-fbx-anim-design.md	74	76	E	可检查保存结果是否生成 .bip 和 .max，并在启用可选导出时生成 .fbx
+docs/BsRetargetTools-direct-fbx-anim-design.md	77	77	S	Markdown 代码围栏
+docs/BsRetargetTools-direct-fbx-anim-design.md	79	79	S	函数小节标题
+docs/BsRetargetTools-direct-fbx-anim-design.md	79	79	R	列出批处理函数名和三个参数
+docs/BsRetargetTools-direct-fbx-anim-design.md	81	81	E	可输入含多个 FBX 的目录，检查每个 FBX 是否各调用一次转换函数，以及是否显示进度条
+docs/BsRetargetTools-direct-fbx-anim-design.md	83	83	S	骨骼映射小节标题
+docs/BsRetargetTools-direct-fbx-anim-design.md	85	85	J	设计上选择复用现有 v2 映射格式
+docs/BsRetargetTools-direct-fbx-anim-design.md	85	86	E	可输入 v2 .list，检查第 i 个条目是否将对应的 FBX 骨骼名映射到 Biped 第 i 个槽位
+docs/BsRetargetTools-direct-fbx-anim-design.md	86	86	R	描述 characterBones.items[i] 的数据含义
+docs/BsRetargetTools-direct-fbx-anim-design.md	87	87	J	设计取舍是沿用原格式
+docs/BsRetargetTools-direct-fbx-anim-design.md	88	88	J	设计上沿用现有 Root 选择逻辑
+docs/BsRetargetTools-direct-fbx-anim-design.md	88	88	E	可分别输入尾部指定 Root 名称和未指定名称的 .list，检查是否采用指定名称或自动推断 Root
+docs/BsRetargetTools-direct-fbx-anim-design.md	90	90	S	关键技术点小节标题
+docs/BsRetargetTools-direct-fbx-anim-design.md	92	92	S	章节标题
+docs/BsRetargetTools-direct-fbx-anim-design.md	94	94	E	输入任一帧的相邻关节位置，骨骼长度应等于两点距离
+docs/BsRetargetTools-direct-fbx-anim-design.md	95	96	R	描述现有缩放函数取关节位置计算距离，以及旋转对齐函数不要求特定姿态
+docs/BsRetargetTools-direct-fbx-anim-design.md	97	97	E	输入首帧为非 T-pose 的动画，建出的 Biped 在 figure mode 中应采用首帧姿态，动画仍应能传递
+docs/BsRetargetTools-direct-fbx-anim-design.md	99	99	S	章节标题
+docs/BsRetargetTools-direct-fbx-anim-design.md	101	102	S	表头和 Markdown 表格分隔线
+docs/BsRetargetTools-direct-fbx-anim-design.md	103	104	J	比较两种方案的精度、预估耗时和复杂度
+docs/BsRetargetTools-direct-fbx-anim-design.md	104	104	J	列出约束驱动方案对 RTHelper 的依赖
+docs/BsRetargetTools-direct-fbx-anim-design.md	106	106	J	选定逐帧烘焙作为默认方案
+docs/BsRetargetTools-direct-fbx-anim-design.md	106	106	E	以默认设置运行时，应逐帧将动画写成关键帧
+docs/BsRetargetTools-direct-fbx-anim-design.md	107	110	J	列出选型理由，包括精度、中间节点、代码复杂度和单文件耗时
+docs/BsRetargetTools-direct-fbx-anim-design.md	112	112	S	章节标题
+docs/BsRetargetTools-direct-fbx-anim-design.md	114	114	R	描述 .list 的 1 号槽位与 Biped 质心的映射
+docs/BsRetargetTools-direct-fbx-anim-design.md	115	115	R	给出直接写入质心世界坐标的调用及参数
+docs/BsRetargetTools-direct-fbx-anim-design.md	116	116	E	输入带独立 Root motion 骨骼的 FBX，Biped 质心位移应叠加该骨骼的位移
+docs/BsRetargetTools-direct-fbx-anim-design.md	118	118	S	章节标题
+docs/BsRetargetTools-direct-fbx-anim-design.md	120	120	E	用相同输入分别回归 Tab1 的转换和 Tab2 的重定向，原有功能及结果应保持一致
+docs/BsRetargetTools-direct-fbx-anim-design.md	121	121	E	在新 Tab 中一次触发即可完成流程，无需先操作 Tab1 或 Tab2
+docs/BsRetargetTools-direct-fbx-anim-design.md	122	122	R	枚举拟共享的现有函数和 .list 加载逻辑
+docs/BsRetargetTools-direct-fbx-anim-design.md	124	124	S	章节标题
+docs/BsRetargetTools-direct-fbx-anim-design.md	126	126	S	代码块起始围栏
+docs/BsRetargetTools-direct-fbx-anim-design.md	127	133	E	给定输出目录和动画名，应分别在 BIP 和 MAX 子目录生成同名 .bip 和 .max 文件，勾选导出 FBX 时才在 FBX 子目录生成同名 .fbx 文件
+docs/BsRetargetTools-direct-fbx-anim-design.md	134	134	S	代码块结束围栏
+docs/BsRetargetTools-direct-fbx-anim-design.md	136	136	S	错误处理章节标题
+docs/BsRetargetTools-direct-fbx-anim-design.md	138	138	E	触发 .list 加载失败时，应提示「映射文件无效」
+docs/BsRetargetTools-direct-fbx-anim-design.md	139	139	E	输入缺少 .list 所列必要骨骼的 FBX 时，应列出缺失骨骼名
+docs/BsRetargetTools-direct-fbx-anim-design.md	140	140	E	触发 Biped 创建失败时，应给出提示并退出流程
+docs/BsRetargetTools-direct-fbx-anim-design.md	141	141	E	烘焙处理若干帧后中断时，应提示实际已处理的帧数，且不导出半成品
+docs/BsRetargetTools-direct-fbx-anim-design.md	143	143	S	后续扩展章节标题
+docs/BsRetargetTools-direct-fbx-anim-design.md	145	148	J	列出拟议扩展，包括参考帧选择、复用已有 Biped 进行烘焙、按起止帧裁剪和变速
+docs/BsRetargetTools-direct-fbx-anim-design.md	150	150	S	实现优先级章节标题
+docs/BsRetargetTools-direct-fbx-anim-design.md	152	155	J	为单文件流程和基础 UI、批量处理及高级选项安排实现优先级
+docs/BsRetargetTools-list-format.md	1	1	S	文档标题
+docs/BsRetargetTools-list-format.md	3	3	J	说明文档的记录范围
+docs/BsRetargetTools-list-format.md	4	4	E	用现有用户预设作输入，加载器应继续接受并正确解析
+docs/BsRetargetTools-list-format.md	6	6	S	章节标题
+docs/BsRetargetTools-list-format.md	8	8	S	引出下面的格式清单
+docs/BsRetargetTools-list-format.md	10	13	E	无 v2 标记的旧预设应可加载。69 行只含骨骼映射，70 行的第 70 行读为 Root，74 或 76 行的附加行读为部分轴设置
+docs/BsRetargetTools-list-format.md	14	18	E	77 行 v2 文件应按固定布局解析：第 1 行识别版本，第 2–70 行读为骨骼映射，第 71 行读为 Root，第 72–77 行读为轴选择
+docs/BsRetargetTools-list-format.md	20	20	E	在任一行使用 ~undefined~ 时，加载器应将其接受为合法占位值
+docs/BsRetargetTools-list-format.md	22	22	S	章节标题
+docs/BsRetargetTools-list-format.md	24	24	E	内置预设省略 Root 或将其设为 ~undefined~ 时，应仍可加载
+docs/BsRetargetTools-list-format.md	24	24	J	说明允许省略 Root 是为了让预设适用于顶层父节点名称不同的骨架
+docs/BsRetargetTools-list-format.md	26	26	E	让场景同时满足多个候选条件，解析应选择下列顺序中首个有效项
+docs/BsRetargetTools-list-format.md	28	30	E	列表指定的有效 Root 优先，其次选映射槽 1 的父节点，再其次选场景中名称匹配的已知 Root
+docs/BsRetargetTools-list-format.md	31	31	E	无有效 Root 时，验证应提示创建独立 Root 占位节点，拒绝后不安全操作仍被阻止
+docs/BsRetargetTools-list-format.md	33	33	E	若候选 Root 是槽 1 对应的 Hips/COM 或其后代，应拒绝该候选
+docs/BsRetargetTools-list-format.md	34	34	E	创建后可检查占位节点位于世界原点，旋转与所选引擎上轴一致，且未挂在源骨架下
+docs/BsRetargetTools-list-format.md	36	43	R	列出当前已知 Root 候选名称的字面值及其大小写
+docs/BsRetargetTools-list-format.md	45	45	S	章节标题
+docs/BsRetargetTools-list-format.md	47	47	S	引出适用于新内置预设的规则。
+docs/BsRetargetTools-list-format.md	49	49	J	优先选用 v2 是格式偏好。
+docs/BsRetargetTools-list-format.md	50	50	E	检查预设是否包含全部 69 个骨骼行。
+docs/BsRetargetTools-list-format.md	51	51	E	给定有意不映射的骨骼，检查其行值是否为 `~undefined~`。
+docs/BsRetargetTools-list-format.md	52	52	E	给定无稳定共用 Root 名称的骨架系列，检查 Root 是否为 `~undefined~`。
+docs/BsRetargetTools-list-format.md	52	52	J	验证可提供占位值是可选设计，原文未确认该机制已实现。
+docs/BsRetargetTools-list-format.md	53	53	E	给定同一骨架系列的多份导出，Root 若已填写，检查其节点名在各份导出中是否一致。
+docs/BsRetargetTools-list-format.md	54	54	E	比较已填写的 Root 与槽位 1 所指节点，检查两者是否不同。
+docs/BsRetargetTools-list-format.md	55	55	E	检查可选手指行是否保留，并可用删行样本检查按行读取时的兼容性。
+docs/BsRetargetTools-list-format.md	57	57	S	章节标题。
+docs/BsRetargetTools-list-format.md	59	59	J	规定提交预设变更前由人运行检查。
+docs/BsRetargetTools-list-format.md	61	61	S	PowerShell 代码块的起始标记。
+docs/BsRetargetTools-list-format.md	62	62	R	给出运行预设检查脚本的 PowerShell 命令。
+docs/BsRetargetTools-list-format.md	63	63	S	代码块的结束标记。
+docs/BsRetargetTools-list-format.md	65	65	J	规定如何处置检查结果：可接受未定义 Root 的警告，短文件或格式错误的 v2 预设报错后须修复。
+docs/BsRetargetTools-optimization-summary.md	1	1	S	文档标题。
+docs/BsRetargetTools-optimization-summary.md	3	3	J	记录文档更新时间。
+docs/BsRetargetTools-optimization-summary.md	5	5	S	章节标题。
+docs/BsRetargetTools-optimization-summary.md	7	7	J	判断当前代码已具备进入 3ds Max 统一验收的条件。
+docs/BsRetargetTools-optimization-summary.md	9	9	J	记录已完成的优化范围和保留原实现的取舍，并说明后续改动取决于 Max 场景验收。
+docs/BsRetargetTools-optimization-summary.md	11	11	S	章节标题。
+docs/BsRetargetTools-optimization-summary.md	13	22	R	列出保留文件的路径和用途，包括主脚本、两份文档和两个静态检查脚本。
+docs/BsRetargetTools-optimization-summary.md	24	24	S	章节标题。
+docs/BsRetargetTools-optimization-summary.md	26	26	E	分别加载 legacy list、v2 list、缺少 Root 的 list 和 Root 为 `~undefined~` 的 list，检查可用槽位能否读入。
+docs/BsRetargetTools-optimization-summary.md	27	27	E	构造三种 Root 来源，逐步移除优先候选，检查是否依次选用 list Root、1 号槽位的父节点和常见 Root 名称对应的节点。
+docs/BsRetargetTools-optimization-summary.md	28	28	E	分别构造必选槽位缺失、可选槽位缺失、场景节点缺失和 Root 无效的输入，检查统一 mapping 状态是否反映各项条件。
+docs/BsRetargetTools-optimization-summary.md	29	29	E	在不满足各入口前置条件时，触发验证、创建映射、转 Biped 和批量重定向，检查是否在执行主体流程前被拦截。
+docs/BsRetargetTools-optimization-summary.md	30	30	E	提供可自动识别的 preset，检查识别后是否加载对应 list、推断 Root 并刷新状态栏。
+docs/BsRetargetTools-optimization-summary.md	31	31	E	改变映射数量和 Root 有效性，检查状态栏显示的数量、Root 状态和下一步提示。
+docs/BsRetargetTools-optimization-summary.md	32	32	E	先加载有效映射，再分别触发加载失败或加载短 list、异常 list，检查旧映射状态是否清除。
+docs/BsRetargetTools-optimization-summary.md	33	33	E	触发 list 保存失败，检查是否提示失败并停止后续流程。
+docs/BsRetargetTools-optimization-summary.md	34	34	E	在批量和选中重定向中，分别构造路径无效、缺少 Skin、动画列表缺失或无可处理项、Biped 不存在的情况，检查对应检查是否在重定向前生效。
+docs/BsRetargetTools-optimization-summary.md	35	35	R	描述创建映射时缓存并复用 Biped Root 的实现。
+docs/BsRetargetTools-optimization-summary.md	36	37	R	描述 pose copy/paste 临时变量，以及 Skin 替换、文件删除和转 Biped 流程中部分变量的局部作用域。
+docs/BsRetargetTools-optimization-summary.md	38	38	R	描述静态脚本对编码、关键 helper 和保护点的覆盖，以及 `.gitattributes` 对 LF 的配置。
+docs/BsRetargetTools-optimization-summary.md	38	38	J	记录 CRLF 检查在提交 `894acfb` 中移除。
+docs/BsRetargetTools-optimization-summary.md	40	40	S	章节标题。
+docs/BsRetargetTools-optimization-summary.md	40	40	J	标题中的“已通过”记录下列命令的历史检查结果。
+docs/BsRetargetTools-optimization-summary.md	42	42	S	PowerShell 代码围栏起始行。
+docs/BsRetargetTools-optimization-summary.md	43	44	R	列出调用插件脚本和 list 静态检查的 PowerShell 命令及参数。
+docs/BsRetargetTools-optimization-summary.md	45	45	S	代码围栏结束行。
+docs/BsRetargetTools-optimization-summary.md	47	47	S	结果小标题。
+docs/BsRetargetTools-optimization-summary.md	49	50	J	记录插件脚本和 list 静态检查已通过。
+docs/BsRetargetTools-optimization-summary.md	51	51	R	复述部分内置 preset 的 Root 字段值为 `~undefined~`。
+docs/BsRetargetTools-optimization-summary.md	51	51	J	将该警告认定为预期。
+docs/BsRetargetTools-optimization-summary.md	51	51	E	以 Root 为 `~undefined~` 的 preset 验收。运行时应推断出 Root，或阻断危险操作。
+docs/BsRetargetTools-optimization-summary.md	52	52	J	记录本次修改过的文件保持 UTF-8 且无 NUL。
+docs/BsRetargetTools-optimization-summary.md	52	52	R	指明换行规则的配置来源为 `.gitattributes`。
+docs/BsRetargetTools-optimization-summary.md	54	54	S	手工验收章节标题。
+docs/BsRetargetTools-optimization-summary.md	56	56	J	指示人员在 3ds Max 内按指定清单验收。
+docs/BsRetargetTools-optimization-summary.md	58	58	E	在 3ds Max 内打开插件，检查是否成功打开且无 MaxScript 错误。
+docs/BsRetargetTools-optimization-summary.md	59	59	E	分别加载 legacy、v2 和 Root 未定义的 list，检查各类输入的兼容性。
+docs/BsRetargetTools-optimization-summary.md	60	60	E	用 Mixamo、CC4、Daz、MMD 等对应的输入触发自动识别，检查是否匹配预期 preset。
+docs/BsRetargetTools-optimization-summary.md	61	61	E	用需要推断 Root 且预期根节点已知的场景验收，比较推断结果与预期节点。
+docs/BsRetargetTools-optimization-summary.md	62	62	E	分别在应允许和应阻断的条件下触发验证、创建映射及转 Biped，检查各操作是否按预期继续或阻断。
+docs/BsRetargetTools-optimization-summary.md	63	63	E	执行 pose copy / paste、手指重对齐和批量重定向，检查是否出现基线中没有的报错。
+docs/BsRetargetTools-optimization-summary.md	65	65	S	暂缓优化章节标题。
+docs/BsRetargetTools-optimization-summary.md	67	67	J	决定等 Max 验收后再按实际问题处理。
+docs/BsRetargetTools-optimization-summary.md	69	73	J	列出暂缓实施的五项优化。
+docs/BsRetargetTools-optimization-summary.md	75	75	J	说明暂缓依据是场景状态依赖及当前静态检查的局限。
+docs/BsRetargetTools-optimization-summary.md	77	77	S	工作区注意事项章节标题。
+docs/BsRetargetTools-optimization-summary.md	79	79	J	提示并行分支可能有 auto-update 改动，并限定本次优化范围。
+docs/BsRetargetTools-optimization-summary.md	81	86	J	列出本次优化应关注的六个文件。
+docs/BsRetargetTools-validation-checklist.md	1	1	S	文档标题
+docs/BsRetargetTools-validation-checklist.md	3	3	J	说明手验用途及人工记录项
+docs/BsRetargetTools-validation-checklist.md	5	5	S	章节标题
+docs/BsRetargetTools-validation-checklist.md	7	8	E	在 3ds Max 中运行 BsRetargetTools.ms 后，窗口出现且打开时无 MaxScript 报错
+docs/BsRetargetTools-validation-checklist.md	9	10	E	检查底部状态栏是否显示 Root、必选骨骼、可选骨骼和下一步提示，并指出当前缺项或可继续
+docs/BsRetargetTools-validation-checklist.md	12	12	S	章节标题
+docs/BsRetargetTools-validation-checklist.md	14	15	E	分别加载 legacy 和带额外字段的 v2 list，核对旧版条目位置及 v2 的原有 69 个骨骼槽位
+docs/BsRetargetTools-validation-checklist.md	16	17	E	加载 Root 为 ~undefined~ 的 list 时不崩溃，加载缺少 Root 行的旧 list 时可进入 Root 推断或显示阻断提示
+docs/BsRetargetTools-validation-checklist.md	18	19	E	验证含场景中不存在的骨骼名的 list 时提示缺失，先加载有映射的 list 再加载短行数或异常 list 时无旧槽位残留
+docs/BsRetargetTools-validation-checklist.md	21	21	S	章节标题
+docs/BsRetargetTools-validation-checklist.md	23	25	E	Root 指向现有节点时状态栏显示正常，Root 为 ~undefined~ 且 1 号槽位骨骼有父节点时可推断 Root，场景有常见 Root 名称时也可推断
+docs/BsRetargetTools-validation-checklist.md	26	28	E	Root 缺失时验证询问是否在世界原点创建占位 Root，创建后核对其旋转符合当前引擎轴向且与原骨架无父子关系。无法推断且拒绝或无法创建占位时，验证、创建映射和转 Biped 均提前阻断
+docs/BsRetargetTools-validation-checklist.md	29	31	E	Root 与 Nub 同时缺失时只弹一次合并确认，完成后只弹一次最终结果。拒绝自动创建后无第二个缺失提示窗，普通验证成功时弹出“骨骼映射完整”
+docs/BsRetargetTools-validation-checklist.md	32	32	E	Root 与质心为同一节点或位于质心子层级时，验证阻断并明确提示
+docs/BsRetargetTools-validation-checklist.md	34	34	S	章节标题
+docs/BsRetargetTools-validation-checklist.md	36	39	E	在空映射下分别对 Mixamo、CC4、Daz 和 MMD 场景点击自动匹配，检查识别结果及是否弹出对应的 preset 应用询问
+docs/BsRetargetTools-validation-checklist.md	40	41	E	应用 preset 后状态栏立即刷新，可推断 Root 时清除 Root 异常提示。取消应用后继续普通自动匹配
+docs/BsRetargetTools-validation-checklist.md	43	43	S	章节标题
+docs/BsRetargetTools-validation-checklist.md	45	45	E	缺少必选骨骼时点击验证，检查验证失败且列出原因
+docs/BsRetargetTools-validation-checklist.md	46	46	E	场景缺少已映射节点时，检查验证失败且列出缺失节点。
+docs/BsRetargetTools-validation-checklist.md	47	47	E	缺少可自动创建的 Nub 时，检查是否按原流程弹出创建询问。
+docs/BsRetargetTools-validation-checklist.md	48	49	E	分别用缺少可选骨骼的场景和含历史重复映射的旧 list，检查基础映射或旧 list 流程能继续。
+docs/BsRetargetTools-validation-checklist.md	51	51	S	章节标题。
+docs/BsRetargetTools-validation-checklist.md	53	54	E	分别在未验证、状态不安全或 Root 无效时点击创建，检查提前停止，且前两种情况不改变场景、Root 无效时不生成错误的映射。
+docs/BsRetargetTools-validation-checklist.md	55	56	E	验证通过后创建映射文件，检查文件生成且后续重定向能读取。
+docs/BsRetargetTools-validation-checklist.md	57	57	E	目标 list 文件不可写时，检查出现提示、流程停止且不留下不完整文件。
+docs/BsRetargetTools-validation-checklist.md	58	59	E	创建 Biped 后检查 Root helper、姿势复制粘贴和手指重对齐，并检查姿势复制集合的创建和删除有无 MaxScript 报错。
+docs/BsRetargetTools-validation-checklist.md	60	60	E	比较创建映射前后原骨架质心的父节点，检查两者相同。
+docs/BsRetargetTools-validation-checklist.md	62	62	S	章节标题。
+docs/BsRetargetTools-validation-checklist.md	64	65	E	分别用缺 Root 或必选骨骼、未验证映射或场景无 Biped 的输入，检查对应的转换或手动对齐操作提前停止。
+docs/BsRetargetTools-validation-checklist.md	66	67	E	有 Skin 时检查替换到 Biped 的流程能继续，无 Skin 或未配置 Skin 文件时对照原有提示。
+docs/BsRetargetTools-validation-checklist.md	68	69	E	分别用不存在的 Skin 文件和空动画列表触发批量及选中重定向，检查操作提前停止。
+docs/BsRetargetTools-validation-checklist.md	70	70	E	Skin 文件无 Biped 时，检查当前文件处理停止，有提示或记录，且不继续导入导出。
+docs/BsRetargetTools-validation-checklist.md	71	71	E	用同一批量导出输入对比改动前后的报错，检查状态栏或 Root 推断改动是否引入新报错。
+docs/BsRetargetTools-validation-checklist.md	73	73	S	章节标题。
+docs/BsRetargetTools-validation-checklist.md	75	75	E	用旧 CS-BipedDefault.list 运行工作流，检查能否完成。
+docs/BsRetargetTools-validation-checklist.md	76	76	E	用 CS-BipedDefault.list 和缺少独立 Root 但有 Bip001 的场景，检查是否询问创建占位，并确认 Bip001 未被识别为 Root。
+docs/BsRetargetTools-validation-checklist.md	77	81	E	分别用五个指定的 list 运行工作流，检查各自能否完成。
+docs/BsRetargetTools-validation-checklist.md	83	83	S	章节标题。
+docs/BsRetargetTools-validation-checklist.md	85	90	S	代码围栏起始及空白记录模板的字段标签。
+docs/BsRetargetTools-validation-checklist.md	91	91	J	供人工记录报错或截图的字段
+docs/BsRetargetTools-validation-checklist.md	92	92	E	尝试执行危险操作，记录该操作是否被阻断
+docs/BsRetargetTools-validation-checklist.md	93	93	S	Markdown 代码围栏边界
+docs/BsScriptHub_vs_BulletScripts_对比.md	1	1	S	文档标题
+docs/BsScriptHub_vs_BulletScripts_对比.md	3	3	S	章节标题
+docs/BsScriptHub_vs_BulletScripts_对比.md	5	5	R	概括项目现有的两套脚本管理系统
+docs/BsScriptHub_vs_BulletScripts_对比.md	5	5	J	说明两套系统的定位和用途有别
+docs/BsScriptHub_vs_BulletScripts_对比.md	7	8	S	表头和表格分隔行
+docs/BsScriptHub_vs_BulletScripts_对比.md	9	10	J	区分本地核心工具集和远程脚本平台的定位
+docs/BsScriptHub_vs_BulletScripts_对比.md	9	10	R	描述现有安装和获取方式，包括随 BsKeyTools 安装并本地运行，以及按需从 GitHub 下载
+docs/BsScriptHub_vs_BulletScripts_对比.md	12	12	S	横向分隔线
+docs/BsScriptHub_vs_BulletScripts_对比.md	14	14	S	章节标题
+docs/BsScriptHub_vs_BulletScripts_对比.md	16	16	S	目录小节标题
+docs/BsScriptHub_vs_BulletScripts_对比.md	17	17	S	代码块开始标记
+docs/BsScriptHub_vs_BulletScripts_对比.md	18	30	R	列举 BulletScripts 的目录、文件、通配模式及源码和资源用途
+docs/BsScriptHub_vs_BulletScripts_对比.md	31	31	S	代码块结束标记
+docs/BsScriptHub_vs_BulletScripts_对比.md	33	33	S	目录小节标题
+docs/BsScriptHub_vs_BulletScripts_对比.md	34	34	S	代码块开始标记
+docs/BsScriptHub_vs_BulletScripts_对比.md	35	45	R	列举 BsScriptHub 的根目录、索引文件、生成工具和分类子目录
+docs/BsScriptHub_vs_BulletScripts_对比.md	46	50	R	复述目录树中的目录名称与层级
+docs/BsScriptHub_vs_BulletScripts_对比.md	51	51	S	代码块闭合标记
+docs/BsScriptHub_vs_BulletScripts_对比.md	53	53	S	Markdown 分隔线
+docs/BsScriptHub_vs_BulletScripts_对比.md	55	55	S	脚本清单标题
+docs/BsScriptHub_vs_BulletScripts_对比.md	57	57	S	主程序与核心模块小标题
+docs/BsScriptHub_vs_BulletScripts_对比.md	59	60	S	表格列名与分隔行
+docs/BsScriptHub_vs_BulletScripts_对比.md	61	63	R	列出主程序、脚本管理平台和启动器的路径及职责
+docs/BsScriptHub_vs_BulletScripts_对比.md	64	84	R	列出各脚本的路径及功能概述
+docs/BsScriptHub_vs_BulletScripts_对比.md	86	86	S	公共函数库小标题
+docs/BsScriptHub_vs_BulletScripts_对比.md	88	89	S	表格列名与分隔行
+docs/BsScriptHub_vs_BulletScripts_对比.md	90	90	R	列出更新检查脚本的路径及用途
+docs/BsScriptHub_vs_BulletScripts_对比.md	91	98	R	列出 BulletScripts 脚本路径及对应功能。
+docs/BsScriptHub_vs_BulletScripts_对比.md	100	100	S	标示 Quote 目录小节。
+docs/BsScriptHub_vs_BulletScripts_对比.md	102	103	S	表格列名和分隔线。
+docs/BsScriptHub_vs_BulletScripts_对比.md	104	135	R	列出 Quote 脚本和工具包的路径及对应功能。
+docs/BsScriptHub_vs_BulletScripts_对比.md	136	143	R	列出 Quote 下的脚本或工具包路径及对应名称。
+docs/BsScriptHub_vs_BulletScripts_对比.md	145	145	S	Markdown 分隔线。
+docs/BsScriptHub_vs_BulletScripts_对比.md	147	147	S	远程仓库脚本清单标题。
+docs/BsScriptHub_vs_BulletScripts_对比.md	149	151	S	选择工具小节标题、表头及分隔行。
+docs/BsScriptHub_vs_BulletScripts_对比.md	152	153	R	列出选择工具的脚本名和路径。
+docs/BsScriptHub_vs_BulletScripts_对比.md	152	153	J	将这些脚本标为独立来源。
+docs/BsScriptHub_vs_BulletScripts_对比.md	155	157	S	建模工具小节标题、表头及分隔行。
+docs/BsScriptHub_vs_BulletScripts_对比.md	158	162	R	列出建模工具的脚本名和路径。
+docs/BsScriptHub_vs_BulletScripts_对比.md	158	159	J	将这些脚本标为独立来源。
+docs/BsScriptHub_vs_BulletScripts_对比.md	160	162	J	将这些脚本标为共享来源。
+docs/BsScriptHub_vs_BulletScripts_对比.md	164	166	S	材质工具小节标题、表头及分隔行。
+docs/BsScriptHub_vs_BulletScripts_对比.md	167	167	R	列出材质选择脚本的名称和路径。
+docs/BsScriptHub_vs_BulletScripts_对比.md	167	167	J	将该脚本标为独立来源。
+docs/BsScriptHub_vs_BulletScripts_对比.md	169	171	S	动画工具小节标题、表头及分隔行。
+docs/BsScriptHub_vs_BulletScripts_对比.md	172	180	R	列出动画工具的脚本名和路径。
+docs/BsScriptHub_vs_BulletScripts_对比.md	172	173	J	将这些脚本标为独立来源。
+docs/BsScriptHub_vs_BulletScripts_对比.md	174	180	J	将这些脚本标为共享来源。
+docs/BsScriptHub_vs_BulletScripts_对比.md	181	181	R	列出轨迹编辑器的脚本路径及共享来源
+docs/BsScriptHub_vs_BulletScripts_对比.md	183	185	S	骨骼绑定标题、表头和分隔线
+docs/BsScriptHub_vs_BulletScripts_对比.md	186	187	R	列出骨骼绑定独立脚本的名称和路径
+docs/BsScriptHub_vs_BulletScripts_对比.md	188	193	R	列出骨骼绑定共享脚本的名称和路径
+docs/BsScriptHub_vs_BulletScripts_对比.md	195	197	S	场景管理标题、表头和分隔线
+docs/BsScriptHub_vs_BulletScripts_对比.md	198	199	R	列出场景管理独立脚本的名称和路径
+docs/BsScriptHub_vs_BulletScripts_对比.md	200	204	R	列出场景管理共享脚本的名称和路径
+docs/BsScriptHub_vs_BulletScripts_对比.md	206	208	S	导入导出标题、表头和分隔线
+docs/BsScriptHub_vs_BulletScripts_对比.md	209	209	R	列出 ExportSelectedFBX 的脚本路径及独立来源
+docs/BsScriptHub_vs_BulletScripts_对比.md	210	211	R	列出导入导出共享脚本的名称和路径
+docs/BsScriptHub_vs_BulletScripts_对比.md	213	215	S	镜头相关标题、表头和分隔线
+docs/BsScriptHub_vs_BulletScripts_对比.md	216	216	R	列出构图辅助工具的脚本路径及共享来源
+docs/BsScriptHub_vs_BulletScripts_对比.md	218	220	S	蒙皮权重标题、表头和分隔线
+docs/BsScriptHub_vs_BulletScripts_对比.md	221	225	R	列出蒙皮权重共享脚本的名称和路径
+docs/BsScriptHub_vs_BulletScripts_对比.md	226	227	R	列出蒙皮脚本的名称、仓库路径和共享归属。
+docs/BsScriptHub_vs_BulletScripts_对比.md	229	231	S	章节标题、表头和分隔行。
+docs/BsScriptHub_vs_BulletScripts_对比.md	232	237	R	列出特效渲染脚本的名称、仓库路径和共享归属。
+docs/BsScriptHub_vs_BulletScripts_对比.md	239	241	S	章节标题、表头和分隔行。
+docs/BsScriptHub_vs_BulletScripts_对比.md	242	249	R	列出开发工具脚本的名称、仓库路径和共享归属。
+docs/BsScriptHub_vs_BulletScripts_对比.md	251	253	S	章节标题、表头和分隔行。
+docs/BsScriptHub_vs_BulletScripts_对比.md	251	251	R	标题中的括注明确标记该分类为 BsScriptHub 独有。
+docs/BsScriptHub_vs_BulletScripts_对比.md	254	261	R	列出动作逆向脚本的名称和仓库路径。
+docs/BsScriptHub_vs_BulletScripts_对比.md	263	265	S	章节标题、表头和分隔行。
+docs/BsScriptHub_vs_BulletScripts_对比.md	266	266	R	列出 HelloWorld 测试脚本及其仓库路径。
+docs/BsScriptHub_vs_BulletScripts_对比.md	268	268	S	Markdown 水平分隔线。
+docs/BsScriptHub_vs_BulletScripts_对比.md	270	270	S	重合分析章节标题。
+docs/BsScriptHub_vs_BulletScripts_对比.md	272	272	S	小节标题
+docs/BsScriptHub_vs_BulletScripts_对比.md	274	274	R	概述脚本引用的目录
+docs/BsScriptHub_vs_BulletScripts_对比.md	276	277	S	表头与分隔线
+docs/BsScriptHub_vs_BulletScripts_对比.md	278	291	R	汇总索引中各分类及总体的独立和共享脚本数量
+docs/BsScriptHub_vs_BulletScripts_对比.md	293	293	S	小节标题
+docs/BsScriptHub_vs_BulletScripts_对比.md	295	297	R	复述 Quote 引用比例及索引中 script 字段的路径格式
+docs/BsScriptHub_vs_BulletScripts_对比.md	299	301	R	归纳独立脚本所在分类及 98 类全部独立的现状
+docs/BsScriptHub_vs_BulletScripts_对比.md	303	305	R	列出脚本全部指向 Quote 目录的分类
+docs/BsScriptHub_vs_BulletScripts_对比.md	307	307	S	Markdown 分隔线
+docs/BsScriptHub_vs_BulletScripts_对比.md	309	309	S	章节标题
+docs/BsScriptHub_vs_BulletScripts_对比.md	311	315	S	代码围栏、图框边线与项目标题
+docs/BsScriptHub_vs_BulletScripts_对比.md	316	317	S	图框与两栏名称
+docs/BsScriptHub_vs_BulletScripts_对比.md	318	318	J	说明两套系统的定位
+docs/BsScriptHub_vs_BulletScripts_对比.md	319	319	S	图框分隔线
+docs/BsScriptHub_vs_BulletScripts_对比.md	320	324	R	列出入口文件、索引、模块、函数库和分类目录，并描述对 Quote 的引用
+docs/BsScriptHub_vs_BulletScripts_对比.md	325	327	S	图框、留白与流程标题
+docs/BsScriptHub_vs_BulletScripts_对比.md	328	328	R	给出启动脚本与其调用的主程序路径
+docs/BsScriptHub_vs_BulletScripts_对比.md	329	331	S	留白、图框与代码块结束标记
+docs/BsScriptHub_vs_BulletScripts_对比.md	333	338	S	分隔线、章节标题、表头与表格语法
+docs/BsScriptHub_vs_BulletScripts_对比.md	339	339	J	概括两套系统的产品定位
+docs/BsScriptHub_vs_BulletScripts_对比.md	340	340	J	描述用户获取和安装两套系统的方式
+docs/BsScriptHub_vs_BulletScripts_对比.md	341	341	R	列出主程序文件名与源码行数
+docs/BsScriptHub_vs_BulletScripts_对比.md	342	342	J	记录两套系统的脚本规模快照
+docs/BsScriptHub_vs_BulletScripts_对比.md	343	343	R	概括现有依赖关系，并给出 Quote 引用比例
+docs/BsScriptHub_vs_BulletScripts_对比.md	344	344	E	触发更新后，检查更新的作用范围是整个工具集还是选中的单个脚本
+docs/BsScriptHub_vs_BulletScripts_对比.md	345	345	E	检查版本信息的粒度是工具集共用一个版本号，还是每个脚本各有版本号
+docs/BsScriptHub_vs_BulletScripts_对比.md	346	346	E	检查主界面、快捷键和配置入口，以及按类别列出脚本、按查询返回结果和展示脚本预览的行为
+docs/BsScriptHub_vs_BulletScripts_对比.md	348	348	S	建议章节标题
+docs/BsScriptHub_vs_BulletScripts_对比.md	350	350	R	指出两套系统共享 Quote 目录
+docs/BsScriptHub_vs_BulletScripts_对比.md	350	351	J	建议维护共享目录时兼顾两套系统，并将新增独立脚本放入对应分类
+docs/BsScriptHub_vs_BulletScripts_对比.md	352	352	R	指出目录 98_动作逆向 只出现在 BsScriptHub
+docs/BsScriptHub_vs_BulletScripts_对比.md	354	358	S	分隔线、更新记录标题与版本小节标题
+docs/BsScriptHub_vs_BulletScripts_对比.md	358	358	J	记录 v1.4 对应的日期
+docs/BsScriptHub_vs_BulletScripts_对比.md	360	360	E	以目录类型的脚本为输入，检查系统能否将其识别为脚本条目
+docs/BsScriptHub_vs_BulletScripts_对比.md	362	362	E	选择 final_auto_animator 等多文件脚本后，可下载该脚本所在目录的多个文件。
+docs/BsScriptHub_vs_BulletScripts_对比.md	364	364	S	特性标题。
+docs/BsScriptHub_vs_BulletScripts_对比.md	365	365	E	脚本路径包含子目录结构时，自动识别为目录类型脚本。
+docs/BsScriptHub_vs_BulletScripts_对比.md	366	366	E	下载含嵌套子目录的脚本目录后，本地包含目录内所有文件，且相对路径与原目录一致。
+docs/BsScriptHub_vs_BulletScripts_对比.md	367	367	E	下载过程中显示当前下载数和文件总数。
+docs/BsScriptHub_vs_BulletScripts_对比.md	368	368	E	运行模式下载后执行脚本，仅下载模式保存文件且不执行脚本。
+docs/BsScriptHub_vs_BulletScripts_对比.md	370	372	S	示例标题、JSON 代码围栏和对象起始符。
+docs/BsScriptHub_vs_BulletScripts_对比.md	373	374	R	示例配置给出脚本名称和入口文件路径。
+docs/BsScriptHub_vs_BulletScripts_对比.md	375	376	S	对象结束符和代码围栏。
+docs/BsScriptHub_vs_BulletScripts_对比.md	378	378	S	技术实现标题。
+docs/BsScriptHub_vs_BulletScripts_对比.md	379	382	R	列出异步下载器及用于识别目录脚本、获取本地缓存路径和启动下载的方法。
+docs/BsScriptHub_vs_BulletScripts_对比.md	384	384	S	修复问题标题。
+docs/BsScriptHub_vs_BulletScripts_对比.md	386	386	J	记录了对 3ds Max 中中文异常消息编码错误的修复。
+docs/BsScriptHub_vs_BulletScripts_对比.md	386	386	E	在 3ds Max 中执行脚本并触发含中文消息的异常，处理该异常时不应再抛出 UnicodeEncodeError。
+docs/BsScriptHub_vs_BulletScripts_对比.md	387	387	R	列出用于安全处理异常消息的 _safe_exception_str() 方法。
+docs/agents/domain.md	1	1	S	文档标题
+docs/agents/domain.md	3	3	S	说明文档主题
+docs/agents/domain.md	5	5	R	描述单上下文布局及根目录中的文档路径
+docs/agents/domain.md	7	7	S	小节标题
+docs/agents/domain.md	9	10	J	要求探索前阅读根目录术语表及与工作范围相关的 ADR
+docs/agents/domain.md	12	12	E	文档缺失时仍继续任务，输出不报告缺失，也不主动建议先创建
+docs/agents/domain.md	12	12	J	描述技能入口及延后创建文档的工作流程
+docs/agents/domain.md	14	14	S	小节标题
+docs/agents/domain.md	16	16	S	代码块起始标记
+docs/agents/domain.md	17	22	R	以目录树展示仓库根目录和示例路径
+docs/agents/domain.md	23	23	S	代码块结束标记
+docs/agents/domain.md	25	25	S	小节标题
+docs/agents/domain.md	27	27	E	给定术语表中的首选词和明确避免的同义词，检查输出是否使用首选词并避开所列同义词
+docs/agents/domain.md	29	29	J	术语缺失时判断是自造用语还是真实缺口，再决定是否交给领域建模技能处理
+docs/agents/domain.md	31	31	S	小节标题
+docs/agents/domain.md	33	33	E	给定与现有 ADR 冲突的提议，检查输出是否明确指出冲突
+docs/agents/domain.md	35	35	J	示例措辞展示如何指出冲突并引出重议理由
+docs/agents/issue-tracker.md	1	1	S	文档标题。
+docs/agents/issue-tracker.md	3	3	J	规定工单和规格的存放位置，并要求操作者统一使用 gh。
+docs/agents/issue-tracker.md	5	5	S	约定章节标题。
+docs/agents/issue-tracker.md	7	13	R	列出创建、读取、筛选、关联、评论、改标签及关闭工单的 gh 命令、参数和字段。
+docs/agents/issue-tracker.md	7	7	J	多行正文采用 heredoc 的操作约定。
+docs/agents/issue-tracker.md	10	10	J	根据 CLI 版本和子工单功能可用性选择操作，必要时在子工单正文顶部标注父工单。
+docs/agents/issue-tracker.md	15	15	R	给出查看远端的 git remote -v 命令。
+docs/agents/issue-tracker.md	15	15	J	要求操作者从远端推断目标仓库。
+docs/agents/issue-tracker.md	15	15	E	在配置了可识别 GitHub 远端的克隆中运行 gh，检查它是否自动选中对应仓库。
+docs/agents/issue-tracker.md	17	17	S	PR 分诊章节标题。
+docs/agents/issue-tracker.md	19	19	R	记录 PR 请求入口的当前配置值 no。
+docs/agents/issue-tracker.md	19	19	J	是否把外部 PR 视作功能请求是仓库取舍，括注给出改为 yes 的条件。
+docs/agents/issue-tracker.md	19	19	E	检查 /triage 是否读取该开关，并在 no 时排除作为请求入口的 PR。
+docs/agents/issue-tracker.md	21	21	E	将开关设为 yes，给定同类 PR 和工单，检查分诊是否使用同一套标签和状态规则，并通过对应的 PR 操作处理。
+docs/agents/issue-tracker.md	23	25	R	列出查看、筛选、评论、改标签及关闭 PR 的命令，含作者关系过滤和输出字段。
+docs/agents/issue-tracker.md	27	27	E	给定裸编号，分别用一个 PR 编号和一个工单编号检查共享编号空间下是否能解析出正确类型。
+docs/agents/issue-tracker.md	27	27	R	给出 gh pr view 42 和 gh issue view 42 两条查询命令。
+docs/agents/issue-tracker.md	27	27	J	规定人工查询时先查 PR，再回退查工单。
+docs/agents/issue-tracker.md	29	29	S	发布到工单追踪器的章节标题。
+docs/agents/issue-tracker.md	31	31	J	把技能里的发布要求解释为创建 GitHub 工单。
+docs/agents/issue-tracker.md	33	33	S	获取相关工单的章节标题。
+docs/agents/issue-tracker.md	35	35	J	把技能里的获取要求解释为按前文约定读取工单。
+docs/agents/issue-tracker.md	37	37	S	Wayfinding 操作章节标题。
+docs/agents/issue-tracker.md	39	39	J	说明 /wayfinder 使用这套约定，以单个工单作为地图、子工单作为票据。
+docs/agents/issue-tracker.md	41	41	R	给出地图标签、正文章节及创建命令。
+docs/agents/issue-tracker.md	41	42	E	给定一份地图，检查它是否对应唯一带 wayfinder:map 标签且含指定正文章节的工单，并检查票据是否按功能可用性通过原生子工单或双向正文标记关联到地图，且带有允许的类型标签。
+docs/agents/issue-tracker.md	42	42	R	列出票据类型标签、父工单标记格式，并引用前文的子工单操作。
+docs/agents/issue-tracker.md	42	42	E	给定已认领的票据，检查其指派对象是否为负责推进的开发者。
+docs/agents/issue-tracker.md	43	43	J	选定原生依赖作为权威表示，并约定功能不可用时使用正文标记。
+docs/agents/issue-tracker.md	43	43	R	给出依赖 API 命令、数字数据库 ID 的取法、摘要字段及回退标记格式。
+docs/agents/issue-tracker.md	43	43	E	给定一个未关闭的阻塞工单，检查原生依赖是否可在界面查看、摘要是否计入该阻塞项，以及票据是否在最后一个阻塞项关闭后才解除阻塞；正文回退路径则检查标记引用的工单状态。
+docs/agents/issue-tracker.md	44	44	R	给出开放工单列表命令及两种阻塞状态的数据来源。
+docs/agents/issue-tracker.md	44	44	E	给定按地图顺序排列的子工单，排除已关闭、有未关闭阻塞项或已有指派人的工单，检查是否选中顺序最靠前的剩余工单。
+docs/agents/issue-tracker.md	45	45	R	给出将工单指派给当前用户的认领命令。
+docs/agents/issue-tracker.md	45	45	E	检查会话写操作记录，确认首次写入是将所认领工单指派给当前用户。
+docs/agents/issue-tracker.md	46	46	J	人工处理流程：先评论，再关闭议题，最后把摘要和链接追加到 Decisions-so-far。
+docs/agents/issue-tracker.md	46	46	R	列出两条 gh 命令及其参数占位符。
+docs/agents/triage-labels.md	1	1	S	文档标题。
+docs/agents/triage-labels.md	3	3	J	说明技能采用五个标准分诊角色。
+docs/agents/triage-labels.md	3	3	R	说明本表记录角色与仓库标签字符串的映射。
+docs/agents/triage-labels.md	5	6	S	表头和 Markdown 分隔线。
+docs/agents/triage-labels.md	7	11	R	逐项列出五个角色及对应的跟踪器标签字符串。
+docs/agents/triage-labels.md	7	11	J	说明各标签代表的分诊状态或处理决定。
+docs/agents/triage-labels.md	13	13	E	给定技能提到的角色，预期选用该角色所在行的跟踪器标签字符串，例如 AFK 就绪角色对应 ready-for-agent。
+docs/agents/triage-labels.md	15	15	J	指导维护者按实际使用的词汇修改跟踪器标签列。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	1	1	J	记录旧方案已撤销，并指向现行发布流程。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	3	3	S	文档标题。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	5	5	J	指定执行计划时使用的技能及优先选项。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	5	5	S	说明用 Markdown 复选框标记步骤。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	7	7	J	陈述计划目标，包括差量下载和自动构建安装包。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	9	9	J	描述计划中的模块分工、清单托管和发布架构。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	9	9	E	按该方案可检查下载是否由 fnUpdater.ms 处理、版本比对与弹窗是否由 fnCheckUpdate.ms 处理、Gitee 上的清单是否记录各文件的版本和大小，以及推送标签后是否构建安装包、发布到两处 Release 并镜像代码。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	11	11	R	列出语言、.NET 类型和所选服务。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	13	13	S	分隔线。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	15	15	S	带日期的状态章节标题。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	17	18	S	表头和表格语法分隔行。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	19	29	J	归档时记录各项完成状态、Max 验证及端到端测试结果，以及合并与正式发版的安排。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	23	23	E	检查按 .gitattributes 规则入库的适用文本是否统一使用 LF。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	25	26	E	推送 main 可检查镜像工作流是否触发，推送标签可检查发布工作流是否触发并执行自动发版。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	27	27	R	列出配置使用的两个 GitHub Secrets 名称。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	31	31	J	记录当时所在的分支。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	32	32	J	记录拟发布版本及版本号取舍。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	34	34	S	分隔线。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	36	36	S	章节标题。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	38	38	S	代码围栏起始。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	39	40	J	说明 main 和功能分支的用途，以及何时允许改动生产分支。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	40	40	E	仅改动功能分支时，可检查线上用户是否仍看到原有生产版本且不出现更新提示。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	41	41	S	代码围栏结束。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	43	43	E	保持 main 上的 version.dat 为旧值并轮询更新，检查更新提示和下载是否均未触发；对比推送 main、标签和普通功能分支时的 CI 运行记录。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	45	45	S	分隔线。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	47	47	S	文件结构章节标题
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	49	50	S	表头与分隔线
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	51	58	J	计划记录各文件的新增或修改状态
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	51	51	E	请求 Gitee raw 地址应返回远端版本清单
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	52	52	E	以本地和远端版本为输入检查比较结果，并检查更新时的下载、校验、文件覆盖及 pycache 清理
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	53	53	E	以远端清单响应为输入，检查拉取、解析、弹窗及 fnUpdater 调用
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	54	54	R	列出版本值 1.4.0、manifestUrl 和 fnUpdater 加载项
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	55	55	E	运行 CI 中的脚本后，检查清单的 size、since 和 version.dat 是否按更新流程写入
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	56	56	E	向 main 推送应触发工作流，先更新清单，再同步到 Gitee 镜像
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	57	57	E	推送标签应触发 exe 构建，并在 GitHub 和 Gitee 发布 Release
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	58	58	E	检查受属性规则约束的文件使用 LF，并验证文件字节数与清单 size 一致
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	60	60	J	记录无需修改 NSIS 或在本地安装清单的决定
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	60	60	R	复述 NSIS 的递归文件打包指令
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	60	60	E	检查打包产物包含 fnUpdater.ms、客户端从 Gitee 拉取清单，以及 CI 运行脚本后更新 NSIS 版本号
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	62	62	S	章节分隔线
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	64	64	S	兼容问题章节标题
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	64	64	J	标题记录问题已修复
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	66	67	S	表头与分隔线
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	68	68	E	可用两参数 min 调用检查是否出现 undefined，并用不同大小关系的输入验证替代式返回较小值
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	68	68	R	给出原函数调用与替代条件表达式
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	68	68	J	记录采用条件表达式的修复决定
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	70	70	S	章节分隔线
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	72	72	S	发版流程章节标题
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	72	72	J	规定流程从 v1.4.0 起适用
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	74	74	S	人工步骤小节标题
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	76	76	S	代码块起始围栏
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	77	79	J	要求人工在 feature 分支改代码、修改版本号并撰写更新说明
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	80	80	J	规定这些字段和文件由 CI 维护，无需人工修改
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	80	80	E	运行发版相关 CI 后，检查 size、since、version.dat 及 NSIS 版本号的更新结果
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	81	82	J	要求人工提交 PR、合并到 main、创建并推送标签
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	82	82	R	给出创建和推送 v1.4.0 标签的 Git 命令
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	83	83	S	代码块结束围栏
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	85	85	S	CI 自动化小节标题
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	87	87	S	代码块起始围栏
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	88	88	E	向 main 推送后应出现 sync-gitee.yml 的工作流运行
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	89	89	E	工作流运行脚本后，可检查清单 size、since 和 version.dat 的更新结果
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	90	90	E	自动更新后，main 应收到带 [skip ci] 标记的提交
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	91	91	E	该流程步骤以 Gitee 镜像包含对应提交为可观察结果。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	93	93	E	推送 v1.4.0 标签后，预期触发 release.yml 工作流。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	93	93	R	列出标签 v1.4.0 和工作流文件 release.yml。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	94	94	E	工作流预期调用 update_manifest.py，使 manifest 反映发布版本。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	95	95	E	构建步骤预期生成 BsKeyTools_v1.4.0.exe。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	94	95	R	列出更新脚本、构建命令和产物文件名。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	96	97	E	发布流程预期在 GitHub 和 Gitee 创建 Release，并在两处附上 exe。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	97	97	J	选定 Gitee 作为国内主下载源。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	98	98	E	工作流预期将更新后的 manifest 提交回 main，提交消息含 [skip ci]。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	98	98	R	列出目标分支 main 和提交消息标记 [skip ci]。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	99	99	E	发布流程结束后，预期可在 Gitee 镜像中看到同步后的提交。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	100	100	S	代码围栏结束。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	102	102	S	下载策略标题。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	104	105	S	表头和表格分隔行。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	106	107	R	给出两个配置字段及各自的 Release 下载 URL 模板。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	106	107	E	主下载预期使用 installer.url 指向的 Gitee 地址，Gitee 不可用时预期使用 fallbackUrl 指向的 GitHub 地址。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	106	106	J	以国内下载速度为由选择 Gitee 为主源。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	109	109	S	GitHub Secrets 配置标题。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	109	109	J	原文称一次性配置已完成。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	111	112	S	表头和表格分隔行。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	113	114	R	列出镜像 SSH 推送和 Gitee 发布 API 分别使用的 Secret 名称。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	116	116	E	通过核对凭据存放位置并扫描代码、文档及明文记录，检查 token 仅存于 GitHub Secrets。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	118	118	S	Markdown 分隔线。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	120	120	S	用户侧更新体验标题。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	122	122	S	版本迁移小节标题。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	122	122	J	将此次迁移安排为一次性全量安装。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	124	124	S	代码围栏开始。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	125	125	J	启动 Max 是用户操作。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	125	125	R	点名旧脚本 fnCheckUpdate.ms 和版本文件 version.dat。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	125	126	E	在已装 1.3.7 且 version.dat 给出 1.4.0 时，启动 Max 后预期弹出新版本提示，确认后尝试下载 Gitee Release 的 exe。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	126	126	J	点击「是」是用户操作。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	127	127	E	下载成功时预期静默安装，下载失败时预期打开 GitHub Release 页面。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	128	128	E	完成全量安装后，后续版本更新预期走增量流程，无需运行安装包。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	129	129	S	代码围栏结束。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	131	131	S	后续版本增量更新小节标题。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	133	133	S	代码围栏开始。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	134	134	J	启动 Max 是用户操作。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	134	134	R	点名新脚本 fnCheckUpdate.ms 和清单文件 manifest.json。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	134	135	E	启动 Max 后预期拉取 manifest.json 并比较版本，发现较新版本时预期弹窗显示 releaseNote 和「立即」「稍后」「跳过」三个按钮。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	135	135	R	列出清单字段 releaseNote。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	136	136	E	点击「立即」后，只下载 since 大于本地版本的文件，并提示重开 Max。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	137	137	E	点击「跳过」后写入 INI，后续检查到同一版本时不再提示。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	138	138	S	代码围栏结束。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	140	140	S	分隔线。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	142	142	S	发版前待办标题。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	144	144	J	将完成 v1.4.0 的其他功能列为发版前待办。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	145	145	J	人工确认发布说明已写好。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	145	145	R	引用配置文件 manifest.json 及字段 releaseNote。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	146	146	E	检查 BulletKeyTools.ms 第 29 行的 curVerBsKeyTools 是否赋值为字符串 1.4.0。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	146	146	R	列出具体源码赋值。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	147	147	J	通过 PR 将功能分支合入 main。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	148	148	J	等待同步工作流跑完，约 1–2 分钟为估计耗时。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	149	149	R	列出创建并推送 v1.4.0 标签的 Git 命令。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	149	149	J	创建并推送标签是发版操作。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	150	150	E	检查 GitHub Actions 中对应的 release.yml 运行，预期所有作业均成功。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	151	152	E	分别检查 GitHub 和 Gitee 的对应 Release，预期两处均有 .exe 附件。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	153	153	J	安排在 Max 中做最终验收，并临时调低本地版本。
+docs/archive/superpowers/plans/2026-05-13-auto-update-system.md	153	153	E	将 curVerBsKeyTools 临时设为 1.3.7 后，在 Max 中预期触发更新流程。
+docs/ghosttrails-community-research.md	1	1	S	文档标题
+docs/ghosttrails-community-research.md	3	3	J	记录调查日期、发布者、版本发布时间、版本演进及按 Max 年份选用插件的建议
+docs/ghosttrails-community-research.md	5	5	S	章节标题
+docs/ghosttrails-community-research.md	7	8	S	表头与 Markdown 表格分隔线
+docs/ghosttrails-community-research.md	9	9	J	记录面板迁移、控件重排及最低支持版本变化
+docs/ghosttrails-community-research.md	9	9	R	描述各年度插件使用对应 Max SDK 的 Qt，以及 BsKeyTools 的独立 MAXScript 面板
+docs/ghosttrails-community-research.md	9	9	E	在支持的 Max 中加载 3.9 并打开 GhostTrails 修改器，应显示新版 Qt 面板
+docs/ghosttrails-community-research.md	10	10	J	记录 3.9 新增 Smooth 选项
+docs/ghosttrails-community-research.md	10	10	E	用带硬角的截面生成拖尾，默认输出整个网格共用的平滑组，关闭 Smooth 后输出按截面平滑标志分配的平滑组，可观察硬角处的棱线和受光效果
+docs/ghosttrails-community-research.md	10	10	R	说明贴图仍由 BsKeyTools 的材质和资源决定
+docs/ghosttrails-community-research.md	11	11	J	记录 3.9 新增 tyFlow 粒子源
+docs/ghosttrails-community-research.md	11	11	E	用原武器截面样条应仍能生成拖尾；用 PFlow 或 tyFlow 驱动时，启用沿运动方向定向后可检查截面朝向是否随运动方向变化
+docs/ghosttrails-community-research.md	12	12	J	记录缓存功能新增及抽样缺陷修复
+docs/ghosttrails-community-research.md	12	12	E	在粒子场景检查缓存统计、清除结果及重算能否取消，并核对设置每 N 个粒子抽样后缓存是否只包含入选粒子
+docs/ghosttrails-community-research.md	14	14	S	来源链接列表
+docs/ghosttrails-community-research.md	16	16	S	章节标题
+docs/ghosttrails-community-research.md	18	18	R	复述两版的修改器 Class ID、脚本名及 3.9 追加的参数
+docs/ghosttrails-community-research.md	18	18	J	提出保留现有刀光入口，以及由安装器提供经典版和新版二选一的设计
+docs/ghosttrails-community-research.md	18	18	E	若实现安装器二选一，可分别选择两个版本并启动 Max，检查每个实例只加载所选版本
+docs/ghosttrails-community-research.md	20	20	R	列出仓库随附插件的年度版本、发布 ZIP 的目录和 DLM 数量、SHA-256 及新旧文件名差异
+docs/ghosttrails-community-research.md	20	20	J	提出升级时处理异名旧 DLM、2017 及以前沿用现有包，说明旧注册入口的适用范围并记录 3.7 移除注册限制
+docs/ghosttrails-community-research.md	22	22	S	章节标题
+docs/ghosttrails-community-research.md	24	24	R	转述源码、tyFlow 接口头及个人站的许可条款，并描述发布 ZIP 的内容
+docs/ghosttrails-community-research.md	24	24	J	建议向维护者确认二进制附件的分发条款，或提供发布页供用户自行下载
+docs/ghosttrails-community-research.md	26	26	J	记录已完成的源码、版本和压缩包核对，并要求发布前在各目标 Max 年份运行测试、记录通过版本
+docs/ghosttrails-community-research.md	26	26	E	在目标 Max 年份打开旧场景副本，检查修改器识别、拖尾轮廓和贴图；用旧面板创建和编辑拖尾后保存并重开，检查结果是否保留
+docs/ghosttrails-community-research.md	26	26	E	分别用 PFlow 和已安装 tyFlow 的场景，检查截面朝向、抽样入选粒子、缓存内容及重算能否取消
+docs/archive/superpowers/setup/install-superpowers.ps1	179	179	R	PowerShell 将单引号 here-string 赋给 $ruleContent。
+docs/archive/superpowers/setup/install-superpowers.ps1	180	180	S	字符串中的 Markdown 标题，没有陈述。
+docs/archive/superpowers/setup/install-superpowers.ps1	182	182	S	重要提示的开始标签
+docs/archive/superpowers/setup/install-superpowers.ps1	183	183	J	介绍技能的用途并声称助手具备这些技能
+docs/archive/superpowers/setup/install-superpowers.ps1	185	185	S	可用技能章节标题
+docs/archive/superpowers/setup/install-superpowers.ps1	187	187	R	给出技能目录路径 ~/.cursor/skills/
+docs/archive/superpowers/setup/install-superpowers.ps1	189	189	S	核心技能分组标题
+docs/archive/superpowers/setup/install-superpowers.ps1	191	191	J	指定必用技能并说明其用途为查找和使用技能
+docs/archive/superpowers/setup/install-superpowers.ps1	192	192	E	触发条件是创意工作，检查是否在工作开始前使用 brainstorming
+docs/archive/superpowers/setup/install-superpowers.ps1	193	193	E	触发条件是遇到缺陷，检查是否使用 systematic-debugging
+docs/archive/superpowers/setup/install-superpowers.ps1	194	194	E	触发条件是实现功能，检查实现过程中是否使用 test-driven-development
+docs/archive/superpowers/setup/install-superpowers.ps1	196	196	S	规划技能分组标题
+docs/archive/superpowers/setup/install-superpowers.ps1	198	200	J	分别说明编写实施计划、分批执行和借助子代理执行任务的用途
+docs/archive/superpowers/setup/install-superpowers.ps1	202	202	S	代码审查技能分组标题
+docs/archive/superpowers/setup/install-superpowers.ps1	204	204	J	说明该技能提供审查前检查清单
+docs/archive/superpowers/setup/install-superpowers.ps1	205	205	E	触发条件是声明工作完成，检查是否使用 verification-before-completion
+docs/archive/superpowers/setup/install-superpowers.ps1	207	207	S	使用方法章节标题
+docs/archive/superpowers/setup/install-superpowers.ps1	209	209	E	给定有适用技能的任务，检查助手是否在未收到手动引用时自行检查并使用该技能
+docs/archive/superpowers/setup/install-superpowers.ps1	210	210	J	说明用户可手动引用技能
+docs/archive/superpowers/setup/install-superpowers.ps1	210	210	R	给出手动引用格式 @superpowers/skill-name
+docs/archive/superpowers/setup/install-superpowers.ps1	212	212	E	给定某技能适用的情形，检查助手是否使用该技能
+docs/archive/superpowers/setup/install-superpowers.ps1	213	214	S	提示块结束标签与 PowerShell 单引号 here-string 结束定界符
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	1	5	S	文档标题、安装章节和方法标题
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	5	5	J	推荐使用安装脚本
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	7	8	J	操作员以管理员权限打开 PowerShell 并进入项目目录
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	9	9	S	PowerShell 代码块起始
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	10	10	R	切换到项目 .cursor 目录的命令
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	11	11	S	代码块结束
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	12	12	J	提示操作员运行安装脚本
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	13	13	S	PowerShell 代码块起始
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	14	15	R	设置进程级执行策略并调用安装脚本的命令
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	16	16	S	代码块结束
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	18	18	J	提供在 Cursor 终端运行脚本的操作方式
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	19	19	S	PowerShell 代码块起始
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	20	20	R	通过 PowerShell 调用安装脚本的命令及参数
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	21	21	S	代码块结束
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	23	23	S	手动安装方法标题
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	25	25	S	PowerShell 代码块起始
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	26	26	S	目录创建步骤标题
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	27	29	R	创建三个用户目录的命令
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	31	31	S	仓库克隆步骤标题
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	32	32	R	指定仓库、克隆深度和目标目录的命令
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	34	34	S	技能文件复制步骤标题
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	34	34	J	要求手动安装时避免使用 Junction
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	34	34	E	可将技能目录设为 Junction，检查 Cursor 扫描能否发现技能
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	35	35	E	检查安装后的目录树，确认每个技能目录的父目录是 .cursor\skills
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	36	38	R	设置技能源目录，枚举子目录并逐个递归复制
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	39	39	S	循环块闭合
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	41	41	S	规则文件复制步骤标题
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	41	41	J	提供从项目复制或手动创建规则文件两种操作
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	42	42	R	将项目规则文件复制到用户规则目录的命令
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	43	43	S	代码块结束
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	45	45	J	手动复制步骤以项目中已有规则文件为前提
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	45	45	E	文档声称项目规则文件缺失时脚本会自动创建，可在该条件下运行脚本并检查文件是否生成
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	47	47	S	分隔线
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	49	51	S	章节和小节标题
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	53	53	R	说明规则目录及文件扩展名
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	55	56	S	表头和分隔行
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	57	58	R	列出全局和项目级规则的路径模式
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	57	58	E	在两个项目中分别放置可区分的规则，检查全局规则在两个项目中均生效，项目规则只在所属项目中生效
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	60	60	S	小节标题
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	62	62	E	启动前在规则目录放入多个 .md 文件，观察 Cursor 启动时是否逐一读取
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	63	63	E	在规则文件中写入唯一标记，检查组装后的系统提示词是否包含该标记
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	64	64	E	为同一行为设置互相冲突的项目规则和全局规则，检查实际采用的是否为项目规则
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	66	66	S	小节标题
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	68	68	S	代码块开始标记
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	69	72	R	展示规则目录、示例文件名和各文件用途
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	73	74	S	目录树省略标记和代码块结束标记
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	76	76	S	小节标题
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	78	78	S	引出标签表
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	80	81	S	表头和分隔行
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	82	84	R	列出标签字面量及文档赋予它们的含义
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	82	82	E	用最高优先级标签和普通规则给出互斥的输出要求，检查 AI 输出是否遵循前者
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	86	86	S	分隔线
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	88	90	S	使用指南及日常使用小节标题
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	92	92	J	说明安装后用户无需额外操作
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	92	95	E	安装后直接提交任务，检查是否自动识别任务类型、加载匹配技能并按该技能的流程执行
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	97	97	S	小节标题
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	99	99	J	说明何时主动指定技能
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	101	101	S	代码块起始围栏
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	102	102	S	示例方式标签
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	103	103	J	示范用户用 @ 引用请求 brainstorming 技能
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	105	105	S	示例方式标签
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	106	106	J	示范用户直接点名请求 brainstorming 技能
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	108	108	S	示例方式标签
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	109	109	J	示范用户如何询问可用技能
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	110	110	S	代码块结束围栏
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	112	112	S	速查表标题
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	114	115	S	表头和表格分隔线
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	116	118	E	分别输入新功能、Bug 和写代码任务，检查是否在对应阶段自动选用 brainstorming、systematic-debugging 和 test-driven-development
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	119	119	J	给出用户请求制定计划的说法
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	119	119	E	对多步骤任务说“帮我做个计划”，检查是否先使用 writing-plans，再使用 executing-plans
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	120	120	E	在任务即将完成时检查是否自动使用 verification-before-completion
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	121	121	J	给出用户请求代码审查的说法
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	121	121	E	输入“审查一下代码”，检查是否选用 requesting-code-review
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	123	123	S	Markdown 分隔线
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	125	125	S	目录结构标题
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	127	127	S	代码块起始围栏
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	128	135	R	复述安装目录树、仓库获取方式和技能文件位置
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	136	137	R	目录树省略项及技能数量
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	138	138	S	目录树连接符
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	139	145	R	复述 Cursor 自定义技能目录、文件布局和直接复制的安装形式
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	146	146	S	目录树连接符
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	147	147	R	标明 Cursor 内置技能目录
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	147	147	J	要求用户保留系统目录，勿修改
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	148	148	S	目录树连接符
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	149	150	R	列出全局规则文件路径
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	151	151	S	代码块结束标记
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	153	153	S	提示标题
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	154	154	E	在 skills 的直接子目录和更深层目录各放一个有效技能，扫描应只发现直接子目录中的技能
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	155	155	J	要求安装时复制实际文件，避免使用 Junction
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	155	155	E	将同一有效技能分别以实际目录副本和 Junction 放在扫描路径下，对比 Cursor 能否发现技能
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	157	157	S	分隔线
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	159	159	S	更新章节标题
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	161	161	J	建议用户重新运行安装脚本来更新
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	161	161	E	在远端有新版本且本地已有旧安装时重跑脚本，检查本地仓库是否拉取新版本、已安装文件是否被覆盖
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	163	163	S	PowerShell 代码块开始标记
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	164	164	R	给出运行安装脚本的 PowerShell 命令和参数
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	165	165	S	代码块结束标记
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	167	167	J	提供手动更新选项
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	169	169	S	PowerShell 代码块开始标记
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	170	170	J	标明手动操作的第一步是更新仓库
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	171	172	R	给出切换到本地仓库并运行 git pull 的命令
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	174	174	J	标明手动操作的第二步是重新复制技能文件
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	175	178	R	设置源和目标路径，逐个递归复制源目录并启用强制覆盖
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	179	180	S	脚本块与代码块的结束标记
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	182	182	S	分隔线
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	184	184	S	章节标题
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	186	188	J	用户通过快捷键进入设置，在 Rules 的 Agent Decides 区域查看技能
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	190	190	S	分隔线
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	192	192	S	常见问题标题
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	194	195	S	问答标题与答案引导语
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	197	197	E	分别以 Junction 链接和实际文件副本安装同一技能，检查 Cursor 能否扫描并列出技能
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	198	198	E	分别将同一技能放在所示直接子目录和深层嵌套目录，检查 Cursor 是否只列出前者
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	199	199	E	安装后分别在完全退出并重开 Cursor 前后检查技能是否出现
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	201	201	E	分别从所列三种故障状态运行安装脚本，检查各问题是否自动修复
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	203	203	S	问答标题
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	204	204	J	建议用户重启 Cursor 或检查文件编码
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	206	206	S	问答标题
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	207	207	J	建议用户确认指定位置的规则文件存在且内容正确
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	209	209	S	问答标题
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	210	210	J	给出通过界面禁用技能或删除技能目录的操作
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	212	212	S	问答标题
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	213	213	J	说明如何创建自定义技能目录及其中的 SKILL.md 文件
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	214	214	J	说明 skills-cursor 的保留用途，并要求用户避开该目录
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	216	216	S	分隔线
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	218	218	S	相关链接标题
+docs/archive/superpowers/setup/SUPERPOWERS-README.md	220	222	S	参考链接列表
+docs/archive/superpowers/setup/superpowers.md	1	1	S	文档标题
+docs/archive/superpowers/setup/superpowers.md	3	3	S	强调区块的开标签
+docs/archive/superpowers/setup/superpowers.md	4	4	J	介绍技能的定位与用途
+docs/archive/superpowers/setup/superpowers.md	6	6	S	技能列表标题
+docs/archive/superpowers/setup/superpowers.md	8	8	R	给出技能安装路径
+docs/archive/superpowers/setup/superpowers.md	8	8	E	以该目录中的已安装技能为输入，检查 Cursor 技能系统是否自动发现并提供访问
+docs/archive/superpowers/setup/superpowers.md	10	10	S	核心技能分组标题
+docs/archive/superpowers/setup/superpowers.md	10	10	J	要求优先使用核心技能
+docs/archive/superpowers/setup/superpowers.md	12	15	J	规定在开启对话、开展创意工作、排查异常和编写实现代码前选用的技能
+docs/archive/superpowers/setup/superpowers.md	17	17	S	规划与执行分组标题
+docs/archive/superpowers/setup/superpowers.md	19	22	J	按任务阶段、会话安排和任务独立性指导技能选用
+docs/archive/superpowers/setup/superpowers.md	24	24	S	代码审查与完工分组标题
+docs/archive/superpowers/setup/superpowers.md	26	29	J	指导请求或接收审查、核验完成声明以及决定分支集成方式
+docs/archive/superpowers/setup/superpowers.md	31	31	S	开发工具分组标题
+docs/archive/superpowers/setup/superpowers.md	33	34	J	指导在需要隔离工作区或维护技能时选用相应技能
+docs/archive/superpowers/setup/superpowers.md	36	36	S	关键规则章节标题
+docs/archive/superpowers/setup/superpowers.md	38	42	J	要求在回复或行动前检查技能，即使适用可能性很低也要阅读
+docs/archive/superpowers/setup/superpowers.md	44	45	J	要求使用适用技能，强调该流程是强制的
+docs/archive/superpowers/setup/superpowers.md	46	48	J	规定不得绕过技能，并区分严格遵循与按情境调整的做法
+docs/archive/superpowers/setup/superpowers.md	50	50	S	编号小节标题
+docs/archive/superpowers/setup/superpowers.md	51	51	E	使用技能时，可检查公告是否按给定格式写出技能名称和使用目的
+docs/archive/superpowers/setup/superpowers.md	52	52	E	技能含检查清单时，可检查每个清单项是否都有对应的 TodoWrite 待办
+docs/archive/superpowers/setup/superpowers.md	54	54	S	编号小节标题
+docs/archive/superpowers/setup/superpowers.md	55	56	J	规定先用流程技能确定方法，再用实现技能指导执行
+docs/archive/superpowers/setup/superpowers.md	58	58	S	小节标题
+docs/archive/superpowers/setup/superpowers.md	60	68	J	列出应暂停当前操作并检查技能的自我提醒
+docs/archive/superpowers/setup/superpowers.md	70	70	S	小节标题
+docs/archive/superpowers/setup/superpowers.md	72	72	J	指导用户使用 Cursor 内置技能系统
+docs/archive/superpowers/setup/superpowers.md	72	72	R	给出 Cursor 自动发现技能的目录
+docs/archive/superpowers/setup/superpowers.md	74	74	J	指导用户通过引用路径读取技能
+docs/archive/superpowers/setup/superpowers.md	74	74	R	描述 Cursor 收到技能路径引用后加载对应文件的行为，并给出路径示例
+docs/archive/superpowers/setup/superpowers.md	76	76	S	小节标题
+docs/archive/superpowers/setup/superpowers.md	78	81	J	陈述测试先行、遵循流程、追求简洁和先验证再宣布成功的工作原则
+docs/archive/superpowers/setup/superpowers.md	83	83	J	规定适用技能必须使用，适用性依赖任务判断
+docs/archive/superpowers/setup/superpowers.md	84	84	S	闭合标签
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	1	1	J	记录方案已撤销，并指向现行发布流程文档
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	3	3	S	文档标题
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	5	7	J	记录设计日期、目标版本和待实现状态
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	9	9	S	分隔线
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	11	11	S	章节标题
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	13	13	R	复述当时由 fnCheckUpdate.ms 比对 version.dat 并在版本不同时发出提示的流程
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	13	13	J	描述用户手动下载完整安装包的操作及其体验与流量成本
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	15	15	E	已撤销方案拟规定，普通脚本更新只下载变更文件，完成后提示重开 Max，结构性大改进入重装流程
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	17	17	S	分隔线
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	19	19	S	章节标题
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	21	22	S	表头和表格分隔语法
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	23	23	E	拟在替换文件前弹窗，收到用户确认后才继续
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	23	23	J	选择弹窗以让用户感知更新
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	24	24	E	拟将更新器作为插件内的独立模块，可检查模块归属及加载入口
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	24	24	J	基于只有一个插件的维护场景选择内嵌更新器
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	25	25	E	拟采用整体版本号和文件级 since 字段，可检查版本数据是否具备这两个层级
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	25	25	J	以单人维护成本和减少漏更新作为粒度取舍依据
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	26	26	E	拟在 dlm 发生变更时进入重装流程
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	26	26	J	以 dlm 定型后保持稳定作为设计前提
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	27	27	E	拟在脚本更新完成后显示重开 Max 的提示
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	27	27	J	为避开热重载的边界情况而选择重启
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	28	28	E	拟由 GitHub Actions 在 main 收到 push 后自动同步到 Gitee
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	28	28	J	开发者只需在 GitHub 维护仓库
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	30	30	S	分隔线
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	32	32	S	章节标题
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	34	36	S	代码围栏、架构图列标题和分隔线
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	37	39	J	架构图描述在 dev 开发并通过 PR 合入 main 的工作流
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	39	40	E	拟定的客户端入口是启动 Max 后加载 BulletKeyTools.ms
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	39	41	E	拟由 main 上的 GitHub Actions 更新供用户访问的 Gitee 镜像
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	41	43	E	拟由 fnCheckUpdate.ms 拉取 manifest.json 并比对版本，发现更新时弹窗确认
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	42	44	E	拟在镜像的 _BsKeyTools/ 下提供 manifest.json，并在 Scripts/ 下提供 .ms 和 .py 文件
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	44	45	E	拟在用户确认后调用 fnUpdater.ms 执行更新
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	46	46	E	设计要求：走增量分支时先下载文件，随后提示重开 Max。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	47	47	E	设计要求：走重装分支时下载 EXE，下载失败则打开网页。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	48	48	S	代码围栏结束。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	50	50	S	分隔线。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	52	52	S	章节标题。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	54	55	S	表头和表格分隔行。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	56	58	J	规划收窄检查脚本职责、新增下载和文件操作脚本，并用 manifest 替代 version.dat。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	59	59	J	规划新增 GitHub Actions 工作流。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	59	59	E	设计要求：工作流自动将仓库镜像到 Gitee。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	61	61	S	分隔线。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	63	63	S	章节标题。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	65	65	R	列出 manifest 的仓库内路径。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	65	65	E	设计要求：通过 Gitee raw 链接可读取该路径下的 manifest。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	67	68	S	JSON 代码围栏起始和根对象左括号。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	69	75	R	给出版本、重装标志、更新说明以及文件条目的示例 JSON。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	76	76	S	文件数组闭合。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	77	79	R	给出 installer 对象及安装包和备用页面的示例 URL。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	80	82	S	安装器对象、根对象和代码围栏闭合。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	84	84	S	字段说明标题。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	86	86	E	设计要求：将 manifest 的 version 与 BulletKeyTools.ms 中的 curVerBsKeyTools 比对。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	87	87	E	设计要求：requireReinstall 为 true 时跳过增量，进入重装流程。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	88	88	E	设计要求：确认弹窗显示 releaseNote 的值。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	89	89	E	设计要求：since 表示文件最后改动的版本，仅当该值高于本地版本时下载该文件。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	90	90	E	设计要求：下载后将实际字节数与 size 比对，字节数不符时校验失败。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	91	91	R	说明配置字段 installer.url 存放 Gitee Release 完整安装包直链
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	92	92	R	说明配置字段 installer.fallbackUrl 指向现有下载引导页
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	92	92	E	安装包下载失败时，预期打开 installer.fallbackUrl 指定的网页
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	94	94	S	发版操作清单的标题
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	95	98	J	发布者修改版本号、变更文件的 since、重装标志和更新说明
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	100	100	S	Markdown 分隔线
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	102	102	S	更新流程章节标题
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	104	104	S	增量更新小节标题
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	104	104	E	requireReinstall 为 false 时，预期走增量更新分支
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	106	106	S	代码块起始边界
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	107	111	E	增量更新提示预期显示新版本号、releaseNote 和重开 Max 提示，并提供确定、取消和跳过此版本按钮
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	113	115	E	点击确定后，预期仅下载 since 大于本地版本的文件，暂存到 %TEMP%\BsUpdate\filename.tmp
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	116	118	E	预期校验下载文件大小是否等于 manifest.size，成功则覆盖正式路径，失败则跳过该文件、静默记录并继续处理其他文件
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	119	119	E	文件处理结束后，预期弹窗提示更新完成并要求重开 Max
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	120	120	S	代码块结束边界
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	122	122	S	重装流程小节标题
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	122	122	E	requireReinstall 为 true 时，预期走重装分支
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	124	124	S	代码块起始边界
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	125	129	E	重装提示预期显示新版本号、重装要求和原因，并提供下载安装和取消按钮
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	131	132	E	点击下载安装后，预期通过 WebClient 从 installer.url 下载到 %TEMP%\BsKeyTools_Setup.exe
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	133	134	E	下载成功时预期通过 ShellLaunch 启动安装程序，失败时预期通过 ShellLaunch 在浏览器中打开 installer.fallbackUrl
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	135	135	S	代码块结束边界
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	137	137	S	章节标题
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	138	138	E	选择跳过后检查 BulletConfig.ini 写入当前远端版本号，再验证下次启动时同版本不提示、更新版本仍提示
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	140	140	S	分隔线
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	142	142	S	章节标题
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	144	144	S	代码块起始边界及语言标记
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	145	145	J	设计规定由 fnCheckUpdate.ms 调用对外接口
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	147	147	E	传入包含不同 since 值的清单和本地版本，验证下载所有且仅下载 since 大于 localVer 的脚本
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	148	148	R	列出下载脚本的函数签名和占位函数体
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	150	150	E	验证成功路径启动下载的安装包，失败路径打开网页
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	151	151	R	列出下载安装包的函数签名和占位函数体
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	153	153	J	设计规定后续函数仅供模块内部使用
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	155	155	E	传入 URL 和文件名，验证成功时文件下载到临时目录并返回其路径，失败时返回 undefined
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	156	156	R	列出临时下载的函数签名和占位函数体
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	158	158	E	传入文件及预期大小，分别验证大小相等和不等时的校验结果
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	159	159	R	列出大小校验的函数签名和占位函数体
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	161	161	E	给定临时文件和已有目标文件，验证复制成功后目标内容与临时文件一致
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	161	161	J	提出安全覆盖的设计要求，未定义失败后的目标文件状态
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	162	162	R	列出覆盖复制的函数签名和占位函数体
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	163	163	S	代码块结束边界
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	165	165	S	小节标题
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	166	166	E	检查各 URL 构造路径是否使用 System.Uri，并用含中文或特殊字符的 URL 验证请求指向预期资源
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	167	167	E	检查下载全程是否受 try/catch 保护，注入下载异常并验证无异常提示、异常不向外传播且插件正常功能仍可用
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	168	168	R	引用现有配置赋值 spm.SecurityProtocol = Tls12
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	168	168	E	检查更新下载是否复用现有的 TLS 1.2 设置
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	169	169	J	磁盘空间检查是可选设计项
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	171	171	S	分隔线
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	173	173	S	章节标题
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	175	175	J	将重构后的模块职责限定为后列三项
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	177	177	E	提供有效清单响应，验证通过 WebClient.DownloadString 请求 manifest.json 并解析清单字段
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	178	178	E	给定高于、等于和低于 curVerBsKeyTools 的 remoteVersion，验证版本比较结果
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	179	179	E	观察更新弹窗并切换用户选项，验证分别调用 fnUpdaterDownloadFiles 或 fnUpdaterDownloadInstaller
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	181	181	E	检查相关组件的源码及调用链，确认不含文件操作逻辑。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	183	183	S	分隔线。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	185	185	S	章节标题。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	187	187	R	给出工作流配置的文件路径。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	189	189	S	YAML 代码块起始围栏。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	190	193	R	声明工作流名称和 main 分支的 push 触发条件。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	195	208	R	声明作业、运行环境、检出深度、镜像动作、密钥引用和源目标仓库。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	209	209	S	代码块结束围栏。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	211	211	S	操作步骤标题。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	212	212	J	要求操作者在本机生成 SSH 密钥对。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	212	212	R	给出生成 Ed25519 密钥对的命令及参数。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	213	214	J	要求操作者分别配置 Gitee 公钥和 GitHub 私钥。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	214	214	R	给出 GitHub Actions 密钥的配置名称。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	216	216	R	给出向 origin 的 main 分支推送的命令。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	216	216	E	配置完成后向 origin 的 main 分支推送，检查是否触发镜像作业，并在镜像完成时立即从用户端读取 manifest.json，确认内容与所推提交一致。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	218	218	S	分隔线。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	220	220	S	章节标题。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	222	222	S	代码块起始围栏。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	223	223	J	指定 main 为生产分支和用户锚点，并规定仅发版时修改。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	224	224	S	分支图的连接线。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	225	225	J	指定 feature/xxx 用于功能开发，允许自由修改。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	225	225	E	仅向 feature/xxx 推送提交，检查生产分支和用户端获取的更新内容在推送前后是否一致。
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	226	226	S	代码围栏
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	228	228	E	保持 version.dat 不变时，其他发布变动不触发旧客户端的更新提示
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	229	229	R	复述 v1.3.7 的 fnCheckUpdate.ms 仅读取 version.dat
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	230	230	E	main 上的 version.dat 保持为 1.3.7 时，在线用户不会收到新版提示
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	231	231	R	复述 CI 的 main 分支推送触发配置
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	231	231	E	向 main 推送会触发 CI，向 feature 分支推送不会触发
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	233	233	S	v2.0.0 特殊情况的小标题
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	234	234	J	指定 v2.0.0 在 feature 分支开发
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	234	234	E	改动仅提交到 feature 分支时，在线用户不会收到该版本的更新提示
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	235	235	E	仅在合并到 main 且 CI 运行后，version.dat 才应写入 2.0.0
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	236	236	J	规定首次发版前应在 Gitee Release 备妥安装包
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	236	236	E	可检查届时 Gitee Release 是否已有 BsKeyTools_v2.0.0.exe
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	238	238	S	Markdown 分隔线
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	240	242	S	发版工作流及日常小版本发版标题
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	244	244	S	代码围栏
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	245	247	J	人工在 feature 分支修改代码、更新版本变量并填写发版说明
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	248	248	E	按设计，CI 应自动更新 version、since 和 requireReinstall 字段
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	249	249	J	人工将 PR 合并到 main
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	250	253	E	合并触发的工作流应运行 update_manifest.py，更新 version、size、since 和 version.dat，提交带 [skip ci] 的变动并镜像到 Gitee
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	254	254	E	发布小版本后，用户下次打开 Max 时应自动收到增量更新提示
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	255	255	S	代码围栏
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	257	257	S	v2.0.0 首次发版流程标题
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	259	259	S	代码围栏
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	260	263	J	人工完成分支测试、打包、上传安装包并核对下载引导页
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	262	263	E	可检查 Gitee Release 的 v2.0.0 标签下是否有安装包，以及引导页是否有 v2.0.0 链接
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	264	264	J	人工将 PR 合并到 main
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	265	265	E	合并后的 CI 应将 version.dat 写为 2.0.0 并镜像到 Gitee
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	266	267	E	v1.3.7 用户在新版发布后打开 Max，应看到「发现新版本 2.0.0」，点击「是」应打开下载引导页
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	267	267	J	用户手动下载并安装 v2.0.0
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	268	268	E	安装 v2.0.0 后，后续版本应通过增量更新交付，无需再运行全量安装包
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	269	269	S	代码围栏
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	271	271	S	Markdown 分隔线
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	273	273	S	章节标题
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	275	276	S	表头和表格分隔行
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	277	277	E	断网或 Gitee 不可达时，应跳过更新且不弹提示，插件仍可使用
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	278	279	E	下载中断、文件损坏或限流返回的 HTML 导致大小校验失败时，应丢弃临时文件并保留旧版本
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	280	280	E	Max 锁定文件并导致复制异常时，设计要求 fnSafeCopy 捕获异常并跳过该文件
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	281	281	E	用户跳过某版本后，应将该选择写入 ini，并在下一版本可用时恢复提示
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	282	282	E	Python 脚本应加入 files 列表，按 .ms 文件的流程更新，并在更新后提示重启 Max
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	283	283	J	将 Max 2019 以下版本缺少 Python 支持作为兼容性前提
+docs/archive/superpowers/specs/2026-05-13-auto-update-system-design.md	283	283	E	在 Max 2019 以下版本更新时，应跳过 .py 文件，其余文件仍正常更新
+docs/release-notes/README.md	1	1	S	文档标题
+docs/release-notes/README.md	3	3	J	要求发版人员在 dev 分支新建说明文件
+docs/release-notes/README.md	3	3	E	给定 curVerBsKeyTools 的值，可检查 dev 分支是否存在对应版本的 Markdown 文件
+docs/release-notes/README.md	4	4	R	复述 release.yml 的发布流程
+docs/release-notes/README.md	4	4	E	给定非空更新说明，可检查 Release 正文是否先列安装包说明再拼接文件内容；文件缺失或为空时可检查发布是否失败
+docs/release-notes/README.md	6	6	S	章节标题
+docs/release-notes/README.md	8	12	J	由编辑判断用户感知、条目拆分、篇幅、重要程度和现象表述
+docs/release-notes/README.md	9	9	E	给定一条更新说明，可检查是否占一行；30 字是建议上限
+docs/release-notes/README.md	13	13	E	给定条目及其对应的 issue 编号，可检查行尾是否追加形如 (#29) 的引用
+docs/release-notes/README.md	15	15	S	章节标题
+docs/release-notes/README.md	17	24	S	Markdown 围栏及标题和条目格式示例
+docs/release-notes/README.md	26	26	E	给定条目，可检查前缀是否为允许的类别或子工具名，以及同一工具的多个改动点是否在同一行用全角分号分隔
+docs/release-notes/README.md	26	26	J	由编辑判断子工具的改动是否多到需要使用工具名前缀
+docs/release-notes/README.md	27	27	J	要求撰写者省略安装包说明
+docs/release-notes/README.md	27	27	R	复述由 CI 自动添加安装包说明的行为
+docs/release-notes/README.md	29	29	S	章节标题
+docs/release-notes/README.md	31	31	J	要求整理者先列出上个版本以来的提交
+docs/release-notes/README.md	33	33	S	PowerShell 代码围栏起始
+docs/release-notes/README.md	34	34	R	给出从上一版本标签到 dev 查询非合并提交的 Git 命令及输出格式
+docs/release-notes/README.md	35	35	S	PowerShell 代码围栏结束
+docs/release-notes/README.md	37	39	J	由整理者筛除无感知提交、合并改写、自查可读性并提交
+docs/release-notes/README.md	41	41	S	章节标题
+docs/release-notes/README.md	43	43	E	对已发布版本修改正文后，可检查修改是否生效，以及安装包和插件更新结果是否保持一致
+docs/release-notes/README.md	45	45	S	PowerShell 代码围栏起始
+docs/release-notes/README.md	46	46	R	列出用正文文件更新 GitHub Release 说明的命令。
+docs/release-notes/README.md	47	47	S	代码块结束标记。
+docs/release-notes/README.md	49	49	J	说明可在 GitHub Release 页面手动编辑，随后同步修改仓库文件。
+docs/release-notes/README.md	49	49	E	给定同一版本，比较编辑后的 GitHub Release 正文和仓库对应 Markdown 文件正文，预期两者一致。
+docs/release-notes/v1.4.1.md	1	1	S	版本更新标题
+docs/release-notes/v1.4.1.md	3	3	E	在多屏环境或保存位置异常时打开各插件窗口，验证各插件均执行位置校验且窗口可见
+docs/release-notes/v1.4.1.md	4	4	E	收藏多个文件夹并保存后重新读取，验证所有收藏均保留
+docs/release-notes/v1.4.1.md	5	5	E	输入低于、等于和高于当前版本的版本号，验证更新检查的版本比较结果正确
+docs/release-notes/v1.4.1.md	6	6	E	模拟 Gitee 下载更新失败，验证自动发起 GitHub 下载
+docs/release-notes/v1.4.1.md	7	7	E	运行重定向后处理，验证 Root 旋转曲线被清除、源 FBX 的欧拉曲线经过过滤。触发 Root 校验及占位创建，验证返回校验结果并生成独立占位 Root。提交会造成父子循环的映射，验证循环被阻止。运行映射校验，验证结果窗口显示。对已知骨架检查 RTHelper 腿脚轴向。将 Root 和 Pelvis 映射到同一骨骼，验证不产生重复约束。重置场景，验证工具不崩溃
+docs/release-notes/v1.4.1.md	8	8	E	输入《鬼武者：Way of the Sword》动画样本，验证工具能够处理。开启 Windows UTF-8 Beta 后启动 Noesis，验证初始化成功。向 FBX Batch Fix 提交此前因游戏格式被拒绝的有效输入，验证可以进入批处理
+docs/release-notes/v1.4.2.md	1	1	S	版本更新标题
+docs/release-notes/v1.4.2.md	3	3	E	开启自动检查更新后启动 Max，观察启动耗时和界面响应，确认没有明显卡顿
+docs/release-notes/v1.4.2.md	4	4	E	下载更新时观察 Max 是否保持响应、进度窗口是否显示速度和剩余时间，并在下载过程中点击取消，确认下载停止
+docs/release-notes/v1.4.2.md	5	5	E	点击「更新记录」菜单，确认打开 GitHub Releases 页面
+docs/release-notes/v1.4.3.md	1	1	S	版本更新标题
+docs/release-notes/v1.4.3.md	3	3	E	Max 已感染 MSCPROP.DLL 且当前场景尚未被写入时，杀毒检查应检出该病毒
+docs/release-notes/v1.4.3.md	3	3	J	记录反馈者 HYW
+docs/release-notes/v1.4.3.md	4	4	E	清理所涉病毒后，场景中原有的正常自定义属性应保留
+docs/release-notes/v1.4.3.md	5	5	E	点击「检查更新」后观察 Max 是否长时间失去响应，并在版本信息可正常获取时检查是否误报获取失败
+docs/release-notes/v1.4.3.md	6	6	E	自定义脚本列表 4 损坏时，正常的列表 3 不应被覆盖
+docs/release-notes/v1.4.3.md	7	7	E	启用「自启守护」后，模拟病毒关闭 Max 的「加载启动脚本」设置，验证插件仍能随 Max 启动
+docs/release-notes/v1.4.3.md	8	8	E	面板处于停靠状态时不应自动折叠
+docs/release-notes/v1.4.3.md	9	9	E	清理后仍有残留项时，例如权限不足导致文件未删除，应弹窗列出残留项
+docs/release-notes/v1.4.3.md	10	10	E	脚本加载出错时，MAXScript 侦听器应显示具体错误原因
+docs/release-runbook.md	1	1	S	文档标题
+docs/release-runbook.md	3	3	J	2026-10 核对记录、旧方案撤销及归档用途
+docs/release-runbook.md	5	5	S	章节标题
+docs/release-runbook.md	7	7	J	约定日常开发和 PR 以 dev 为目标
+docs/release-runbook.md	8	8	J	约定 main 用于发版
+docs/release-runbook.md	8	8	E	dev 合入 main 并推送后，release.yml 自动判断是否发版
+docs/release-runbook.md	9	9	E	以 main 上的 version.dat 为更新检查输入，观察是否显示提示
+docs/release-runbook.md	10	10	R	列出 verUrlBsKeyTools 和 fnBsVersionDatSources 源码符号
+docs/release-runbook.md	10	10	E	对 1.4.3 起的插件模拟前序源不可用，观察是否按 Gitee raw、jsDelivr、GitHub raw 的顺序读取 main 的 version.dat
+docs/release-runbook.md	10	10	J	记录 1.4.2 及以前只读取 Gitee 的历史行为
+docs/release-runbook.md	11	11	R	指出安装脚本的 CheckForUpdates 入口
+docs/release-runbook.md	11	11	E	启动安装包并模拟前序源不可用，观察是否按 Gitee raw、jsDelivr、GitHub raw 的顺序读取 main 的 version.dat
+docs/release-runbook.md	12	12	E	客户端读取已同步至 Gitee 的新版 version.dat 后应显示升级提示
+docs/release-runbook.md	12	12	J	发版时须确保对应安装包已可下载
+docs/release-runbook.md	14	14	S	章节标题
+docs/release-runbook.md	16	17	S	表头及 Markdown 分隔行
+docs/release-runbook.md	18	18	R	列出 BulletKeyTools.ms 中的主版本变量及格式
+docs/release-runbook.md	18	18	E	更改主版本源值并运行版本同步脚本，检查两个 BsKeyTools 派生版本值是否随之更新
+docs/release-runbook.md	18	19	J	主版本由人工修改，BsCleanVirus 版本按需人工修改
+docs/release-runbook.md	19	19	R	列出 BsCleanVirus.ms 中的版本变量及格式
+docs/release-runbook.md	20	20	R	列出版本文件和生成脚本的路径
+docs/release-runbook.md	20	20	J	发版人员在 dev 本地运行脚本并提交生成文件
+docs/release-runbook.md	20	20	E	检查 version.dat 只有一行 BsKeyTools 版本，并观察 CI 校验时是否保持文件原样
+docs/release-runbook.md	21	22	R	列出两个安装脚本的版本宏及更新脚本
+docs/release-runbook.md	21	22	E	检查 BsKeyTools 的 PRODUCT_VERSION 是否由数字版本宏派生为 _v<ver>，并检查运行脚本后两个安装脚本的版本宏是否更新
+docs/release-runbook.md	21	21	J	本地打包前可手改宏或运行脚本
+docs/release-runbook.md	23	23	R	列出 Git tag 格式及 gh release create 命令
+docs/release-runbook.md	23	23	E	CI 发版后检查是否创建与 BsKeyTools 版本对应的 v 前缀 tag
+docs/release-runbook.md	24	24	R	列出两个 Release 资产的文件名模板
+docs/release-runbook.md	24	24	E	CI 发版后检查两个安装包资产是否按各自版本号重命名
+docs/release-runbook.md	26	26	S	脚本行为小节的引导行
+docs/release-runbook.md	27	29	E	输入两个 .ms 文件及可选 RELEASE_VERSION，检查正则提取失败或环境变量不匹配时是否抛错，并检查成功时生成 UTF-8、LF、单行的 version.dat 且更新两个 .nsi 的版本宏
+docs/release-runbook.md	31	31	R	说明两个脚本文件头的 @Version 是注释
+docs/release-runbook.md	31	31	E	仅修改文件头的 @Version，检查脚本执行行为是否保持一致
+docs/release-runbook.md	33	33	S	章节标题
+docs/release-runbook.md	35	35	R	说明打包产物已列入 .gitignore
+docs/release-runbook.md	35	35	J	约定打包产物不随提交入库
+docs/release-runbook.md	36	37	R	列出两个 NSIS 脚本的 OutFile 路径
+docs/release-runbook.md	39	39	S	打包方式的引导行
+docs/release-runbook.md	40	40	R	列出批处理入口和 NSIS 搜索位置
+docs/release-runbook.md	40	40	E	运行批处理并观察两个 .nsi 的编译顺序，改变 makensis 的所在位置以检查 PATH、两个默认目录及仅有注册表记录时的行为
+docs/release-runbook.md	41	41	R	列出 IDE 任务、默认快捷键、调用脚本及注册表路径
+docs/release-runbook.md	41	41	E	触发各 IDE 任务检查脚本调用，仅提供注册表安装路径时检查能否定位 NSIS，各处均找不到时检查是否尝试调用 winget 或 choco
+docs/release-runbook.md	43	43	J	记录本机 NSIS 安装在 D:\NSIS 且未加入 PATH
+docs/release-runbook.md	43	43	E	在所述本机环境运行 build.bat，检查是否报告找不到 makensis.exe
+docs/release-runbook.md	44	45	J	提供直接调用和临时修改 PATH 两种人工处理方式
+docs/release-runbook.md	44	45	R	列出直接调用 makensis 和临时设置 PATH 的命令
+docs/release-runbook.md	46	46	J	可选用 IDE 任务或脚本打包
+docs/release-runbook.md	46	46	R	复述脚本名称及通过注册表定位 D:\NSIS 的行为
+docs/release-runbook.md	48	48	S	测试打包小标题
+docs/release-runbook.md	49	50	J	人工分发测试产物，并按需还原或提交手改的版本宏
+docs/release-runbook.md	52	52	S	章节标题
+docs/release-runbook.md	54	54	J	人工查看待办，先在 dev 验证升级，处理后关闭 issue 并移除条目；同时记录当前待办
+docs/release-runbook.md	54	54	R	列出按仓库、状态和关键词查询 issue 的命令
+docs/release-runbook.md	56	57	J	在 dev 完成功能验证，更新版本，运行脚本并一并提交生成文件
+docs/release-runbook.md	57	57	R	列出版本变量、脚本命令和需提交的文件
+docs/release-runbook.md	58	58	R	描述 main 的 PR 规则、管理员绕过权限及 CI 账户的推送限制
+docs/release-runbook.md	58	58	J	因推送权限限制，将 version.dat 随发版提交带入 main
+docs/release-runbook.md	58	58	E	version.dat 与 curVerBsKeyTools 不一致时，check-version 失败且不发版
+docs/release-runbook.md	59	59	J	记录发布窗口的下载代价，并建议在用户较少时发版
+docs/release-runbook.md	59	59	E	main 已有新 version.dat 而对应 Release 尚未创建时，检查更新会下载失败并落到备用页
+docs/release-runbook.md	60	60	J	人工撰写面向用户的简短发布说明
+docs/release-runbook.md	60	60	E	对应版本的发布说明文件缺失或为空时，check-version 失败且不发版
+docs/release-runbook.md	61	61	J	人工在 3ds Max 中做安装冒烟测试，安装包不提交
+docs/release-runbook.md	61	61	R	说明正式安装包由 CI 构建
+docs/release-runbook.md	62	62	J	发版前人工检查远端目标 tag
+docs/release-runbook.md	62	62	E	目标 tag 已存在时，CI 跳过发版
+docs/release-runbook.md	63	63	J	人工合并并推送分支，给出不切分支的操作方式
+docs/release-runbook.md	63	63	R	列出合并与推送命令，说明快进和管理员绕过提示
+docs/release-runbook.md	64	64	J	要求当前发版工作流结束前暂停推送 main
+docs/release-runbook.md	64	64	E	目标 tag 尚未创建时，再次推送 main 会触发第二次发版运行
+docs/release-runbook.md	65	65	J	人工监看工作流，并记录 v1.4.0 附件上传耗时
+docs/release-runbook.md	65	65	E	对该次发版运行，Build and Release 整体成功，随后 mirror 和 gitee-release 两个 job 均成功
+docs/release-runbook.md	66	66	E	GitHub 上目标版本的 Release 含两个 exe，BsKeyTools 资产约 48 MB
+docs/release-runbook.md	67	67	E	同步成功后，Gitee 上自动创建目标版本的 Release，且包含两个 exe
+docs/release-runbook.md	67	67	J	同步失败时排除原因后手动补发
+docs/release-runbook.md	67	67	R	列出通过 main 和目标 tag 手动触发同步的命令
+docs/release-runbook.md	68	68	E	请求目标版本的 Gitee 下载链接，响应为 HTTP 200，文件大小符合预期
+docs/release-runbook.md	69	69	E	读取 Gitee raw main 上的 version.dat，内容应为刚发布的版本
+docs/release-runbook.md	69	69	J	在旧版插件中手动点击检查更新进行实测，原文未指定界面预期
+docs/release-runbook.md	70	70	E	比较 main 与 dev 的 HEAD，预期为同一提交
+docs/release-runbook.md	70	70	J	若发版期间 main 多出提交，人工合回 dev
+docs/release-runbook.md	72	72	S	章节标题
+docs/release-runbook.md	74	74	R	复述 release.yml 的 main 推送触发配置
+docs/release-runbook.md	76	76	R	复述 runner、版本提取、tag 构造、命令和错误标记
+docs/release-runbook.md	76	76	E	目标 tag 已存在时输出 should_release=false 并跳过后续 job；否则规范化 version.dat 后比较版本，并在版本不匹配或发布说明缺失、为空时失败
+docs/release-runbook.md	77	78	R	复述 Windows 构建流程、NSIS 命令、产物命名和 artifact 上传
+docs/release-runbook.md	79	81	R	复述 release job 的 runner、下载步骤、创建命令及发布内容组成
+docs/release-runbook.md	81	81	E	发布成功时，目标 Release 标题含版本号，正文含自动生成的安装包说明及对应版本说明，并附两个 exe
+docs/release-runbook.md	81	81	J	记录 v1.4.0 和 v1.4.1 的旧正文格式及 v1.4.1 的事后补录
+docs/release-runbook.md	82	82	R	描述现行发版流程无回推 main 步骤
+docs/release-runbook.md	82	82	J	记录停止回推的时间及 v1.4.1 旧步骤被规则集拒绝后删除的经过
+docs/release-runbook.md	84	84	R	指明 Gitee 镜像拉取的唯一工作流入口
+docs/release-runbook.md	84	84	J	记录该入口自提交 60ee9fc 起采用
+docs/release-runbook.md	85	85	R	复述自动及手动触发配置，以及 release.yml 中无 Gitee API 调用
+docs/release-runbook.md	85	85	E	main 上 Build and Release 成功或失败结束均触发同步；单次推送只经这一入口触发镜像流程一次
+docs/release-runbook.md	86	86	E	仅在非默认分支修改工作流文件时，新触发方式不生效；变更进入默认分支 main 后按该分支文件生效
+docs/release-runbook.md	87	87	R	复述 sync-gitee 并发组配置
+docs/release-runbook.md	87	87	E	同组新运行到来时，进行中的运行不会被取消
+docs/release-runbook.md	88	88	R	复述 HEAD 读取、镜像 API 请求及令牌来源
+docs/release-runbook.md	88	88	E	HEAD 已一致时跳过拉取并成功；否则发起拉取，非 2xx 失败；成功受理后每 30 秒轮询，最多 10 分钟，匹配目标 SHA 或当前 GitHub main HEAD 即成功，超时输出令牌提示并退出 1
+docs/release-runbook.md	90	90	R	复述 mirror 依赖、90 分钟超时、附件下载命令和上传接口
+docs/release-runbook.md	90	90	E	有手动 tag 输入则采用该值，留空则取 GitHub 最新 Release；附件已齐则成功跳过，否则 Gitee 缺 tag 即失败；需要创建时沿用 GitHub 标题和正文，只上传缺失附件，非 201 即失败；失败标红同步工作流，GitHub Release 不受影响
+docs/release-runbook.md	92	92	E	运行 CI 后检查安装包是否被提交，以及远端 main 是否收到 CI 的推送，两项均应为否。
+docs/release-runbook.md	94	94	S	章节标题。
+docs/release-runbook.md	96	101	J	记录核查日期、查询方法、发布与提交历史，以及当时的镜像实测结果和补发记录。
+docs/release-runbook.md	100	100	E	镜像拉取可同步分支和 tag，但不会生成对应的 Release。可分别查询镜像分支、tag 和 Release API。
+docs/release-runbook.md	101	101	R	指出 sync-gitee.yml 中负责自动发布的 gitee-release 作业。
+docs/release-runbook.md	103	103	S	待验证事项的引导标题。
+docs/release-runbook.md	104	104	J	附件是否计入配额仍待验证，同时记录超配额归因判断、历史上传结果和容量报错后的备选设计。
+docs/release-runbook.md	106	106	E	Gitee 安装包 URL 返回 404 后，插件尝试从 GitHub Release 下载。可通过请求顺序和两端响应验证。
+docs/release-runbook.md	106	106	J	说明备用页地址及 GitHub 访问受限用户可能需要使用它的情形。
+docs/release-runbook.md	108	108	S	小节标题。
+docs/release-runbook.md	110	110	R	复述镜像的 classic 令牌权限，以及 GITEE_TOKEN 调用 remote_mirror/pull API 的用途。
+docs/release-runbook.md	110	110	E	拉取 API 返回 204 后仍需比较两端 main 的提交 SHA。镜像令牌过期时，检查 Gitee main 是否停在旧提交。镜像拉取后可查询对应 Release 是否缺失。
+docs/release-runbook.md	112	112	E	Sync to Gitee 轮询两端 main HEAD，持续不一致直到超时则将作业标为失败。
+docs/release-runbook.md	112	113	J	说明如何人工比较 commit.sha，以及如何从命令行或 Actions 页面补触发同步。
+docs/release-runbook.md	112	113	R	列出两个分支 API、commit.sha 字段和 gh workflow run 命令。
+docs/release-runbook.md	114	114	E	相邻拉取请求间隔不足 5 分钟会被拒，连续失败 5 次后可检查镜像是否已停用。
+docs/release-runbook.md	114	115	J	描述人工重新启用镜像、更换令牌、等待更新间隔和验证恢复的步骤。
+docs/release-runbook.md	117	117	S	章节标题。
+docs/release-runbook.md	119	119	R	列出更新脚本及 BulletKeyTools.ms 通过 FileIn 加载它们的关系。
+docs/release-runbook.md	121	121	R	列出 fnBsVersionDatSources、jsDelivr 路径和安装包 CheckForUpdates 的对应关系。
+docs/release-runbook.md	121	121	E	记录版本文件请求，检查插件和安装包是否都按 Gitee raw、jsDelivr、GitHub raw 的顺序尝试。
+docs/release-runbook.md	121	122	J	记录 CDN 缓存可能滞后、Gitee 重定向及连接失败的实测情况，并说明保留多个来源的取舍。
+docs/release-runbook.md	123	123	R	复述手动检查函数、同步 HttpWebRequest、超时配置名和版本文件解析函数。
+docs/release-runbook.md	123	123	E	令首个来源超时或返回无效内容，检查单源超时设置为 3 秒、失败写入 Listener，并继续到首个有效版本。带首尾空白或 BOM 的多行文件应取清理后的首行，全部来源失败应返回 undefined。
+docs/release-runbook.md	123	123	J	记录 Gitee 卡住时观察到的停顿，以及 1.4.2 及更早版本的单源实现和无响应时长。
+docs/release-runbook.md	124	124	R	列出版本比较函数的调用形式和返回值。
+docs/release-runbook.md	124	127	E	在线版本较高、相等或较低时分别返回 1、0 或 -1。测试整数分段、缺段补 0、预发布低于正式版，以及后缀忽略大小写比较。数字段含非数字字符、空段或空后缀时应返回 undefined。
+docs/release-runbook.md	126	126	J	列出历史上实际使用过的预发布版本号。
+docs/release-runbook.md	128	129	R	复述 open 调用点、会话标志、异步下载 API、临时文件、定时器和 IsBusy 轮询实现。
+docs/release-runbook.md	128	130	E	关闭自动检测时打开窗口应无请求，开启后同一 Max 会话反复打开只发起一次异步检查。检查主线程是否每 200 ms 轮询，以及单源超时 8 秒、下载失败或空内容时是否记日志并切换来源。全失败应记录后结束，线上更高且未跳过才弹窗，相等静默，本地更高或无法解析只写 Listener。
+docs/release-runbook.md	129	129	J	说明避免在 WebClient 后台完成事件中回调 MaxScript 的崩溃风险。
+docs/release-runbook.md	130	130	R	给出自动检查超时配置名和跳过版本的 INI 节与键。
+docs/release-runbook.md	131	131	J	记录 1.4.1 及更早版本的同步下载及其界面卡顿问题。
+docs/release-runbook.md	132	132	R	给出检查更新菜单对应的函数和 force:true 参数。
+docs/release-runbook.md	132	132	E	分别用拉取失败、线上更高、相等、本地更高和无法解析的输入检查对应弹窗，以及解析失败时的 Listener 记录。force:true 时有效线上版本直接提示更新，无效线上版本仍报错且不提示下载。
+docs/release-runbook.md	133	133	R	复述 yesNoCancelBox 及其 Max 主窗口父级。
+docs/release-runbook.md	133	133	E	核对弹窗父级为 Max 主窗口，并分别点击是、否、取消，验证下载、稍后和写入跳过版本。
+docs/release-runbook.md	133	133	J	说明保留有父窗口弹窗的设计取舍，避免异步弹窗被遮挡时阻塞界面。
+docs/release-runbook.md	134	135	R	列出下载源函数、首个来源的 URL 模板及负责上传的作业。
+docs/release-runbook.md	134	135	E	输入版本号并开始下载，检查第一个请求是否指向该版本的 Gitee Release 安装包。
+docs/release-runbook.md	135	135	J	说明把 Gitee 放在首位所依据的国内访问速度判断。
+docs/release-runbook.md	136	136	R	列出安装包 URL 模板、发布工作流和 HTTP 客户端类型
+docs/release-runbook.md	136	136	E	访问发布附件 URL 时重定向到 release-assets.githubusercontent.com，客户端默认跟随
+docs/release-runbook.md	137	137	S	函数小节标题
+docs/release-runbook.md	138	138	E	下载前保留已有协议并追加 TLS 1.2，失败写 Listener；加载检查脚本时将协议设为 TLS 1.2
+docs/release-runbook.md	139	139	E	启动下载立即返回且 Max 保持响应；窗口显示来源、进度、大小、速度和剩余秒数，取消按钮与关窗均取消
+docs/release-runbook.md	140	140	R	复述异步响应、流复制、文件流、定时器和取消调用
+docs/release-runbook.md	140	140	E	主线程每 250 ms 轮询任务状态与已写入位置；取消时中止请求并关闭流
+docs/release-runbook.md	141	141	J	记录 API 选型取舍及 Max 中取消失效、重载匹配和回调线程的实测依据
+docs/release-runbook.md	142	142	R	给出临时安装包路径模板
+docs/release-runbook.md	142	142	E	按源写入临时文件并在尝试前删除旧文件；占用时每秒重试，30 秒仍失败则写 Listener；Listener 还记录源名和 URL
+docs/release-runbook.md	143	143	E	HTTP 错误、30 秒连不上或无新数据、文件至多 512000 字节或长度不符均触发切源，原因写 Listener 并在最终失败弹窗汇总
+docs/release-runbook.md	144	144	E	成功即启动安装包；全失败则弹出含各源原因的提示并打开备用页；下载中再点更新只聚焦已有窗口
+docs/release-runbook.md	145	145	J	记录 1.4.1 及以前同步下载的历史行为
+docs/release-runbook.md	146	146	E	点击更新记录，1.4.1 之后打开 GitHub Releases，旧版打开 Notion
+docs/release-runbook.md	146	146	J	规定更新说明只在 docs/release-notes/ 维护
+docs/release-runbook.md	147	147	R	指出安装包初始化入口、版本文件、比较调用和发布页 URL
+docs/release-runbook.md	147	147	E	安装包初始化时检查远端版本；有更新则提示并打开最新发布页
+docs/release-runbook.md	149	149	S	章节标题
+docs/release-runbook.md	151	151	E	可核对 Git 跟踪的 exe 仅为运行时工具，且这些工具包含在安装包中
+docs/release-runbook.md	151	151	J	要求维护者保留这些工具，且不要加入忽略规则
+docs/release-runbook.md	152	153	R	列出受跟踪的运行时 exe 路径
+docs/release-runbook.md	155	155	R	列出安装包路径和已加入 .gitignore 的配置状态
+docs/release-runbook.md	155	155	J	记录自 2026-10 起取消跟踪、改由 Release 分发的决定
+docs/release-runbook.md	156	156	J	记录提交次数、仓库体积、配额影响和旧包易误认的决策依据
+docs/release-runbook.md	157	157	J	记录不同历史版本的更新路径、删包影响及受影响用户的手动安装方式
+docs/release-runbook.md	158	158	J	说明旧文件仍在历史中，并记录因成本放弃改写历史和强推的取舍
+docs/release-runbook.md	160	160	S	章节标题
+docs/release-runbook.md	162	162	R	列出受监控的路径、分支、工作流与生成脚本
+docs/release-runbook.md	162	162	E	匹配目录的变更推送到 main 或 dev 时运行索引生成脚本
+docs/release-runbook.md	163	163	R	复述 dev 规则集为 disabled
+docs/release-runbook.md	163	163	E	dev 上生成的索引有变化时由 bot 提交并推送
+docs/release-runbook.md	164	164	E	main 上发现索引过期时仅发出 ::warning::，不生成提交
+docs/release-runbook.md	164	164	J	记录 v1.4.1 的 GH013 故障，并要求合入前在 dev 更新索引
+docs/release-runbook.md	165	165	R	引用 NSIS 排除命令和客户端脚本名
+docs/release-runbook.md	165	165	E	安装包中没有该目录；客户端按所选 main 或 dev 从 GitHub raw 读取
+docs/release-runbook.md	166	166	J	说明更新脚本无需安排安装包发版
+docs/release-runbook.md	168	168	S	章节标题
+docs/release-runbook.md	170	170	E	目标 tag 已存在时 CI 静默跳过发版
+docs/release-runbook.md	170	170	J	说明同版本重发前需删除远端 tag 和 GitHub Release
+docs/release-runbook.md	171	171	R	复述 main 的规则集配置和管理员绕过权限
+docs/release-runbook.md	171	171	E	工作流用 GITHUB_TOKEN 推送 main 时以 GH013 失败
+docs/release-runbook.md	171	171	J	记录规则集建立时间，并要求新增工作流避免回推 main
+docs/release-runbook.md	172	172	E	version.dat 不一致时 check-version 报错并阻止发版；修复后在 tag 尚未创建时重推可发版
+docs/release-runbook.md	172	172	J	给出补交 version.dat 后重推的人工处理步骤
+docs/release-runbook.md	173	173	E	缺少对应版本的更新说明文件时 check-version 报缺少更新说明并失败
+docs/release-runbook.md	173	173	J	说明缺文件时补提交重推，已发布说明写错时用 gh release edit 修改
+docs/release-runbook.md	174	174	E	一次发版仍在运行时再推 main，可能观察到两个发版运行重叠
+docs/release-runbook.md	174	174	J	要求等待 Build and Release 结束再推送
+docs/release-runbook.md	175	175	E	工作流文件改动合入 main 后才生效，仅修改 dev 无法直接验证所述触发行为
+docs/release-runbook.md	176	176	E	两个版本值不一致时 update_manifest.py 报错，构建失败
+docs/release-runbook.md	177	177	E	Gitee Release 不可用或缺附件时切换到 GitHub，两者均不可用时进入备用页；补发时不重复上传已有附件
+docs/release-runbook.md	177	177	R	给出带 main ref 和版本 tag 参数的 gh workflow run 命令
+docs/release-runbook.md	177	177	J	说明修复 Gitee 后由维护者触发补发
+docs/release-runbook.md	178	178	J	记录 TLS 超时和 v1.4.1 补发经历，并说明持续失败时人工重跑
+docs/release-runbook.md	178	178	R	复述读请求使用 curl --retry
+docs/release-runbook.md	178	178	E	创建与上传分别按 5 次和 3 次重试策略处理，失败后先回读确认未生效再重试；网络失败与缺 tag 分别报错，重跑只补缺项
+docs/release-runbook.md	179	179	J	解释 v1.4.2 首次补发因分支已同步而 tag 尚未同步所致的故障
+docs/release-runbook.md	179	179	E	mirror 同时确认 main 一致且 Gitee 已有目标 tag 才跳过或判定同步完成；目标来自输入或 GitHub 最新 Release
+docs/release-runbook.md	180	180	J	记录 v1.4.1 漏发原因，并要求发版后按指定步骤核对 Gitee
+docs/release-runbook.md	180	180	E	仅执行仓库镜像同步时，Gitee 不会因此新增对应 Release
+docs/release-runbook.md	181	181	E	`version.dat` 先进入 `main` 时，用户会提前收到更新提示。Gitee 和 GitHub 都缺少安装包时，下载请求转到备用页。
+docs/release-runbook.md	181	181	J	约 5–10 分钟是现行发版流程的时间窗口，见第 4 节第 2 步。
+docs/release-runbook.md	182	182	E	输入 HTML 或格式错误的版本号时，插件显示“无法解析版本号”且不提示更新。合法版本号带首尾空白、换行或 BOM 时，比较结果与清理后的输入一致。
+docs/release-runbook.md	182	182	R	复述 `update_manifest.py` 写入的文件格式为无 BOM 的 UTF-8，换行符为 LF。
+docs/release-runbook.md	183	183	E	线上版本低于本地版本时，不提示更新，手动检查显示“本地版本高于线上版本”。
+docs/release-runbook.md	184	184	J	找不到 NSIS 路径时，引导操作者查阅第 3 节。
+docs/release-runbook.md	185	185	J	要求操作者避免提交安装包，包括强制添加，以控制仓库大小和 Gitee 配额占用。
+docs/release-runbook.md	186	186	E	Gitee 同步失败时，`Sync to Gitee` 显示失败，已创建的 GitHub Release 保持可用。
+docs/release-runbook.md	186	186	J	要求操作者按第 6 节恢复后手动触发 `Sync to Gitee`。

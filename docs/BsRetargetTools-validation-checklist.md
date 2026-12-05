@@ -4,6 +4,8 @@
 
 ## 1. 基础打开
 
+使用 VS Code 或 Cursor 冒烟时，先启动已连接 MXSPyCOM 的 3ds Max，将焦点放在目标 `.ms`，再从 **Tasks: Run Task** 运行 **Execute Script in 3ds Max**。后续场景项目在 Max 中逐项验收。
+
 - [ ] 打开 3ds Max 后运行 `BsRetargetTools.ms`，插件窗口正常出现。
 - [ ] 打开窗口时没有 MaxScript 报错。
 - [ ] 底部状态栏能显示 Root / 必选骨骼 / 可选骨骼 / 下一步提示。
